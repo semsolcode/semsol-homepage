@@ -263,6 +263,30 @@ footer{background:var(--navy-deep);color:#8fa0bd;padding:44px 0 34px;font-size:1
 .foot-legal p{margin-bottom:4px;word-break:keep-all}
 .foot-copy{margin-top:12px}
 
+
+/* ---------- security briefings preview ---------- */
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.br-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:14px;padding:26px 24px 22px;transition:.2s;position:relative}
+.br-card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(22,38,63,.12);border-color:#b9dcf5}
+.br-card.special{border-top-color:var(--gold);background:linear-gradient(180deg,#fffdf5 0%,#fff 46%)}
+.br-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.br-badge{font-family:'Barlow','Noto Sans KR',sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.04em;background:var(--navy);color:#fff;border-radius:5px;padding:3px 9px;line-height:1.5;white-space:nowrap}
+.br-card.special .br-badge{background:var(--navy-deep);color:var(--gold);letter-spacing:.08em}
+.br-kind{font-size:12px;font-weight:700;color:var(--blue);white-space:nowrap}
+.br-card.special .br-kind{color:#8a5a00}
+.br-date{font-size:12.5px;color:var(--gray);margin-bottom:9px}
+.br-title{font-size:18px;font-weight:900;color:var(--navy);line-height:1.42;letter-spacing:-.01em;margin-bottom:10px;word-break:keep-all}
+.br-sum{font-size:14px;color:#4a5364;line-height:1.68;margin-bottom:14px;flex:1;word-break:keep-all}
+.br-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:15px}
+.br-tags span{font-size:11.5px;font-weight:600;color:var(--blue);background:#eaf4fc;border-radius:4px;padding:3px 8px;white-space:nowrap}
+.br-more{font-size:13.5px;font-weight:700;color:var(--blue);margin-top:auto}
+.br-card:hover .br-more{text-decoration:underline}
+.br-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:34px}
+.btn-outline{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+@media(max-width:1080px){.menu{gap:15px;font-size:14px}}
+@media(max-width:960px){.br-grid{grid-template-columns:1fr}.br-title{font-size:17px}}
+
 /* ---------- responsive ---------- */
 @media(max-width:960px){
   .hero{padding-top:120px;padding-bottom:92px}
@@ -304,6 +328,7 @@ footer{background:var(--navy-deep);color:#8fa0bd;padding:44px 0 34px;font-size:1
       <a href="#solutions"><span class="ko">솔루션</span><span class="en">Solutions</span></a>
       <a href="#flowbi">FlowBI<span class="badge-new">NEW</span></a>
       <a href="#track"><span class="ko">주요실적</span><span class="en">Track Record</span></a>
+      <a href="/briefings/"><span class="ko">보안 브리핑</span><span class="en">Briefings</span></a>
       <a href="#contact"><span class="ko">문의하기</span><span class="en">Contact</span></a>
       <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
     </div>
@@ -544,6 +569,48 @@ footer{background:var(--navy-deep);color:#8fa0bd;padding:44px 0 34px;font-size:1
   </div>
 </section>
 
+<!-- ================= SECURITY BRIEFINGS ================= -->
+<section id="briefings">
+  <div class="wrap">
+    <div class="sec-label">Security Briefing</div>
+    <h2 class="sec-title"><span class="ko">CISO 위클리 보안 브리핑</span><span class="en">CISO Weekly Security Briefing</span><span class="badge-new">NEW</span></h2>
+    <p class="sec-desc">
+      <span class="ko">반도체·제조 IT/OT 보안 인사이트 — 공개 자료를 출처와 대조해 정리한 주간 브리핑을 매주 월요일 발행합니다.</span>
+      <span class="en">Semiconductor &amp; manufacturing IT/OT security insights — weekly briefings cross-checked against public sources, published every Monday.</span>
+    </p>
+    <div class="br-grid">
+      <a class="br-card" href="/briefings/2026-w51.html">
+        <div class="br-top"><span class="br-badge">W51</span><span class="br-kind"><span class="ko">주간 브리핑</span><span class="en">Weekly</span></span></div>
+        <div class="br-date"><span class="ko">2026.12.21 발행</span><span class="en">Published Dec 21, 2026</span></div>
+        <h3 class="br-title"><span class="ko">CISO 위클리 보안 브리핑 2026년 51주차</span><span class="en">CISO Weekly Security Briefing — Week 51</span></h3>
+        <p class="br-sum"><span class="ko">시스코 방화벽 VPN 결함(CVSS 10.0)과 FortiWeb·Barracuda 결함이 실제 악용됐고, KEV 등재가 한 주 37건에 이르렀습니다. 해킹 법정형 2배·특사경 등 범정부 대책도 발표됐습니다.</span><span class="en">Cisco firewall VPN flaws (CVSS 10.0) and FortiWeb/Barracuda bugs were exploited in the wild, with 37 KEV additions in a week. Korea announced a government-wide plan doubling hacking penalties.</span></p>
+        <div class="br-tags"><span>Cisco VPN</span><span>KEV 37건</span><span>국내 보안정책</span></div>
+        <span class="br-more"><span class="ko">브리핑 읽기</span><span class="en">Read briefing</span> →</span>
+      </a>
+      <a class="br-card" href="/briefings/2026-w50.html">
+        <div class="br-top"><span class="br-badge">W50</span><span class="br-kind"><span class="ko">주간 브리핑</span><span class="en">Weekly</span></span></div>
+        <div class="br-date"><span class="ko">2026.12.14 발행</span><span class="en">Published Dec 14, 2026</span></div>
+        <h3 class="br-title"><span class="ko">CISO 위클리 보안 브리핑 2026년 50주차</span><span class="en">CISO Weekly Security Briefing — Week 50</span></h3>
+        <p class="br-sum"><span class="ko">IIS·.NET 결함 NemesIIS가 패치 공개 하루 만에 대량 악용됐고, KEV 12건(FortiManager·PAN-OS 등)이 등재됐습니다. LG 계열사 3곳 침해 민관합동조사와 세메스 OHT 기술 유출 기소도 이어졌습니다.</span><span class="en">NemesIIS (.NET/IIS) went to mass exploitation one day after patching, alongside 12 KEV additions (FortiManager, PAN-OS and more) and a joint probe into breaches at three LG affiliates.</span></p>
+        <div class="br-tags"><span>NemesIIS</span><span>FortiManager</span><span>LG 계열사</span></div>
+        <span class="br-more"><span class="ko">브리핑 읽기</span><span class="en">Read briefing</span> →</span>
+      </a>
+      <a class="br-card special" href="/briefings/special-aws-reinvent-2026.html">
+        <div class="br-top"><span class="br-badge">SPECIAL 01</span><span class="br-kind"><span class="ko">번외 특별호</span><span class="en">Special</span></span></div>
+        <div class="br-date"><span class="ko">2026.12.14 작성 · AWS re:Invent 2026</span><span class="en">Dec 14, 2026 · AWS re:Invent 2026</span></div>
+        <h3 class="br-title"><span class="ko">AWS re:Invent 2026 보안 분야 통합 정리</span><span class="en">AWS re:Invent 2026 — Security in One Document</span></h3>
+        <p class="br-sum"><span class="ko">AWS re:Invent 2026 보안 분야의 핵심은 AI 에이전트 통제와 자동화된 방어입니다. 리더십 세션 메시지와 CISO 권장 조치 5가지, 주요 용어를 한 문서로 정리했습니다.</span><span class="en">AWS re:Invent 2026 security in one document: AI agent controls, autonomous security operations, vulnerability prioritization and five CISO recommendations.</span></p>
+        <div class="br-tags"><span>AWS re:Invent</span><span>AI 에이전트 보안</span><span>MCP</span></div>
+        <span class="br-more"><span class="ko">아티클 읽기</span><span class="en">Read article</span> →</span>
+      </a>
+    </div>
+    <div class="br-actions">
+      <a class="btn btn-primary" href="/briefings/"><span class="ko">전체 11호 보기</span><span class="en">View all 11 issues</span> →</a>
+      <a class="btn btn-outline" href="#contact"><span class="ko">보안 컨설팅 문의</span><span class="en">Security consulting</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= CONTACT ================= -->
 <section id="contact" class="contact-band">
   <div class="wrap">
@@ -571,6 +638,7 @@ footer{background:var(--navy-deep);color:#8fa0bd;padding:44px 0 34px;font-size:1
     <div class="foot-top">
       <div class="fbrand">SEM<b>SOL</b> <span style="font-weight:400;font-size:13px;color:#8fa0bd">| The guru of Data Solution</span></div>
       <nav class="foot-links" aria-label="Footer">
+        <a href="/briefings/"><span class="ko">보안 브리핑</span><span class="en">Briefings</span></a>
         <a href="privacy.html"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span></a>
         <a href="terms.html"><span class="ko">이용약관</span><span class="en">Terms of Use</span></a>
         <a href="#top"><span class="ko">맨 위로 ↑</span><span class="en">Back to top ↑</span></a>
