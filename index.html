@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>셈솔 SEMSOL | 반도체 Package &amp; Test 제조 IT</title>
+<meta name="description" content="주식회사 셈솔(SEMSOL)은 반도체 Package & Test 특화 MES 구축·운영, SI/SM, IT 보안 진단, AI 연계 제조 BI 플랫폼 FlowBI를 제공하는 제조 IT 전문기업입니다.">
+<meta name="keywords" content="셈솔, SEMSOL, MES, 반도체, Package, Test, SECS/GEM, MMS, FlowBI, 제조BI, 제조IT, 스마트팩토리, IT컨설팅, semsol.co.kr">
+<meta name="theme-color" content="#16263f">
+<link rel="canonical" href="https://semsol.co.kr/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEMSOL">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="셈솔 SEMSOL — 반도체 Package &amp; Test 제조 IT·FlowBI 전문기업">
+<meta property="og:description" content="MES·SI/SM·IT 보안 진단부터 AI 연계 제조 BI 플랫폼 FlowBI까지 — 30년 경험의 제조 IT 전문기업">
+<meta property="og:url" content="https://semsol.co.kr/">
+<meta property="og:image" content="https://semsol.co.kr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEMSOL — We bring your innovation. 반도체 Package &amp; Test 제조 IT 전문기업">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="셈솔 SEMSOL — 반도체 Package &amp; Test 제조 IT·FlowBI 전문기업">
+<meta name="twitter:description" content="MES·SI/SM·IT 보안 진단부터 AI 연계 제조 BI 플랫폼 FlowBI까지 — 30년 경험의 제조 IT 전문기업">
+<meta name="twitter:image" content="https://semsol.co.kr/og-image.png">
+<meta name="twitter:image:alt" content="SEMSOL — We bring your innovation.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://semsol.co.kr/#organization",
+  "name": "주식회사 셈솔",
+  "alternateName": ["SEMSOL", "SEMSOL Co., Ltd.", "셈솔"],
+  "url": "https://semsol.co.kr/",
+  "logo": "https://semsol.co.kr/icon-512.png",
+  "image": "https://semsol.co.kr/og-image.png",
+  "slogan": "We bring your innovation.",
+  "foundingDate": "2021-12-27",
+  "founder": { "@type": "Person", "name": "윤문상" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "충청남도 천안시 서북구 2공단4로 40-11 (성성동), 천안G1비즈캠퍼스 1236호",
+    "addressLocality": "천안시",
+    "addressRegion": "충청남도",
+    "addressCountry": "KR"
+  },
+  "telephone": "+82-41-537-8100",
+  "faxNumber": "+82-41-537-8111",
+  "email": "contact@semsol.co.kr",
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+82-41-537-8100",
+    "email": "contact@semsol.co.kr",
+    "availableLanguage": ["ko", "en"]
+  }],
+  "knowsAbout": ["MES", "SECS/GEM", "반도체 Package & Test 제조 IT", "MMS", "FlowBI", "IT 보안 진단"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Barlow:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0071C1;
+  --red:#CD3301;
+  --navy:#203864;
+  --navy-deep:#16263f;
+  --gold:#F5B301;
+  --ink:#1d2433;
+  --gray:#5b6474;
+  --line:#e4e8ef;
+  --bg-soft:#f5f7fa;
+  --maxw:1160px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;color:var(--ink);line-height:1.7;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.en{display:none}
+html.lang-en .en{display:revert}
+html.lang-en .ko{display:none}
+section{padding:96px 0}
+.sec-label{font-family:'Barlow',sans-serif;font-weight:700;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.sec-title{font-size:36px;font-weight:900;line-height:1.3;color:var(--navy);margin-bottom:16px;word-break:keep-all}
+.sec-desc{font-size:17px;color:var(--gray);max-width:760px;word-break:keep-all}
+.nowrap{white-space:nowrap}
+.badge-new{display:inline-block;font-family:'Barlow',sans-serif;font-weight:800;font-size:10px;line-height:1.5;letter-spacing:.06em;background:var(--red);color:#fff;border-radius:3px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+
+/* ---------- header ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+header.scrolled{box-shadow:0 2px 16px rgba(22,38,63,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:38px;width:auto}
+.brand-name{font-weight:900;color:var(--navy);font-size:18px;letter-spacing:-.01em}
+.menu{display:flex;align-items:center;gap:26px;font-weight:500;font-size:15px}
+.menu a{color:var(--ink);transition:color .15s;white-space:nowrap}
+.menu a:hover{color:var(--blue)}
+.lang-btn{border:1.5px solid var(--navy);color:var(--navy);background:none;border-radius:20px;padding:5px 16px;font-weight:700;font-size:13px;cursor:pointer;font-family:'Barlow','Noto Sans KR',sans-serif;letter-spacing:.05em}
+.lang-btn:hover{background:var(--navy);color:#fff}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--navy);margin:5px 0;transition:.2s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(135deg,#16263f 0%,#203864 55%,#0b4f86 100%);color:#fff;padding:190px 0 130px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.16;
+  background-image:
+    linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 90% 80% at 70% 20%,#000 0%,transparent 70%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 80% at 70% 20%,#000 0%,transparent 70%);}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,113,193,.5),transparent 65%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:30px;padding:7px 18px;font-size:13.5px;font-weight:500;letter-spacing:.04em;margin-bottom:28px;background:rgba(255,255,255,.06)}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block}
+.hero h1{font-size:52px;font-weight:900;line-height:1.25;letter-spacing:-.02em;margin-bottom:22px;word-break:keep-all}
+.hero h1 .pt{color:#7cc4f5;white-space:nowrap}
+.hero p.lead{font-size:19px;color:rgba(255,255,255,.82);max-width:680px;margin-bottom:40px;word-break:keep-all}
+.hero-slogan{font-family:'Barlow',sans-serif;font-weight:600;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 34px;border-radius:6px;font-weight:700;font-size:16px;transition:.18s}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#b02c00;transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.18);border-radius:12px;overflow:hidden;margin-top:64px;max-width:760px}
+.hero-stats div{background:rgba(22,38,63,.55);padding:22px 26px}
+.hero-stats b{display:block;font-family:'Barlow',sans-serif;font-size:30px;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats span{font-size:13.5px;color:rgba(255,255,255,.72)}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start;margin-top:48px}
+.about-text p{margin-bottom:18px;color:#333c4e;word-break:keep-all}
+.about-text strong{color:var(--navy)}
+.keyword-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.keyword-chips span{background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:7px 16px;font-size:13.5px;font-weight:500;color:var(--navy)}
+.info-card{background:var(--navy);border-radius:14px;color:#fff;padding:34px 32px}
+.info-card h3{font-size:18px;font-weight:700;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.info-card h3::before{content:"";width:22px;height:3px;background:var(--gold)}
+.info-card dl{display:grid;grid-template-columns:96px 1fr;row-gap:13px;font-size:14.5px}
+.info-card dt{color:#9db2d4;font-weight:500}
+.info-card dd{color:#fff;word-break:keep-all}
+.info-card a{color:#7cc4f5}
+
+/* ---------- business ---------- */
+.bg-soft{background:var(--bg-soft)}
+.biz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.biz-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:38px 32px;position:relative;overflow:hidden;transition:.2s}
+.biz-card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(22,38,63,.12)}
+.biz-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--blue)}
+.biz-card:nth-child(2)::before{background:var(--red)}
+.biz-card:nth-child(3)::before{background:var(--navy)}
+.biz-num{font-family:'Barlow',sans-serif;font-weight:800;font-size:14px;letter-spacing:.15em;color:var(--gray);margin-bottom:14px}
+.biz-card h3{font-size:22px;font-weight:900;color:var(--navy);margin-bottom:6px}
+.biz-card .sub{font-family:'Barlow',sans-serif;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;margin-bottom:16px}
+.biz-card:nth-child(2) .sub{color:var(--red)}
+.biz-card p{font-size:15px;color:var(--gray);word-break:keep-all;margin-bottom:16px}
+.biz-card ul li{font-size:14.5px;color:#333c4e;padding-left:16px;position:relative;margin-bottom:8px;word-break:keep-all}
+.biz-card ul li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:2px;background:var(--blue)}
+.biz-card:nth-child(2) ul li::before{background:var(--red)}
+.biz-card:nth-child(3) ul li::before{background:var(--navy)}
+
+/* ---------- solutions ---------- */
+.sol-grid{display:grid;gap:26px;margin-top:52px}
+.sol-item{display:grid;grid-template-columns:270px 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.2s}
+.sol-item:hover{box-shadow:0 12px 30px rgba(22,38,63,.10)}
+.sol-visual{background:linear-gradient(145deg,var(--navy) 0%,#0b4f86 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:34px 30px;position:relative;overflow:hidden}
+.sol-visual::after{content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.35),transparent 70%)}
+.sol-visual .abbr{font-family:'Barlow',sans-serif;font-weight:800;font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.sol-visual .full{font-size:13px;color:rgba(255,255,255,.75);margin-top:8px}
+.sol-body{padding:32px 36px}
+.sol-body h3{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:10px}
+.sol-body p{font-size:15.5px;color:#3b4557;word-break:keep-all;margin-bottom:12px}
+.sol-tags{display:flex;flex-wrap:wrap;gap:8px}
+.sol-tags span{font-size:12.5px;font-weight:600;color:var(--blue);background:#eaf4fc;border-radius:4px;padding:4px 10px}
+
+/* ---------- consulting fields ---------- */
+.field-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
+.field{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:24px 28px;font-weight:700;color:var(--navy);font-size:16.5px;display:flex;gap:14px;align-items:center;word-break:keep-all}
+.field em{font-family:'Barlow',sans-serif;font-style:normal;font-weight:800;color:var(--red);font-size:20px;min-width:34px}
+
+/* ---------- track record ---------- */
+.tr-list{margin-top:48px;border-top:2px solid var(--navy)}
+.tr-item{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 8px;border-bottom:1px solid var(--line);align-items:baseline}
+.tr-item .cat{font-family:'Barlow',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;color:var(--red);text-transform:uppercase}
+.tr-item .name{font-size:16.5px;font-weight:500;color:var(--ink);word-break:keep-all}
+
+/* ---------- contact ---------- */
+.contact-band{background:linear-gradient(135deg,#16263f,#203864);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px;align-items:start}
+.contact-list li{display:grid;grid-template-columns:110px 1fr;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15.5px}
+.contact-list .k{color:#9db2d4;font-weight:500}
+.contact-list a{color:#7cc4f5;font-weight:600}
+.contact-cta{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:38px 36px}
+.contact-cta h3{font-size:22px;font-weight:900;margin-bottom:12px;word-break:keep-all}
+.contact-cta p{color:rgba(255,255,255,.78);font-size:15px;margin-bottom:26px;word-break:keep-all}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-deep);color:#8fa0bd;padding:40px 0;font-size:13.5px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot .fbrand{font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#fff;letter-spacing:.04em}
+.foot .fbrand b{color:#7cc4f5}
+
+/* ---------- flowbi: featured solution card ---------- */
+.sol-item-featured{border-color:#b9dcf5;box-shadow:0 8px 26px rgba(0,113,193,.12)}
+.sol-item-featured .sol-visual{background:linear-gradient(145deg,#16263f 0%,#0b4f86 62%,#0071C1 100%)}
+.sol-visual .sol-new{position:absolute;top:16px;right:16px;font-family:'Barlow',sans-serif;font-weight:800;font-size:11px;letter-spacing:.1em;background:var(--red);color:#fff;border-radius:3px;padding:2px 7px}
+.sol-more{display:inline-block;margin-top:16px;font-size:14px;font-weight:700;color:var(--blue)}
+.sol-more:hover{text-decoration:underline}
+
+/* ---------- flowbi featured section ---------- */
+.flowbi{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1100px 480px at 85% 0%,rgba(0,113,193,.42),transparent 62%),linear-gradient(135deg,#16263f 0%,#203864 55%,#0b4f86 100%)}
+.flowbi::before{content:"";position:absolute;inset:0;opacity:.13;
+  background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 85% 75% at 80% 10%,#000 0%,transparent 72%);
+  -webkit-mask-image:radial-gradient(ellipse 85% 75% at 80% 10%,#000 0%,transparent 72%)}
+.flowbi .wrap{position:relative;z-index:2}
+.flowbi .sec-label{color:var(--gold)}
+.flowbi .sec-title{color:#fff;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.flowbi .sec-title .badge-new{font-size:12px;padding:3px 8px;vertical-align:4px;margin-left:0}
+.flowbi .lead{font-size:18px;color:rgba(255,255,255,.86);max-width:840px;word-break:keep-all;margin-bottom:24px}
+.flowbi .lead strong{color:#fff}
+.flowbi-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.flowbi-tags span{font-family:'Barlow','Noto Sans KR',sans-serif;font-size:13px;font-weight:600;letter-spacing:.02em;color:#cfe6fb;border:1px solid rgba(124,196,245,.45);background:rgba(0,113,193,.2);border-radius:20px;padding:5px 14px}
+.fb-points{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fb-point{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:30px 28px}
+.fb-point .num{font-family:'Barlow',sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.18em;color:var(--gold);margin-bottom:10px}
+.fb-point h3{font-size:19px;font-weight:800;margin-bottom:10px;color:#fff;line-height:1.4}
+.fb-point p{font-size:14.5px;color:rgba(255,255,255,.82);word-break:keep-all;line-height:1.72}
+.fb-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}
+.fb-steps .step{position:relative;background:rgba(22,38,63,.55);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:3px}
+.fb-steps .step:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:var(--gold);font-weight:700;font-size:14px;line-height:1}
+.fb-steps .k{font-family:'Barlow',sans-serif;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7cc4f5}
+.fb-steps .t{font-size:13.5px;font-weight:600;color:#fff;word-break:keep-all}
+.fb-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:36px}
+.fb-actions .btn{border:1.5px solid transparent}
+.fb-actions .btn-ghost{border-color:rgba(255,255,255,.55)}
+.fb-slogan{font-family:'Barlow',sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:26px}
+.fb-slogan .ko,.fb-slogan .en{letter-spacing:.06em}
+
+/* ---------- footer (expanded) ---------- */
+footer{background:var(--navy-deep);color:#8fa0bd;padding:44px 0 34px;font-size:13.5px}
+.foot-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot .fbrand{font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#fff;letter-spacing:.04em}
+.foot .fbrand b{color:#7cc4f5}
+.foot-links{display:flex;gap:20px;flex-wrap:wrap;font-weight:600}
+.foot-links a{color:#cfd9ea}
+.foot-links a:hover{color:#fff;text-decoration:underline}
+.foot-info{margin-top:18px;line-height:1.95;word-break:keep-all}
+.foot-info a{color:#7cc4f5}
+.foot-info a:hover{text-decoration:underline}
+.foot-legal{margin-top:14px;font-size:12.5px;line-height:1.75;color:#8fa0bd}
+.foot-legal p{margin-bottom:4px;word-break:keep-all}
+.foot-copy{margin-top:12px}
+
+/* ---------- responsive ---------- */
+@media(max-width:960px){
+  .hero{padding-top:120px;padding-bottom:92px}
+  .hero-tag{font-size:12.5px;padding:6px 14px;letter-spacing:0;line-height:1.55}
+  .hero h1{font-size:40px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .biz-grid{grid-template-columns:1fr}
+  .sol-item{grid-template-columns:1fr}
+  .sol-visual{padding:26px 30px}
+  .field-grid{grid-template-columns:1fr}
+  .menu{position:fixed;top:72px;right:0;left:0;background:#fff;flex-direction:column;gap:0;padding:12px 0;border-bottom:1px solid var(--line);display:none}
+  .menu.open{display:flex}
+  .menu a{padding:13px 24px;width:100%;text-align:center}
+  .hamburger{display:block}
+  .hero-stats{grid-template-columns:1fr;max-width:420px}
+  section{padding:72px 0}
+  .sec-title{font-size:29px}
+  .tr-item{grid-template-columns:1fr;gap:4px}
+  .fb-points{grid-template-columns:1fr}
+  .fb-steps{grid-template-columns:1fr;gap:10px}
+  .fb-steps .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}
+  .flowbi .lead{font-size:16.5px}
+  .foot-top{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <img alt="SEMSOL 로고" src="data:image/png;base64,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">
+      <span class="brand-name"><span class="ko">주식회사 셈솔</span><span class="en">SEMSOL Co., Ltd.</span></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#about"><span class="ko">회사소개</span><span class="en">About</span></a>
+      <a href="#business"><span class="ko">사업영역</span><span class="en">Business</span></a>
+      <a href="#solutions"><span class="ko">솔루션</span><span class="en">Solutions</span></a>
+      <a href="#flowbi">FlowBI<span class="badge-new">NEW</span></a>
+      <a href="#track"><span class="ko">주요실적</span><span class="en">Track Record</span></a>
+      <a href="#contact"><span class="ko">문의하기</span><span class="en">Contact</span></a>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
+    </div>
+    <button class="hamburger" id="hamBtn" aria-label="메뉴" aria-controls="menu" aria-expanded="false" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-tag"><i></i><span class="ko">글로벌 반도체 Package &amp; Test 제조 IT <span class="nowrap">전문기업</span></span><span class="en">Manufacturing IT Specialist for Global Semiconductor Package &amp; Test</span></div>
+    <div class="hero-slogan">The guru of Data Solution</div>
+    <h1>
+      <span class="ko">반도체 <span class="pt">Package &amp; Test</span><br>제조 혁신의 답을 만듭니다</span>
+      <span class="en">We Engineer Innovation for <br>Semiconductor <span class="pt">Package &amp; Test</span></span>
+    </h1>
+    <p class="lead">
+      <span class="ko">셈솔은 30년 이상의 반도체 제조시스템(MES) 구축 경험을 바탕으로 MES 구축·운영, IT 컨설팅, SI/SM 서비스를 제공하며 고객의 제조 경쟁력 강화를 지원합니다.</span>
+      <span class="en">Backed by 30+ years of semiconductor MES expertise, SEMSOL delivers MES implementation &amp; operation, IT consulting, and SI/SM services that strengthen our customers' manufacturing competitiveness.</span>
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#contact"><span class="ko">프로젝트 문의</span><span class="en">Contact Us</span></a>
+      <a class="btn btn-ghost" href="#business"><span class="ko">사업영역 보기</span><span class="en">Our Business</span></a>
+    </div>
+    <div class="hero-stats">
+      <div><b>30+</b><span class="ko">핵심 인력의 MES 구축 경력(년)</span><span class="en">Years of MES expertise</span></div>
+      <div><b>Full Auto</b><span class="ko">신규 사이트 MES 구축 경험</span><span class="en">Greenfield MES delivery</span></div>
+      <div><b>E2E</b><span class="ko">제조 IT 전 영역 커버리지</span><span class="en">End-to-end manufacturing IT</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-label">About SEMSOL</div>
+    <h2 class="sec-title"><span class="ko">We bring your innovation</span><span class="en">We bring your innovation</span></h2>
+    <p class="sec-desc">
+      <span class="ko">주식회사 셈솔은 반도체 Package &amp; Test 분야에 특화된 MES 구축 컨설팅과 솔루션 개발·운영, IT 보안 진단 및 침해대응 컨설팅을 제공하는 제조 IT 전문기업입니다.</span>
+      <span class="en">SEMSOL is a manufacturing IT company specializing in MES consulting, solution development &amp; operation, and IT security assessment for the semiconductor Package &amp; Test industry.</span>
+    </p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          <span class="ko">셈솔의 핵심 인력은 <strong>삼성전자와 삼성SDS에서 30년 이상 제조시스템(MES) 솔루션을 구축해 온 전문가들</strong>로 구성되어 있습니다. 반도체 Package &amp; Test 사이트에서 SECS/GEM 기반 설비제어 Tool Controller 개발, MBT &amp; Test 데이터 분석 시스템 구축, MBT Full Auto 생산제어체계 구축, 원부자재 관리 시스템 구축, Manufacturing Scheduling System 구축, 그리고 신규 제조 사이트의 Full Auto 기반 MES 구축과 IT Governance 책임 운영에 이르기까지 <strong>제조 IT 전 영역을 아우르는 실전 경험</strong>을 보유하고 있습니다.</span>
+          <span class="en">Our core team consists of <strong>experts with 30+ years of MES solution experience at Samsung Electronics and Samsung SDS</strong>. Across semiconductor Package &amp; Test sites, we have delivered SECS/GEM-based equipment control (Tool Controllers), MBT &amp; Test data analytics, MBT Full-Auto production control, direct-material management, Manufacturing Scheduling Systems, and greenfield Full-Auto MES implementations with full IT Governance responsibility — <strong>hands-on experience spanning the entire manufacturing IT domain</strong>.</span>
+        </p>
+        <p>
+          <span class="ko">아울러 삼성전자 반도체 IT 보안 협업, 충남 정보보호 클러스터협의회 위원 활동 등을 통해 <strong>기업 보안 취약점 진단과 침해대응 전략 수립 역량</strong>도 갖추고 있습니다.</span>
+          <span class="en">Through security collaboration with Samsung Electronics' semiconductor division and membership in the Chungnam Information Security Cluster Council, we also provide <strong>enterprise vulnerability assessment and incident response strategy</strong> capabilities.</span>
+        </p>
+        <div class="keyword-chips">
+          <span>MES</span><span>SECS/GEM</span><span>Tool Controller</span><span>Full Auto</span><span>Manufacturing Scheduling</span><span>Traceability</span><span>IT Governance</span><span>FlowBI</span><span>IT Security</span>
+        </div>
+      </div>
+      <aside class="info-card">
+        <h3><span class="ko">회사 정보</span><span class="en">Company Info</span></h3>
+        <dl>
+          <dt><span class="ko">회사명</span><span class="en">Company</span></dt><dd><span class="ko">주식회사 셈솔</span><span class="en">SEMSOL Co., Ltd.</span></dd>
+          <dt><span class="ko">대표자</span><span class="en">CEO</span></dt><dd><span class="ko">윤문상</span><span class="en">Munsang Yun</span></dd>
+          <dt><span class="ko">설립일</span><span class="en">Founded</span></dt><dd><span class="ko">2021년 12월 27일</span><span class="en">Dec 27, 2021</span></dd>
+          <dt><span class="ko">사업자번호</span><span class="en">Biz Reg. No.</span></dt><dd>224-88-02219</dd>
+          <dt><span class="ko">본사</span><span class="en">HQ</span></dt><dd><span class="ko">충남 천안시 서북구 2공단4로 40-11(성성동), 천안G1비즈캠퍼스 1236호</span><span class="en">Rm 1236, Cheonan G1 Biz Campus, 40-11, 2gongdan 4-ro, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Korea</span></dd>
+          <dt><span class="ko">대표전화</span><span class="en">Tel</span></dt><dd>041-537-8100</dd>
+          <dt>Fax</dt><dd>041-537-8111</dd>
+          <dt>Email</dt><dd><a href="mailto:contact@semsol.co.kr">contact@semsol.co.kr</a></dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUSINESS ================= -->
+<section id="business" class="bg-soft">
+  <div class="wrap">
+    <div class="sec-label">Business Areas</div>
+    <h2 class="sec-title"><span class="ko">3개 사업부가 만드는 <br>제조 경쟁력</span><span class="en">Three Divisions, <br>One Goal: Your Competitiveness</span></h2>
+    <p class="sec-desc">
+      <span class="ko">셈솔은 솔루션사업부, 컨설팅사업부, SI/SM사업부를 중심으로 고객의 제조 경쟁력 강화를 지원합니다.</span>
+      <span class="en">SEMSOL supports customers through its Solution, Consulting, and SI/SM divisions.</span>
+    </p>
+    <div class="biz-grid">
+      <div class="biz-card">
+        <div class="biz-num">01</div>
+        <h3><span class="ko">솔루션사업부</span><span class="en">Solution Division</span></h3>
+        <div class="sub">Solution Business</div>
+        <p><span class="ko">반도체 Package &amp; Test 제조기업을 대상으로 IT 인프라 구축·운영과 MES 구축·운영 서비스를 제공합니다.</span><span class="en">IT infrastructure and MES implementation &amp; operation services for semiconductor Package &amp; Test manufacturers.</span></p>
+        <ul>
+          <li><span class="ko">제조 Workplace — AI 기반 One UI 제조혁신 플랫폼</span><span class="en">Manufacturing Workplace — AI-powered One-UI platform</span></li>
+          <li><span class="ko">MMS — Map Management System</span><span class="en">MMS — Map Management System</span></li>
+          <li><span class="ko">통합 시스템 모니터링</span><span class="en">Integrated System Monitoring</span></li>
+          <li><span class="ko">FlowBI — AI 연계 제조 BI 플랫폼</span><span class="en">FlowBI — AI-assisted Manufacturing BI Platform</span></li>
+        </ul>
+      </div>
+      <div class="biz-card">
+        <div class="biz-num">02</div>
+        <h3><span class="ko">컨설팅사업부</span><span class="en">Consulting Division</span></h3>
+        <div class="sub">Consulting Business</div>
+        <p><span class="ko">Package &amp; Test 전 사이트의 IT 인프라·솔루션 구축 및 IT Governance 총괄 경험을 바탕으로, 고객 환경에 최적화된 IT 전략을 제시합니다.</span><span class="en">Optimized IT strategy grounded in experience building IT infrastructure and leading IT Governance across all Package &amp; Test sites.</span></p>
+        <ul>
+          <li><span class="ko">제조업 IT 전략 수립</span><span class="en">Manufacturing IT strategy</span></li>
+          <li><span class="ko">신규 사이트 IT 구축 전략 및 실행</span><span class="en">Greenfield site IT planning &amp; execution</span></li>
+          <li><span class="ko">시스템 기반 제조혁신 방법론</span><span class="en">System-driven manufacturing innovation</span></li>
+          <li><span class="ko">IT 보안 취약점 진단·침해대응 전략</span><span class="en">Security assessment &amp; incident response</span></li>
+        </ul>
+      </div>
+      <div class="biz-card">
+        <div class="biz-num">03</div>
+        <h3><span class="ko">SI/SM사업부</span><span class="en">SI/SM Division</span></h3>
+        <div class="sub">SI/SM Business</div>
+        <p><span class="ko">제조 혁신을 위한 IT 시스템 구축·개선 과제를 수행합니다. 삼성전자 및 전략 외주사 대상의 풍부한 개발 경험으로, 강건하고 최적화된 시스템을 적기에 개발하고 안정적으로 운영합니다.</span><span class="en">System integration and maintenance for manufacturing innovation. Proven delivery for Samsung Electronics and its strategic partners — robust systems built on time, operated with stability.</span></p>
+        <ul>
+          <li><span class="ko">제조라인 시스템 구축(SI)</span><span class="en">Manufacturing system integration (SI)</span></li>
+          <li><span class="ko">시스템 운영·유지보수(SM)</span><span class="en">System operation &amp; maintenance (SM)</span></li>
+          <li><span class="ko">설비 엔지니어링·데이터 분석 시스템</span><span class="en">Equipment engineering &amp; data analytics</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUTIONS ================= -->
+<section id="solutions">
+  <div class="wrap">
+    <div class="sec-label">Our Solutions</div>
+    <h2 class="sec-title"><span class="ko">현장에서 검증된<br>제조 IT 솔루션</span><span class="en">Field-proven <br>Manufacturing IT Solutions</span></h2>
+    <div class="sol-grid">
+      <div class="sol-item">
+        <div class="sol-visual">
+          <div class="abbr">Manufacturing<br>Workplace</div>
+          <div class="full"><span class="ko">제조 Workplace</span><span class="en">Smart MES Innovation Platform</span></div>
+        </div>
+        <div class="sol-body">
+          <h3><span class="ko">제조 Workplace</span><span class="en">Manufacturing Workplace</span></h3>
+          <p><span class="ko">IT 기반의 MES 혁신을 통해 생산성 향상과 품질 혁신을 실현하는 시스템입니다. 직관적인 Dashboard와 AI 기반의 One UI 형태로 구현되어, 현장의 모든 정보를 하나의 화면에서 통합적으로 관리합니다.</span><span class="en">A system that drives productivity and quality innovation through IT-based MES transformation. Delivered as an intuitive dashboard with an AI-powered One UI, unifying all shop-floor information in a single view.</span></p>
+          <div class="sol-tags"><span>AI One UI</span><span>Dashboard</span><span><span class="ko">생산성 향상</span><span class="en">Productivity</span></span><span><span class="ko">품질 혁신</span><span class="en">Quality</span></span></div>
+        </div>
+      </div>
+      <div class="sol-item">
+        <div class="sol-visual">
+          <div class="abbr">MMS</div>
+          <div class="full">Map Management System</div>
+        </div>
+        <div class="sol-body">
+          <h3><span class="ko">MMS (Map Management System)</span><span class="en">MMS (Map Management System)</span></h3>
+          <p><span class="ko">좌표계를 가진 원부자재(Substrate)의 전체 생애주기에 걸쳐 좌표별 Chip 단위의 실물 상태 변화와 정확히 일치하는 정보를 제공하고, 모든 변경 이력을 기록하여 완전한 Traceability 데이터 셋을 제공하는 시스템입니다.</span><span class="en">Tracks coordinate-based substrates across their full life cycle, providing chip-level information that exactly mirrors physical state changes — with every change recorded for a complete traceability data set.</span></p>
+          <div class="sol-tags"><span>Substrate Life Cycle</span><span>Chip-level Map</span><span>Full Traceability</span></div>
+        </div>
+      </div>
+      <div class="sol-item">
+        <div class="sol-visual">
+          <div class="abbr">Integrated<br>Monitoring</div>
+          <div class="full"><span class="ko">통합 시스템 모니터링</span><span class="en">System Health at a Glance</span></div>
+        </div>
+        <div class="sol-body">
+          <h3><span class="ko">통합 시스템 모니터링</span><span class="en">Integrated System Monitoring</span></h3>
+          <p><span class="ko">제조 현장의 시스템·인프라 상태를 실시간으로 통합 관제하여 장애를 사전에 감지하고, 안정적인 24×365 무중단 제조 운영을 지원합니다.</span><span class="en">Real-time, unified monitoring of manufacturing systems and infrastructure — detecting issues before they impact production and supporting stable 24×365 operations.</span></p>
+          <div class="sol-tags"><span>Real-time</span><span>24×365</span><span><span class="ko">사전 장애 감지</span><span class="en">Proactive detection</span></span></div>
+        </div>
+      </div>
+      <div class="sol-item sol-item-featured">
+        <div class="sol-visual">
+          <span class="sol-new">NEW</span>
+          <div class="abbr">FlowBI</div>
+          <div class="full"><span class="ko">AI 연계 제조 BI 플랫폼</span><span class="en">AI-assisted Manufacturing BI Platform</span></div>
+        </div>
+        <div class="sol-body">
+          <h3><span>FlowBI</span><span class="badge-new">NEW</span></h3>
+          <p><span class="ko">생산·설비·품질 데이터를 노드 기반 화면에서 연결·가공하고, 대시보드와 AI 도우미로 즉시 분석하는 온프레미스 제조 BI 플랫폼입니다.</span><span class="en">An on-premise manufacturing BI platform: connect and model production, equipment and quality data on a node canvas, then analyze it instantly with dashboards and an AI assistant.</span></p>
+          <div class="sol-tags"><span>Node-based Flow</span><span>Multi-DB</span><span>AI Assistant</span><span>On-Premise</span></div>
+          <a class="sol-more" href="#flowbi"><span class="ko">자세히 보기</span><span class="en">Learn more</span> →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLOWBI (FEATURED) ================= -->
+<section id="flowbi" class="flowbi">
+  <div class="wrap">
+    <div class="sec-label">Our Solutions · Flagship</div>
+    <h2 class="sec-title"><span class="ko">데이터를 잇고, AI로 묻습니다</span><span class="en">Connect your data. Ask with AI.</span><span class="badge-new">NEW</span></h2>
+    <p class="lead">
+      <span class="ko">FlowBI는 반도체 Package &amp; Test 현장의 생산·설비·품질 데이터를 노드 기반 화면에서 연결·가공하고, 대시보드와 AI 도우미로 즉시 분석하는 <strong>온프레미스 제조 BI 플랫폼</strong>입니다.</span>
+      <span class="en">FlowBI is an <strong>on-premise, AI-assisted manufacturing BI platform</strong> that lets you connect and model production, equipment and quality data across databases on a visual node canvas — then analyze it instantly with dashboards and an AI assistant.</span>
+    </p>
+    <div class="flowbi-tags">
+      <span>Node-based Flow</span><span>Multi-DB</span><span>On-Premise</span><span>AI Assistant</span><span>Read-Only Safety</span>
+    </div>
+    <div class="fb-points">
+      <div class="fb-point">
+        <div class="num">POINT 01</div>
+        <h3><span class="ko">노드 기반 비주얼 Flow</span><span class="en">Node-based Visual Flow</span></h3>
+        <p><span class="ko">PostgreSQL·MySQL/MariaDB·Oracle·SQL Server의 MES·ERP·설비 DB를 한 캔버스에서 연결·조인. SQL은 시스템이 안전하게 자동 컴파일합니다.</span><span class="en">Connect and join MES, ERP and equipment databases — PostgreSQL, MySQL/MariaDB, Oracle and SQL Server — on a single canvas. SQL is compiled safely and automatically by the system.</span></p>
+      </div>
+      <div class="fb-point">
+        <div class="num">POINT 02</div>
+        <h3><span class="ko">온프레미스 완결형 AI</span><span class="en">On-premise, Complete AI</span></h3>
+        <p><span class="ko">서버 1대와 PostgreSQL로 시작. 클라우드 AI 또는 사내 폐쇄망 로컬 AI(On-Premise sLLM)를 보안 정책에 따라 선택 연계하며, 결과 행 외부 전송 차단 옵션을 제공합니다.</span><span class="en">Start with one server and PostgreSQL. Choose cloud AI or an on-premise local AI (sLLM) inside your closed network by security policy — with an option to keep result rows from leaving.</span></p>
+      </div>
+      <div class="fb-point">
+        <div class="num">POINT 03</div>
+        <h3><span class="ko">읽기 전용 안전 설계</span><span class="en">Read-Only by Design</span></h3>
+        <p><span class="ko">다계층 쿼리 안전 검증, 읽기 전용 실행, 실행 시간 제한, 100만 행 상한 제어로 운영 DB 무부하(Zero-Impact) 원칙을 지킵니다.</span><span class="en">Multi-layer query validation, read-only execution, execution time limits and a 1,000,000-row cap keep production databases free of load — the Zero-Impact principle.</span></p>
+      </div>
+    </div>
+    <div class="fb-steps">
+      <div class="step"><span class="k">01 · Data Sources</span><span class="t"><span class="ko">MES · ERP · 설비 DB 연결</span><span class="en">MES · ERP · Equipment DB</span></span></div>
+      <div class="step"><span class="k">02 · Validate</span><span class="t"><span class="ko">읽기 전용 다계층 안전 검증</span><span class="en">Read-only multi-layer validation</span></span></div>
+      <div class="step"><span class="k">03 · Engine</span><span class="t"><span class="ko">내장 고속 분석 엔진 · 100만 행</span><span class="en">In-engine analytics · 1,000,000 rows</span></span></div>
+      <div class="step"><span class="k">04 · Activate</span><span class="t"><span class="ko">대시보드 · AI 도우미</span><span class="en">Dashboards · AI Assistant</span></span></div>
+    </div>
+    <div class="fb-actions">
+      <a class="btn btn-primary" href="assets/FlowBI_Brochure_SEMSOL.pdf" download="FlowBI_Brochure_SEMSOL.pdf" type="application/pdf"><span class="ko">FlowBI 브로셔 다운로드</span><span class="en">Download FlowBI Brochure</span></a>
+      <a class="btn btn-ghost" href="mailto:contact@semsol.co.kr?subject=FlowBI%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98"><span class="ko">시연·도입 문의</span><span class="en">Request a Demo</span></a>
+    </div>
+    <div class="fb-slogan">One-Flow, Zero-Risk — <span class="ko">제조 데이터 흐름의 시작</span><span class="en">where manufacturing data begins</span></div>
+  </div>
+</section>
+
+<!-- ================= TRACK RECORD ================= -->
+<section id="track" class="bg-soft">
+  <div class="wrap">
+    <div class="sec-label">Track Record</div>
+    <h2 class="sec-title"><span class="ko">주요 과제 이력</span><span class="en">Key Project History</span></h2>
+    <p class="sec-desc"><span class="ko">삼성전자 및 삼성전자 전략 외주사를 대상으로 수행한 대표 프로젝트입니다.</span><span class="en">Representative projects delivered for Samsung Electronics and its strategic partners.</span></p>
+    <div class="tr-list">
+      <div class="tr-item"><div class="cat">Package</div><div class="name"><span class="ko">반도체 Package 제조라인 통합 소재관리 시스템 구축 및 SM 운영</span><span class="en">Integrated material management system for Package lines — build &amp; SM operation</span></div></div>
+      <div class="tr-item"><div class="cat">Test</div><div class="name"><span class="ko">반도체 Test 제조라인 제어 및 기술품질 분석 시스템 구축 및 SM 운영</span><span class="en">Test-line control &amp; engineering-quality analytics system — build &amp; SM operation</span></div></div>
+      <div class="tr-item"><div class="cat">Package &amp; Test</div><div class="name"><span class="ko">반도체 Package &amp; Test 제조라인 설비 엔지니어링 시스템 구축 및 SM 운영</span><span class="en">Equipment engineering system for Package &amp; Test lines — build &amp; SM operation</span></div></div>
+      <div class="tr-item"><div class="cat">Package</div><div class="name"><span class="ko">반도체 Package 제조라인 직납 자재 수입검사 시스템 구축</span><span class="en">Incoming inspection system for direct-delivery materials on Package lines</span></div></div>
+      <div class="tr-item"><div class="cat">Package</div><div class="name"><span class="ko">반도체 Package 제조라인 SECS/GEM 기반 Inkless Die Attach 시스템 구축</span><span class="en">SECS/GEM-based Inkless Die Attach system for Package lines</span></div></div>
+      <div class="tr-item"><div class="cat">Test</div><div class="name"><span class="ko">반도체 Test 제조라인 MBT Full Auto 생산제어체계 구축</span><span class="en">MBT Full-Auto production control system for Test lines</span></div></div>
+      <div class="tr-item"><div class="cat">Package &amp; Test</div><div class="name"><span class="ko">반도체 Package &amp; Test 제조라인 Manufacturing Scheduling System 구축</span><span class="en">Manufacturing Scheduling System for Package &amp; Test lines</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact-band">
+  <div class="wrap">
+    <div class="sec-label" style="color:var(--gold)">Contact</div>
+    <h2 class="sec-title" style="color:#fff"><span class="ko">프로젝트를 시작할 준비가 <br>되셨나요?</span><span class="en">Ready to Start <br>Your Project?</span></h2>
+    <div class="contact-grid">
+      <ul class="contact-list">
+        <li><span class="k"><span class="ko">주소</span><span class="en">Address</span></span><span><span class="ko">충남 천안시 서북구 2공단4로 40-11(성성동),<br>천안G1비즈캠퍼스 1236호</span><span class="en">Rm 1236, Cheonan G1 Biz Campus, 40-11,<br>2gongdan 4-ro, Seobuk-gu, Cheonan-si, Korea</span></span></li>
+        <li><span class="k"><span class="ko">대표전화</span><span class="en">Tel</span></span><span><a href="tel:0415378100">041-537-8100</a></span></li>
+        <li><span class="k">Fax</span><span>041-537-8111</span></li>
+        <li><span class="k">Email</span><span><a href="mailto:contact@semsol.co.kr">contact@semsol.co.kr</a></span></li>
+      </ul>
+      <div class="contact-cta">
+        <h3><span class="ko">MES·제조 IT, 셈솔과 상의하세요</span><span class="en">Talk to SEMSOL about MES &amp; Manufacturing IT</span></h3>
+        <p><span class="ko">MES 구축, IT 인프라, 보안 진단까지 — 30년 경험의 전문가가 직접 답변드립니다. 이메일로 문의를 남겨 주시면 신속히 연락드리겠습니다.</span><span class="en">From MES implementation to IT infrastructure and security assessment — experts with 30 years of experience will respond directly. Send us an email and we'll get back to you promptly.</span></p>
+        <a class="btn btn-primary" href="mailto:contact@semsol.co.kr"><span class="ko">이메일 문의하기</span><span class="en">Email Us</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="fbrand">SEM<b>SOL</b> <span style="font-weight:400;font-size:13px;color:#8fa0bd">| The guru of Data Solution</span></div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="privacy.html"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span></a>
+        <a href="terms.html"><span class="ko">이용약관</span><span class="en">Terms of Use</span></a>
+        <a href="#top"><span class="ko">맨 위로 ↑</span><span class="en">Back to top ↑</span></a>
+      </nav>
+    </div>
+    <div class="foot-info">
+      <div><span class="ko">주식회사 셈솔 · 대표 윤문상 · 사업자등록번호 <span class="nowrap">224-88-02219</span> · 설립일 2021년 12월 27일</span><span class="en">SEMSOL Co., Ltd. · CEO Munsang Yun · Biz Reg. No. <span class="nowrap">224-88-02219</span> · Founded Dec 27, 2021</span></div>
+      <div><span class="ko">충청남도 천안시 서북구 2공단4로 <span class="nowrap">40-11</span>(성성동), 천안G1비즈캠퍼스 1236호</span><span class="en">Rm 1236, Cheonan G1 Biz Campus, 40-11, 2gongdan 4-ro, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Korea</span></div>
+      <div>TEL <a href="tel:0415378100">041-537-8100</a> · Fax 041-537-8111 · <a href="mailto:contact@semsol.co.kr">contact@semsol.co.kr</a></div>
+    </div>
+    <div class="foot-legal">
+      <p><span class="ko">이 페이지에 게시된 이메일 주소가 전자우편 수집 프로그램이나 그 밖의 기술적 장치를 이용하여 무단으로 수집되는 것을 거부하며, 이를 위반 시 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」에 따라 처벌됩니다.</span><span class="en">Unauthorized collection of the email addresses published on this page by email-harvesting programs or other technical means is prohibited.</span></p>
+      <div class="foot-copy">© 2026 SEMSOL Co., Ltd. All rights reserved. · semsol.co.kr</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleLang(){
+  var html=document.documentElement;
+  var en=html.classList.toggle('lang-en');
+  html.setAttribute('lang',en?'en':'ko');
+  document.getElementById('langBtn').textContent=en?'KO':'EN';
+}
+window.addEventListener('scroll',function(){
+  document.getElementById('header').classList.toggle('scrolled',window.scrollY>10);
+});
+function toggleMenu(){
+  var m=document.getElementById('menu');
+  var open=m.classList.toggle('open');
+  document.getElementById('hamBtn').setAttribute('aria-expanded',open?'true':'false');
+}
+document.querySelectorAll('#menu a').forEach(function(a){
+  a.addEventListener('click',function(){
+    document.getElementById('menu').classList.remove('open');
+    document.getElementById('hamBtn').setAttribute('aria-expanded','false');
+  });
+});
+</script>
+</body>
+</html>

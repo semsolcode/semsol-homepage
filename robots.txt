@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://semsol.co.kr/sitemap.xml
