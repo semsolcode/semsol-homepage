@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="2026년 47주차 CISO 위클리 보안 브리핑 — 중국 연계 조직이 vCenter 제로데이를 두 달 넘게 악용했고, KEV에 9건이 올랐으며, 국내에서는 그룹웨어 메신저 업데이트 경로와 한전 시스템이 뚫렸습니다.">
+<meta name="keywords" content="vCenter, Java4Shell, KEV, 다우오피스, 엔비디아, CISO, 보안 브리핑, SEMSOL, 셈솔">
+<meta name="author" content="SEMSOL">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#16263f">
+<link rel="canonical" href="https://semsol.co.kr/briefings/2026-w47.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEMSOL">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="CISO 위클리 보안 브리핑 2026년 47주차 | SEMSOL">
+<meta property="og:description" content="2026년 47주차 CISO 위클리 보안 브리핑 — 중국 연계 조직이 vCenter 제로데이를 두 달 넘게 악용했고, KEV에 9건이 올랐으며, 국내에서는 그룹웨어 메신저 업데이트 경로와 한전 시스템이 뚫렸습니다.">
+<meta property="og:url" content="https://semsol.co.kr/briefings/2026-w47.html">
+<meta property="og:image" content="https://semsol.co.kr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEMSOL — We bring your innovation.">
+<meta property="article:published_time" content="2026-11-23T09:00:00+09:00">
+<meta property="article:section" content="CISO 보안 브리핑">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CISO 위클리 보안 브리핑 2026년 47주차 | SEMSOL">
+<meta name="twitter:description" content="2026년 47주차 CISO 위클리 보안 브리핑 — 중국 연계 조직이 vCenter 제로데이를 두 달 넘게 악용했고, KEV에 9건이 올랐으며, 국내에서는 그룹웨어 메신저 업데이트 경로와 한전 시스템이 뚫렸습니다.">
+<meta name="twitter:image" content="https://semsol.co.kr/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "CISO 위클리 보안 브리핑 2026년 47주차",
+  "description": "2026년 47주차 CISO 위클리 보안 브리핑 — 중국 연계 조직이 vCenter 제로데이를 두 달 넘게 악용했고, KEV에 9건이 올랐으며, 국내에서는 그룹웨어 메신저 업데이트 경로와 한전 시스템이 뚫렸습니다.",
+  "datePublished": "2026-11-23T09:00:00+09:00",
+  "dateModified": "2026-11-23T09:00:00+09:00",
+  "inLanguage": "ko",
+  "articleSection": "CISO 보안 브리핑",
+  "keywords": "vCenter, Java4Shell, KEV, 다우오피스, 엔비디아",
+  "isPartOf": {
+    "@type": "Blog",
+    "name": "CISO 위클리 보안 브리핑",
+    "url": "https://semsol.co.kr/briefings/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "주식회사 셈솔",
+    "alternateName": "SEMSOL",
+    "url": "https://semsol.co.kr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://semsol.co.kr/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://semsol.co.kr/briefings/2026-w47.html"
+  }
+}
+</script>
+<title>CISO 위클리 보안 브리핑 2026년 47주차 | SEMSOL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap">
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fffdf9; --ink:#17191c; --ink2:#33363b; --muted:#6a665e; --rule:#d8d3c8; --rule2:#e9e5dc;
+  --brand:#1f3864; --accent:#2e75b6; --link:#1d4f91; --hover:#eef2f8;
+  --ok:#1e6b43; --ok-bg:#e3f1e8; --news:#2b5797; --news-bg:#e5ecf7; --ana:#6a4c9c; --ana-bg:#eee8f7; --claim:#9a4300; --claim-bg:#fbecdc;
+  --t-low:#15803d; --t-mid:#a16207; --t-high:#c2410c; --t-crit:#b91c1c;
+  --imp-bg:#eef3fa; --flash:#fff3c4; --bar:#2e75b6;
+  --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",system-ui,sans-serif;
+  --tabbar-h:50px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#111316; --paper:#171a1e; --ink:#ece9e3; --ink2:#cfcbc3; --muted:#9a958c; --rule:#30343a; --rule2:#24282d;
+    --brand:#a9c1ea; --accent:#6fa8e0; --link:#8dbbef; --hover:#1f252d;
+    --ok:#86d3a5; --ok-bg:#15291d; --news:#9cbcf0; --news-bg:#18243a; --ana:#c3adec; --ana-bg:#251d36; --claim:#f2b27a; --claim-bg:#33210f;
+    --t-low:#6fcf8f; --t-mid:#e3b341; --t-high:#f59f6b; --t-crit:#f28b82;
+    --imp-bg:#18212d; --flash:#3a3216; --bar:#6fa8e0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111316; --paper:#171a1e; --ink:#ece9e3; --ink2:#cfcbc3; --muted:#9a958c; --rule:#30343a; --rule2:#24282d;
+  --brand:#a9c1ea; --accent:#6fa8e0; --link:#8dbbef; --hover:#1f252d;
+  --ok:#86d3a5; --ok-bg:#15291d; --news:#9cbcf0; --news-bg:#18243a; --ana:#c3adec; --ana-bg:#251d36; --claim:#f2b27a; --claim-bg:#33210f;
+  --t-low:#6fcf8f; --t-mid:#e3b341; --t-high:#f59f6b; --t-crit:#f28b82;
+  --imp-bg:#18212d; --flash:#3a3216; --bar:#6fa8e0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink2);font-family:var(--sans);font-size:16.5px;line-height:1.8;letter-spacing:-0.005em;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.muted{color:var(--muted)} .small{font-size:13.5px}
+.state{padding:80px 0;text-align:center;color:var(--muted)}
+.btn{font:inherit;font-size:15px;padding:8px 16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;cursor:pointer}
+
+/* 제호 */
+.mast{padding-top:max(22px,env(safe-area-inset-top));padding-bottom:14px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.brand{font-weight:700;color:var(--brand);letter-spacing:.14em;text-transform:uppercase}
+.mast-title{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:44px;line-height:1.2;letter-spacing:-0.035em;margin:14px 0 12px}
+.mast-meta{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;flex-wrap:wrap;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0;font-size:14.5px}
+.issue{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;color:var(--ink2)}
+.issue strong{color:var(--ink);font-size:16px}
+.issue select{font:inherit;font-weight:700;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:3px 8px}
+.mast-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.threat{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--tc);white-space:nowrap}
+.threat::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.t-low{--tc:var(--t-low)} .t-mid{--tc:var(--t-mid)} .t-high{--tc:var(--t-high)} .t-crit{--tc:var(--t-crit)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--paper)}
+.seg button{font:inherit;font-size:13.5px;border:0;background:transparent;color:var(--muted);padding:4px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn-dl{font:inherit;font-size:13.5px;font-weight:700;padding:4px 12px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:999px;cursor:pointer;white-space:nowrap}
+.btn-dl:hover{border-color:var(--accent)}
+.btn-dl[disabled]{opacity:.6;cursor:default}
+.dl-msg{font-size:12.5px;color:var(--muted)}
+
+/* 탭 */
+.tabbar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 1px 0 var(--rule2)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:flex;align-items:center;gap:5px;height:var(--tabbar-h);padding:0 12px;font-size:15.5px;font-weight:500;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab:hover{color:var(--ink);text-decoration:none;background:var(--hover)}
+.tab[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--brand)}
+.cnt{font-size:12px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* 패널 공통 */
+main{padding-top:6px;padding-bottom:40px}
+.panel{max-width:760px;margin:0 auto}
+#panel-overview{max-width:none}
+.sec-head{padding:26px 0 6px}
+.sec-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--brand)}
+.sec-title{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:31px;line-height:1.3;letter-spacing:-0.03em;margin:4px 0 12px}
+.sec-lead{margin:0 0 6px;font-size:18px;line-height:1.75;color:var(--ink);font-weight:500}
+.jump{display:flex;flex-direction:column;gap:2px;margin:16px 0 4px;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.jump a{display:flex;gap:10px;align-items:baseline;font-size:15px;line-height:1.55;color:var(--ink2);padding:4px 6px;border-radius:4px}
+.jump a:hover{background:var(--hover);text-decoration:none;color:var(--ink)}
+.jn{flex:0 0 auto;font-family:var(--serif);font-weight:700;color:var(--brand);min-width:1.2em}
+
+/* 기사 */
+.art{padding:26px 0 24px;border-bottom:1px solid var(--rule);scroll-margin-top:calc(var(--tabbar-h) + 10px)}
+.art:last-child{border-bottom:0}
+.art.flash{animation:flash 1.8s ease-out}
+@keyframes flash{0%{background:var(--flash);box-shadow:0 0 0 12px var(--flash)}100%{background:transparent;box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion: reduce){.art.flash{animation:none}}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.grade{display:inline-flex;align-items:baseline;gap:4px;font-size:12.5px;line-height:1;padding:4px 7px 3px;border:1px solid var(--rule);border-radius:4px;color:var(--muted);white-space:nowrap}
+.grade b{color:var(--ink);font-weight:700;letter-spacing:.03em}
+.asof{white-space:nowrap}
+.pill{display:inline-block;font-size:12.5px;font-weight:700;line-height:1;padding:5px 8px 4px;border-radius:4px;color:var(--pc);background:var(--pb);letter-spacing:.02em}
+.pill.ok{--pc:var(--ok);--pb:var(--ok-bg)} .pill.news{--pc:var(--news);--pb:var(--news-bg)} .pill.ana{--pc:var(--ana);--pb:var(--ana-bg)} .pill.claim{--pc:var(--claim);--pb:var(--claim-bg)}
+.pill.upd{--pc:var(--ink2);--pb:var(--rule2)}
+.upd-note{font-size:14px;line-height:1.65;color:var(--muted)}
+.upd-note .lbl{margin-right:6px}
+.hl{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:25px;line-height:1.42;letter-spacing:-0.03em;margin:0 0 12px}
+.body p{margin:0 0 12px}
+.tbl{margin:16px 0 18px}
+.tbl figcaption{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.tblwrap{overflow-x:auto;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule2)}
+thead th{font-size:13px;color:var(--muted);font-weight:700;background:transparent;white-space:nowrap}
+tbody th{font-weight:700;color:var(--ink)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.tnote{font-size:13.5px;line-height:1.65;color:var(--muted);margin:8px 0 0}
+.imp{background:var(--imp-bg);border-left:3px solid var(--accent);padding:14px 18px 6px;margin:16px 0 14px;border-radius:0 6px 6px 0}
+.imp h4{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:0 0 6px;font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.conf{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--ink2);letter-spacing:0}
+.meter{display:inline-flex;gap:2px}
+.meter i{display:block;width:5px;height:11px;border-radius:1px;background:var(--rule)}
+.m1 i:nth-child(1),.m2 i:nth-child(-n+2),.m3 i{background:var(--accent)}
+.why{margin:0 0 8px;font-size:14px;line-height:1.65;color:var(--ink2)}
+.why .lbl{margin-right:6px}
+.imp ul{margin:0;padding:0;list-style:none}
+.imp li{position:relative;padding-left:16px;margin:0 0 9px;color:var(--ink);line-height:1.75}
+.imp li::before{content:"";position:absolute;left:2px;top:.78em;width:6px;height:6px;background:var(--accent);border-radius:1px}
+.rel,.src{font-size:14px;line-height:1.7;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.lbl{font-weight:700;color:var(--muted);font-size:13px;margin-right:2px}
+.rel a{color:var(--ink2)} .rel a:hover{color:var(--link)}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);border:1px solid var(--rule);border-radius:4px;padding:0 6px;margin-right:6px;line-height:1.6}
+.src a{color:var(--muted)} .src a:hover{color:var(--link)}
+.tier{display:inline-block;font-size:11.5px;font-weight:700;color:var(--brand);border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-right:5px;line-height:1.45;vertical-align:1px}
+.rl{display:inline-block;margin-left:5px;font-size:11.5px;font-weight:700;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:0 4px;line-height:1.45;vertical-align:1px}
+.gtag{font-size:12.5px;font-weight:700;color:var(--ink2);border:1px solid var(--rule);border-radius:4px;padding:0 6px;line-height:1.6;white-space:nowrap}
+.chk{margin-top:10px;font-size:14px}
+.chk summary{cursor:pointer;color:var(--muted);font-weight:500;list-style:none;display:inline-flex;align-items:center;gap:6px}
+.chk summary::-webkit-details-marker{display:none}
+.chk summary::before{content:"";width:0;height:0;border-left:5px solid currentColor;border-top:4px solid transparent;border-bottom:4px solid transparent;transition:transform .15s}
+.chk[open] summary::before{transform:rotate(90deg)}
+.chk ol{margin:8px 0 0;padding:10px 14px 10px 30px;background:var(--paper);border:1px solid var(--rule2);border-radius:6px;line-height:1.65}
+.chk li{margin:0 0 6px}
+.chk .by{display:block;color:var(--muted);font-size:13px}
+
+/* 한눈에 */
+.lede{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:baseline;padding:26px 0 8px}
+.lede-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--brand);grid-column:1/-1}
+.lede-lv{font-family:var(--serif);font-weight:900;font-size:40px;line-height:1.1;color:var(--tc)}
+.lede-t{margin:0;font-size:19px;line-height:1.7;color:var(--ink);font-weight:500}
+.blk{font-family:var(--serif);font-size:19px;font-weight:900;color:var(--ink);margin:0 0 10px;padding-top:10px;border-top:2px solid var(--ink);letter-spacing:-0.02em}
+.ov-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;padding:24px 0 8px}
+.top5{list-style:none;margin:0;padding:0}
+.top5 li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule2)}
+.top5 li:last-child{border-bottom:0}
+.no{flex:0 0 auto;font-family:var(--serif);font-weight:900;font-size:24px;line-height:1.2;color:var(--brand);width:22px}
+.top-t{display:block;font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.45;color:var(--ink);letter-spacing:-0.02em}
+.top-m{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:14px;color:var(--muted);margin-top:3px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.num{display:flex;flex-direction:column;padding:14px 14px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;color:var(--ink2)}
+.num:hover{text-decoration:none;border-color:var(--accent)}
+.num-v{font-family:var(--serif);font-weight:900;font-size:30px;line-height:1.15;color:var(--ink);letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.num-l{font-size:14.5px;line-height:1.45;margin-top:6px;color:var(--ink)}
+.num-n{font-size:13px;color:var(--muted);margin-top:2px;line-height:1.45}
+.ov-cats{padding:22px 0 6px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.cat{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:12px 14px 10px}
+.cat-h{display:flex;align-items:baseline;gap:6px;font-weight:700;color:var(--ink);font-size:16px;margin-bottom:4px}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{font-size:14.5px;line-height:1.55;padding:5px 0;border-top:1px solid var(--rule2)}
+.cat li a{color:var(--ink2)} .cat li a:hover{color:var(--link)}
+.verify{padding:26px 0 6px}
+.verify .method,.verify .corr{max-width:760px}
+.legend{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 18px;font-size:14.5px}
+.legend li{display:flex;gap:8px;align-items:baseline}
+.method{margin:0 0 10px;padding-left:18px;font-size:15px;line-height:1.75}
+.corr{font-size:15px;margin-top:6px}
+.corr summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.corr ol{margin:10px 0 0;padding-left:22px;line-height:1.75}
+.corr li{margin-bottom:6px}
+.gnote{margin:4px 0 6px;font-size:14.5px;line-height:1.7;max-width:760px}
+.scales{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 28px;margin:12px 0 16px}
+.scale h3{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.scale ol{list-style:none;margin:0;padding:0}
+.scale li{display:flex;gap:8px;align-items:baseline;padding:2px 0;font-size:14px;line-height:1.55}
+.scale .meter{flex:0 0 auto;align-self:center}
+.code{flex:0 0 auto;min-width:1.4em;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.prin{font-size:15px;margin-top:10px;max-width:760px}
+.prin summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.prin h3{font-size:15px;font-weight:700;color:var(--ink);margin:16px 0 4px}
+.prin ul{margin:0;padding-left:20px;line-height:1.75}
+.prin li{margin-bottom:4px}
+.prin .scale{margin:8px 0 2px}
+.prin .scale h3{margin:10px 0 2px;font-size:14px}
+
+/* 체크리스트 */
+.prog{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0}
+.bar{flex:1 1 200px;height:8px;background:var(--rule2);border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--bar);border-radius:99px;transition:width .2s}
+.prog-t{font-size:14.5px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.btn-s{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--rule);background:var(--paper);color:var(--muted);border-radius:99px;cursor:pointer}
+.grp{margin:22px 0 0}
+.grp h3{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:20px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.grp h3::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--gc)}
+.grp.urgent{--gc:var(--t-crit)} .grp.week{--gc:var(--t-mid)} .grp.month{--gc:var(--accent)}
+.grp ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.grp li{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--rule2)}
+.grp label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;color:var(--ink);line-height:1.65}
+.grp input{flex:0 0 auto;width:18px;height:18px;margin:4px 0 0;accent-color:var(--accent)}
+.grp li.done label span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--rule)}
+.go{flex:0 0 auto;font-size:13.5px;white-space:nowrap;padding-top:2px}
+
+/* 바닥글 */
+footer.wrap{padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.foot{border-top:3px solid var(--ink);padding-top:12px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.foot p{margin:0 0 4px}
+.foot strong{color:var(--ink)}
+.foot .ai{color:var(--ink2)}
+.print-only{display:none}
+.nw{white-space:nowrap}
+
+/* 훑어보기 */
+@media screen{
+  .skim .body p:not(:first-child),.skim .tbl,.skim .rel,.skim .src,.skim .chk,.skim .why{display:none}
+  .skim .body p:first-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .skim .art{padding:20px 0 16px}
+  .skim .imp{margin-bottom:4px}
+}
+
+@media (max-width: 720px){
+  body{font-size:16px;line-height:1.78}
+  .mast-title{font-size:30px;margin:10px 0 10px}
+  .mast-meta{font-size:13.5px}
+  .sec-title{font-size:25px}
+  .sec-lead{font-size:16.5px}
+  .hl{font-size:21px}
+  .ov-grid{grid-template-columns:1fr;gap:22px}
+  .lede{grid-template-columns:1fr}
+  .lede-lv{font-size:34px}
+  .lede-t{font-size:17px}
+  .top-t{font-size:17px}
+  .num-v{font-size:26px}
+  .imp{padding:12px 14px 4px}
+  table{font-size:13.5px}
+  th,td{padding:7px 8px}
+  .tab{padding:0 10px;font-size:15px}
+}
+
+@media print{
+  @page{size:A4;margin:14mm 14mm 15mm}
+  :root:not(#_),:root[data-theme]{
+    --bg:#fff; --paper:#fff; --ink:#111; --ink2:#262626; --muted:#5f5f5f; --rule:#cfcfcf; --rule2:#e3e3e3;
+    --brand:#1f3864; --accent:#2e75b6; --link:#1f3864; --imp-bg:#f1f5fb;
+    --ok:#1e6b43; --ok-bg:#e3f1e8; --news:#2b5797; --news-bg:#e5ecf7; --ana:#6a4c9c; --ana-bg:#eee8f7; --claim:#9a4300; --claim-bg:#fbecdc;
+    color-scheme:light;
+  }
+  html,body{background:#fff}
+  body{font-size:9.8pt;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{max-width:none;padding:0}
+  .tabbar,.seg,.btn-dl,.dl-msg,.jump,.chk,.rel,.btn-s,.go,.issue select{display:none !important}
+  .panel[hidden]{display:block !important}
+  .panel{max-width:none}
+  .print-only{display:block}
+  .mast{padding:0 0 6pt}
+  .mast-title{font-size:24pt;margin:6pt 0}
+  .sec-head{padding:14pt 0 2pt;break-inside:avoid;break-after:avoid}
+  .sec-title{font-size:16pt;margin:2pt 0 6pt}
+  .sec-lead{font-size:10.5pt}
+  .art{padding:10pt 0 8pt;break-inside:auto}
+  .meta{font-size:8.5pt;margin-bottom:2pt;break-after:avoid}
+  .hl{font-size:13pt;margin-bottom:5pt;break-after:avoid}
+  .body p{margin:0 0 5pt}
+  .tbl{margin:6pt 0 8pt;break-inside:avoid}
+  table{font-size:8.6pt}
+  th,td{padding:3pt 5pt}
+  .imp{padding:6pt 9pt 2pt;margin:6pt 0;break-inside:auto}
+  .imp h4{break-after:avoid}
+  .imp li,.why{break-inside:avoid}
+  .imp li{margin-bottom:4pt;line-height:1.55}
+  .rel,.src{font-size:8.3pt;margin-top:3pt}
+  .grade,.gtag{font-size:7.8pt;padding:2pt 4pt 1.5pt}
+  .tier,.rl{font-size:7pt;padding:0 2pt}
+  .conf{font-size:7.8pt}
+  .meter i{width:3.5pt;height:7pt}
+  .why,.upd-note{font-size:8.4pt;line-height:1.5;margin-bottom:3pt}
+  .gnote{font-size:9pt}
+  .scales{gap:6pt 16pt;margin:6pt 0 8pt}
+  .scale li{font-size:8.6pt;padding:0}
+  .scale h3{font-size:9pt}
+  .prin{display:none}
+  .lede{padding:10pt 0}
+  .lede-lv{font-size:22pt}
+  .lede-t{font-size:11pt}
+  .ov-grid{gap:16pt;padding:10pt 0 4pt}
+  .top5 li{padding:4pt 0}
+  .top-t{font-size:10.5pt}
+  .num{padding:6pt 8pt}
+  .num-v{font-size:15pt}
+  .ov-cats{display:none}
+  .verify{padding:10pt 0 0}
+  .corr ol{display:none}
+  .grp{margin:10pt 0 0;break-inside:avoid}
+  .grp h3{font-size:12pt}
+  .grp li{padding:4pt 0}
+  #panel-checklist{break-before:page}
+  .foot{margin-top:12pt}
+  a{color:inherit}
+}
+
+/* 내려받은 파일 전용 */
+html:not(.js) .seg,html:not(.js) .prog,html:not(.js) .js-only{display:none !important}
+html:not(.js) .tab[aria-selected="true"]{border-bottom-color:transparent;font-weight:500;color:var(--muted)}
+</style>
+<style id="semsol-briefing-chrome">
+/* ===== SEMSOL briefing chrome (injected) ===== */
+.ss-topbar{background:#16263f;color:#fff;font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:20}
+.ss-topbar-in{max-width:1000px;margin:0 auto;padding:0 16px;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ss-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.ss-brand:hover{text-decoration:none;color:#fff}
+.ss-logo{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:800;letter-spacing:.06em;font-size:15px;color:#fff}
+.ss-logo b{color:#7cc4f5}
+.ss-bri{font-weight:500;color:rgba(255,255,255,.78);font-size:12.5px}
+.ss-topnav{display:flex;align-items:center;gap:7px;font-size:12.5px}
+.ss-topnav a{color:#dbe6f5;text-decoration:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 11px;white-space:nowrap;line-height:1.6}
+.ss-topnav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.ss-topnav a.ss-home{color:#16263f;background:#f5b301;border-color:#f5b301;font-weight:700}
+.ss-topnav a.ss-home:hover{background:#ffc933;color:#16263f}
+.ss-detailfoot{font-family:var(--sans,"Noto Sans KR",sans-serif);margin:8px auto 0;padding:0 16px 44px;max-width:1000px;box-sizing:border-box;color:var(--ink2,#33363b)}
+.ss-detailfoot *{box-sizing:border-box}
+.ss-pager{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;margin:26px 0}
+.ss-pg{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--rule,#d8d3c8);border-radius:10px;background:var(--paper,#fffdf9);text-decoration:none;color:var(--ink,#17191c);min-width:0}
+.ss-pg:hover{border-color:var(--accent,#2e75b6);text-decoration:none}
+.ss-pg.next{text-align:right;align-items:flex-end}
+.ss-pg.all{align-items:center;justify-content:center;text-align:center;border-style:dashed}
+.ss-pg.disabled{opacity:.55;pointer-events:none}
+.ss-pg-k{font-size:12px;color:var(--muted,#6a665e);letter-spacing:.02em}
+.ss-pg-t{font-size:14.5px;font-weight:700;word-break:keep-all}
+.ss-cta{margin-top:8px;border-radius:16px;padding:34px 32px;color:#fff;background:radial-gradient(700px 300px at 90% 0%,rgba(0,113,193,.5),transparent 65%),linear-gradient(135deg,#16263f 0%,#203864 60%,#0b4f86 100%);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.ss-cta .ss-cta-k{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f5b301;margin:0 0 6px}
+.ss-cta h2{font-family:"Noto Sans KR",sans-serif;font-size:24px;font-weight:900;line-height:1.35;margin:0 0 8px;color:#fff;word-break:keep-all}
+.ss-cta .ss-cta-t{margin:0;font-size:14px;line-height:1.7;color:rgba(255,255,255,.82);max-width:560px;word-break:keep-all}
+.ss-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.ss-btn{display:inline-block;padding:11px 20px;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ss-btn-pri{background:#cd3301;color:#fff}
+.ss-btn-pri:hover{background:#b02c00;text-decoration:none;color:#fff}
+.ss-btn-gh{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.ss-btn-gh:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.ss-footnote{margin:20px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted,#6a665e);text-align:center}
+.ss-footnote a{color:var(--link,#1d4f91)}
+@media(max-width:640px){
+  .ss-bri{display:none}
+  .ss-topbar-in{padding:0 12px;min-height:44px}
+  .ss-pager{grid-template-columns:1fr}
+  .ss-pg.next{text-align:left;align-items:flex-start}
+  .ss-cta{padding:26px 22px}
+  .ss-cta h2{font-size:20px}
+}
+</style>
+</head>
+<body>
+<div class="ss-topbar" role="navigation" aria-label="SEMSOL 브리핑 상단 바">
+  <div class="ss-topbar-in">
+    <a class="ss-brand" href="/" aria-label="SEMSOL 홈으로">
+      <span class="ss-logo">SEM<b>SOL</b></span>
+      <span class="ss-bri">CISO 위클리 보안 브리핑</span>
+    </a>
+    <nav class="ss-topnav" aria-label="상단 이동">
+      <a href="/briefings/">← 브리핑 목록</a>
+      <a class="ss-home" href="/">홈으로</a>
+    </nav>
+  </div>
+</div>
+<div id="app" data-issue="2026-W47">
+<header class="mast wrap">
+<div class="mast-top"><span class="brand">Semsol</span><span>주간 보안 정보 · 매주 월요일 발행</span></div>
+<h1 class="mast-title">CISO 위클리 보안 브리핑</h1>
+<div class="mast-meta">
+<div class="issue"><strong>2026년 47주차</strong><span>2026년 11월 16일(월)~22일(일)</span><span>발행 11월 23일(월)</span></div>
+<div class="mast-right"><span class="threat t-high">위협 수준 높음</span>
+<div class="seg" role="group" aria-label="읽기 방식"><button type="button" aria-pressed="true">전체</button><button type="button" aria-pressed="false">훑어보기</button></div></div>
+</div>
+</header>
+<nav class="tabbar" aria-label="분야"><div class="wrap tabs" role="tablist"><a role="tab" id="tab-overview" href="#overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" class="tab">한눈에</a><a role="tab" id="tab-incidents" href="#incidents" aria-controls="panel-incidents" aria-selected="false" tabindex="-1" class="tab">사고<span class="cnt">2</span></a><a role="tab" id="tab-vulns" href="#vulns" aria-controls="panel-vulns" aria-selected="false" tabindex="-1" class="tab">취약점<span class="cnt">2</span></a><a role="tab" id="tab-darkweb" href="#darkweb" aria-controls="panel-darkweb" aria-selected="false" tabindex="-1" class="tab">다크웹<span class="cnt">1</span></a><a role="tab" id="tab-korea" href="#korea" aria-controls="panel-korea" aria-selected="false" tabindex="-1" class="tab">국내<span class="cnt">3</span></a><a role="tab" id="tab-ot" href="#ot" aria-controls="panel-ot" aria-selected="false" tabindex="-1" class="tab">반도체·OT<span class="cnt">3</span></a><a role="tab" id="tab-ai" href="#ai" aria-controls="panel-ai" aria-selected="false" tabindex="-1" class="tab">AI<span class="cnt">2</span></a><a role="tab" id="tab-policy" href="#policy" aria-controls="panel-policy" aria-selected="false" tabindex="-1" class="tab">정책·기관<span class="cnt">2</span></a><a role="tab" id="tab-community" href="#community" aria-controls="panel-community" aria-selected="false" tabindex="-1" class="tab">커뮤니티<span class="cnt">2</span></a><a role="tab" id="tab-checklist" href="#checklist" aria-controls="panel-checklist" aria-selected="false" tabindex="-1" class="tab">체크리스트<span class="cnt">0/13</span></a></div></nav>
+<main class="wrap">
+<section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" class="panel"><div class="lede t-high"><p class="lede-k">이번 주 위협 수준</p><span class="lede-lv">높음</span><p class="lede-t">중국 연계 조직이 vCenter 제로데이를 두 달 넘게 악용했고, KEV에 9건이 올랐으며, 국내에서는 그룹웨어 메신저 업데이트 경로와 한전 시스템이 뚫렸습니다.</p></div><div class="ov-grid"><section><h2 class="blk">이번 주 핵심 5건</h2><ol class="top5"><li><span class="no">1</span><div><a class="top-t" href="#armory">중국 연계 조직, vCenter 제로데이로 가상화 서버 장악</a><div class="top-m"><span class="chip">사고</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">분석·B1</span><span>vCenter 패치와 관리 포트 제한</span></div></div></li><li><span class="no">2</span><div><a class="top-t" href="#kev">KEV 9건 등재…vCenter·시스코 등 기한 23일</a><div class="top-m"><span class="chip">취약점</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">보도·B1</span><span>KEV 등재 제품 즉시 패치</span></div></div></li><li><span class="no">3</span><div><a class="top-t" href="#java4shell">Java4Shell 경보…Java 서버 원격 코드 실행 위험</a><div class="top-m"><span class="chip">취약점</span><span class="gtag" title="출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)">확인·A1</span><span>JDK 수정 빌드 적용</span></div></div></li><li><span class="no">4</span><div><a class="top-t" href="#daou">다우오피스 메신저 업데이트로 악성 파일 유포</a><div class="top-m"><span class="chip">국내</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>DaouSupport 계정 점검</span></div></div></li><li><span class="no">5</span><div><a class="top-t" href="#nvidia">랜섬웨어 조직, 엔비디아 게시…협력사 사고 조사</a><div class="top-m"><span class="chip">반도체·OT</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">보도·B1</span><span>설계 협력사 공유 계정 점검</span></div></div></li></ol></section><section><h2 class="blk">숫자로 본 한 주</h2><div class="nums"><a class="num" href="#kev"><span class="num-v">9건</span><span class="num-l">이번 주 KEV 신규 등재</span><span class="num-n">17일 1건·18일 4건·20일 4건</span></a><a class="num" href="#armory"><span class="num-v">2개월+</span><span class="num-l">vCenter 제로데이 패치 전 악용</span><span class="num-n">9월 초 악용, 11월 19일 패치</span></a><a class="num" href="#kepco"><span class="num-v">152만 건</span><span class="num-l">한전 유출 개인정보</span><span class="num-n">한전ON 65만487명·조달 86만9761명</span></a><a class="num" href="#leaksites"><span class="num-v">6건</span><span class="num-l">유출 사이트 반도체·전자 업체 게시</span><span class="num-n">엔비디아 등 5곳, RansomLook 집계</span></a></div></section></div><section class="ov-cats"><h2 class="blk">분야별 바로 가기</h2><div class="cats"><div class="cat"><a class="cat-h" href="#incidents">사고<span class="cnt">2건</span></a><ul><li><a href="#armory">중국 연계 조직, 원격 지원 장비 거쳐 vCenter 장악</a></li><li><a href="#fbi-ncic">미국 FBI 범죄정보 데이터베이스 침해 정황…수사 착수</a></li></ul></div><div class="cat"><a class="cat-h" href="#vulns">취약점<span class="cnt">2건</span></a><ul><li><a href="#kev">KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</a></li><li><a href="#java4shell">Java 기반 서버에 원격 코드 실행 위험…CISA 즉시 패치 경보</a></li></ul></div><div class="cat"><a class="cat-h" href="#darkweb">다크웹<span class="cnt">1건</span></a><ul><li><a href="#leaksites">유출 사이트 게시 약 356건…엔비디아·AMD 등 반도체 업체 올라</a></li></ul></div><div class="cat"><a class="cat-h" href="#korea">국내<span class="cnt">3건</span></a><ul><li><a href="#kepco">한전 해킹으로 개인정보 152만 건 유출…카드번호까지</a></li><li><a href="#daou">다우오피스 PC메신저 업데이트로 악성 파일 유포</a></li><li><a href="#yellow-umbrella">노란우산 가입자 36만 명 정보 유출…계좌번호 포함</a></li></ul></div><div class="cat"><a class="cat-h" href="#ot">반도체·OT<span class="cnt">3건</span></a><ul><li><a href="#nvidia">랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</a></li><li><a href="#cyfirma">중국 연계 조직, 일본·대만 반도체 공급망 집중 겨냥</a></li><li><a href="#techleak">해외 기술유출 5년간 103건…반도체 18건·중국행 64%</a></li></ul></div><div class="cat"><a class="cat-h" href="#ai">AI<span class="cnt">2건</span></a><ul><li><a href="#gtig-ai">구글 “AI 에이전트가 패치 비교해 공격 코드 자동 제작”</a></li><li><a href="#cursor">AI 업체 해킹이 커서 확장 마켓 오염으로 번져</a></li></ul></div><div class="cat"><a class="cat-h" href="#policy">정책·기관<span class="cnt">2건</span></a><ul><li><a href="#nist-tls">NIST, TLS 지침 개정…양자내성 알고리즘 추가</a></li><li><a href="#nist-ot">NIST OT 보안 지침 개정안…30일 의견 마감</a></li></ul></div><div class="cat"><a class="cat-h" href="#community">커뮤니티<span class="cnt">2건</span></a><ul><li><a href="#nginx2root">nginx 원격 코드 실행 결함 ‘NGINX2Root’ 공개</a></li><li><a href="#fastunlock">잠긴 윈도 PC에서 프로그램 실행 ‘FastUnlock’ 공개</a></li></ul></div></div></section><section class="verify"><h2 class="blk">검증 및 범례</h2><ul class="legend"><li><span class="pill ok">확인</span><span>당사자나 당국이 공식 확인한 사실</span></li><li><span class="pill news">보도</span><span>언론 보도로 전해진 내용</span></li><li><span class="pill ana">분석</span><span>보안업체·연구기관의 분석</span></li><li><span class="pill claim">주장</span><span>해커 조직의 일방적 주장(사실 미확인)</span></li></ul><p class="gnote">기사 머리의 등급(예: B1)은 출처 신뢰도(A~F)와 정보 신빙성(1~6)을, CISO 시사점의 막대는 판단 확신도를 나타냅니다. ‘기준’ 날짜는 그날까지 나온 정보로 썼다는 뜻입니다.</p><div class="scales"><div class="scale"><h3>출처 신뢰도</h3><ol><li title="사안에 권한을 가진 기관·당사자의 공식 발표(정부·규제기관, 표준기구, 제품 벤더 보안 권고, 피해 기업 공식 발표)"><span class="code">A</span><span>완전히 믿을 만함</span></li><li title="검증 이력이 있는 전문 매체·주요 언론, 연구기관·보안업체 원문 보고서, 공개 수집 데이터"><span class="code">B</span><span>대체로 믿을 만함</span></li><li title="출처 표시가 부족하거나 이력이 짧은 매체·집계 사이트, 활동 이력이 긴 랜섬웨어 조직의 게시"><span class="code">C</span><span>꽤 믿을 만함</span></li><li title="틀린 정보를 낸 이력이 있는 출처"><span class="code">D</span><span>대체로 믿기 어려움</span></li><li title="허위 정보를 낸 것으로 확인된 출처"><span class="code">E</span><span>믿을 수 없음</span></li><li title="활동 이력이 없는 신생 조직, 익명 게시물처럼 신뢰도를 판단할 근거가 없는 출처"><span class="code">F</span><span>판단 불가</span></li></ol></div><div class="scale"><h3>정보 신빙성</h3><ol><li title="1차 자료나 서로 독립된 다른 출처로 확인됨"><span class="code">1</span><span>확인됨</span></li><li title="다른 정보와 맞지만 독립된 확인은 일부에 그침"><span class="code">2</span><span>사실일 가능성 큼</span></li><li title="그럴듯하지만 확인되지 않음"><span class="code">3</span><span>사실일 수도 있음</span></li><li title="가능은 하지만 다른 정보와 맞지 않는 부분이 있음"><span class="code">4</span><span>의심스러움</span></li><li title="다른 정보와 어긋남"><span class="code">5</span><span>사실일 가능성 작음</span></li><li title="진위를 판단할 근거가 없음"><span class="code">6</span><span>판단 불가</span></li></ol></div><div class="scale"><h3>판단 확신도</h3><ol><li><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">높음</span><span>1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음</span></li><li><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">중간</span><span>출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함</span></li><li><span class="meter m1" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">낮음</span><span>주장이나 정황에 기대고 있어 새 정보가 나오면 판단이 바뀔 수 있음</span></li></ol></div></div><ul class="method"><li>수치·날짜·기관명이 들어간 문장은 원문 기사와 공지를 열어 대조했습니다. 기사마다 ‘검증 기록’을 펼치면 문장별 근거를 볼 수 있습니다.</li><li>벤더 권고문, 정부·회사 공식 발표, 연구기관 원문 같은 1차 출처를 먼저 찾아 ‘1차’로 표시했습니다. 기사 등급은 핵심 내용을 처음 내놓은 출처의 신뢰도와 다른 출처로 확인된 정도로 매겼습니다.</li><li>매체마다 수치가 다르면 범위로 적었습니다. 해커 조직의 게시물은 ‘주장’으로 표시했고, 언론이 이름을 공개하지 않은 피해 기업은 이름을 싣지 않았습니다.</li></ul><details class="prin"><summary>편집·검증 원칙 전문(10월 23일 갱신)</summary><section><h3>작성 방식과 AI 활용</h3><ul><li>이 브리핑은 공개 출처 자료를 바탕으로 AI(Anthropic의 Claude)를 활용해 초안을 정리하고, 셈솔 보안 편집 기준에 따라 교차 검증·편집해 매주 월요일 발행합니다.</li><li>개별 판단이 필요한 경우 원문 출처를 함께 확인해 주세요. 발행 책임은 발행인(contact@semsol.co.kr)에게 있습니다.</li><li>AI는 출처를 잘못 읽거나 맥락을 놓칠 수 있으므로, 중요한 의사결정 전에는 기사에 연결된 1차 출처를 직접 확인하기를 권장합니다.</li></ul></section><section><h3>출처 원칙</h3><ul><li>기사의 수치와 식별자(CVE 번호 등)는 모두 검증 기록에 근거 출처를 남깁니다.</li><li>벤더 보안 권고, 정부·규제기관 발표, 피해 기업 공식 발표, 연구기관 원문 보고서 같은 1차 출처를 먼저 찾고, 찾은 출처에는 ‘1차’를 표시합니다.</li><li>1차 출처를 열람하지 못하면 보도로 확인한 범위만 쓰고, 그만큼 등급을 낮춰 매깁니다.</li><li>해커 조직의 주장은 ‘주장’으로 표시하고 사실처럼 쓰지 않습니다. 피해 기업 이름은 언론이나 보안업체가 이미 공개한 경우에만 적습니다.</li><li>매체마다 수치가 다르면 하나를 고르지 않고 범위로 적으며, 차이는 검증 기록에 남깁니다.</li></ul></section><section><h3>등급 표기</h3><ul><li>기사마다 ‘B1’처럼 영문자와 숫자로 된 등급을 붙입니다. 영문자는 기사 핵심 내용을 처음 내놓은 출처의 신뢰도이고, 숫자는 그 내용이 다른 출처로 얼마나 확인됐는지를 나타내는 정보 신빙성입니다.</li><li>원출처를 직접 열람하지 못하고 보도로만 접한 경우에는 영문자를 그 보도 매체의 등급보다 높게 매기지 않습니다.</li><li>출처 목록의 ‘1차’는 원출처라는 뜻이고, 이름 옆 영문자는 그 출처의 신뢰도입니다.</li><li>NATO와 여러 나라 정보기관이 쓰는 애드미럴티 체계(Admiralty System)를 따랐습니다.</li></ul><div class="scale"><h3>출처 신뢰도</h3><ol><li><span class="code">A</span><span>완전히 믿을 만함: 사안에 권한을 가진 기관·당사자의 공식 발표(정부·규제기관, 표준기구, 제품 벤더 보안 권고, 피해 기업 공식 발표)</span></li><li><span class="code">B</span><span>대체로 믿을 만함: 검증 이력이 있는 전문 매체·주요 언론, 연구기관·보안업체 원문 보고서, 공개 수집 데이터</span></li><li><span class="code">C</span><span>꽤 믿을 만함: 출처 표시가 부족하거나 이력이 짧은 매체·집계 사이트, 활동 이력이 긴 랜섬웨어 조직의 게시</span></li><li><span class="code">D</span><span>대체로 믿기 어려움: 틀린 정보를 낸 이력이 있는 출처</span></li><li><span class="code">E</span><span>믿을 수 없음: 허위 정보를 낸 것으로 확인된 출처</span></li><li><span class="code">F</span><span>판단 불가: 활동 이력이 없는 신생 조직, 익명 게시물처럼 신뢰도를 판단할 근거가 없는 출처</span></li></ol></div><div class="scale"><h3>정보 신빙성</h3><ol><li><span class="code">1</span><span>확인됨: 1차 자료나 서로 독립된 다른 출처로 확인됨</span></li><li><span class="code">2</span><span>사실일 가능성 큼: 다른 정보와 맞지만 독립된 확인은 일부에 그침</span></li><li><span class="code">3</span><span>사실일 수도 있음: 그럴듯하지만 확인되지 않음</span></li><li><span class="code">4</span><span>의심스러움: 가능은 하지만 다른 정보와 맞지 않는 부분이 있음</span></li><li><span class="code">5</span><span>사실일 가능성 작음: 다른 정보와 어긋남</span></li><li><span class="code">6</span><span>판단 불가: 진위를 판단할 근거가 없음</span></li></ol></div></section><section><h3>판단 확신도</h3><ul><li>CISO 시사점마다 판단 확신도를 높음·중간·낮음으로 적고, 그렇게 판단한 근거를 함께 밝힙니다.</li><li>판단을 바꿀 수 있는 다른 해석이 있으면 ‘다른 해석’으로 적습니다.</li><li>판단 확신도는 시사점이 기대는 정보의 질과 추론의 탄탄함을 뜻하며, 사건이 일어날 가능성과는 다른 개념입니다.</li></ul><div class="scale"><ol><li><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">높음</span><span>1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음</span></li><li><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">중간</span><span>출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함</span></li><li><span class="meter m1" aria-hidden="true"><i></i><i></i><i></i></span><span class="code">낮음</span><span>주장이나 정황에 기대고 있어 새 정보가 나오면 판단이 바뀔 수 있음</span></li></ol></div></section><section><h3>가능성 표현</h3><ul><li>가능성을 말할 때는 아래 표현을 정해진 범위의 뜻으로만 씁니다. 미국 정보기관 분석 기준(ICD 203)의 표현 체계를 따랐습니다.</li><li>한 문장 안에서 가능성 표현과 판단 확신도를 함께 쓰지 않습니다.</li></ul><div class="scale"><ol><li><span class="code">거의 확실</span><span>95~99%</span></li><li><span class="code">가능성 매우 큼</span><span>80~95%</span></li><li><span class="code">가능성 큼</span><span>55~80%</span></li><li><span class="code">반반</span><span>45~55%</span></li><li><span class="code">가능성 작음</span><span>20~45%</span></li><li><span class="code">가능성 매우 작음</span><span>5~20%</span></li><li><span class="code">가능성 거의 없음</span><span>1~5%</span></li></ol></div></section><section><h3>정보 기준 시각</h3><ul><li>기사마다 ‘기준’ 날짜를 적습니다. 그 날짜까지 나온 정보로 썼다는 뜻이며, 이후 상황은 반영되지 않았을 수 있습니다.</li></ul></section><section><h3>수정 원칙</h3><ul><li>발행 뒤 사실관계를 고치면 해당 기사에 ‘수정’ 표시와 날짜를 붙이고, 무엇을 고쳤는지 기사 안에 밝힙니다.</li><li>맞춤법이나 표현만 다듬은 경우는 따로 표시하지 않습니다.</li></ul></section><section><h3>의견과 정정 요청</h3><ul><li>기사에 대한 다른 견해나 정정 요청은 발행인(contact@semsol.co.kr)에게 보내 주면 확인해 반영합니다.</li></ul></section><section><h3>데이터 출처</h3><ul><li>랜섬웨어 유출 사이트 집계는 RansomLook 공개 데이터(CC BY 4.0)를 두 번 조회해 결과가 같을 때만 씁니다. 집계는 협정 세계시(UTC) 기준입니다.</li><li>유출 사이트 게시물은 해커 조직의 주장일 뿐이며, 실제 피해를 뜻하지 않습니다.</li></ul></section></details></section></section>
+<section role="tabpanel" id="panel-incidents" aria-labelledby="tab-incidents" class="panel"><header class="sec-head"><p class="sec-k">사고</p><h2 class="sec-title">글로벌 보안사고</h2><p class="sec-lead">중국 연계 조직이 원격 지원 장비를 거쳐 vCenter를 장악하고 가상 서버 데이터를 빼냈습니다. 미국 FBI의 범죄정보 데이터베이스도 침해 정황이 드러났습니다.</p><nav class="jump" aria-label="사고 기사 목록"><a href="#armory"><span class="jn">1</span><span>중국 연계 조직, 원격 지원 장비 거쳐 vCenter 장악</span></a><a href="#fbi-ncic"><span class="jn">2</span><span>미국 FBI 범죄정보 데이터베이스 침해 정황…수사 착수</span></a></nav></header><article id="armory" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 19일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 20일</span></div><h3 class="hl">중국 연계 조직, 원격 지원 장비 거쳐 vCenter 장악</h3><div class="body"><p>구글 위협 인텔리전스 그룹(GTIG)과 맨디언트(Mandiant)는 중국 연계 첩보 조직 ARMORY CASTLE(옛 UNC5221)이 VMware vCenter 제로데이 <span class="nw">CVE-2026-123890</span>을 9월 초부터 악용했다고 19일 밝혔습니다. 브로드컴(Broadcom)은 같은 날 VMSA-2026-0009로 패치를 냈습니다. 공격 조직은 원격 지원 장비 BeyondTrust Remote Support의 제로데이 <span class="nw">CVE-2026-102764</span>로 처음 들어왔습니다. 이어 EDR이 없는 내부 리눅스 장비를 거쳐 vCenter 관리자 계정을 만들고 SAML 서명 키를 빼냈습니다. ESXi에 접속해 가상 서버 디스크에서 액티브 디렉터리 데이터베이스와 레지스트리 파일도 꺼냈습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>vCenter를 9.1.1.0200·9.0.2.0200·8.0 U3m 등 수정 버전으로 올리고 443·2012·22·5480번 포트를 관리망에서만 열기를 권장합니다. 우회책은 없습니다.</li><li>팹 가상화 서버에는 MES와 장비 연동 서버가 함께 올라가는 경우가 많습니다. vCenter가 뚫리면 공정 시스템 전체가 위험해지므로 원격 지원 장비와 장비 유지보수 원격 접속 경로를 함께 점검할 필요가 있습니다.</li><li>패치 전 노출됐던 vCenter는 침해를 가정하고 SSO 관리자 계정, SAML 서명 키, ESXi root 키 변경과 침해 지표 조사가 필요합니다.</li></ul><p class="why"><span class="lbl">근거</span>보안업체 원문 분석, 벤더 패치 공지를 전한 정부 권고, CISA KEV 등재</p><p class="why"><span class="lbl">다른 해석</span>피해 업종과 국가가 공개되지 않아 국내 기업이 표적에 들었는지는 확인되지 않았습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#kev"><span class="chip">취약점</span>KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</a><a href="#nvidia"><span class="chip">반도체·OT</span>랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</a></p><p class="src"><span class="lbl">출처</span><a href="https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1185" target="_blank" rel="noopener noreferrer" title="VMware 보안 권고 AV26-1185(vCenter 실제 악용)"><span class="tier">1차</span>캐나다 사이버보안센터 11/19<span class="rl" title="출처 신뢰도 A(완전히 믿을 만함)">A</span></a><a href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere" target="_blank" rel="noopener noreferrer" title="ARMORY CASTLE의 vSphere 공격 분석"><span class="tier">1차</span>GTIG 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/" target="_blank" rel="noopener noreferrer" title="vCenter 제로데이, 패치 전 수개월 악용">Help Net Security 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://cybersecuritynews.com/hackers-exploit-vmware-vcenter-0-day/" target="_blank" rel="noopener noreferrer" title="vCenter 제로데이로 관리자 계정 탈취·가상 서버 데이터 유출">Cyber Security News 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 4건</summary><ol><li>GTIG·맨디언트 11월 19일 게시: ARMORY CASTLE(옛 UNC5221, 중국 연계 의심 첩보 조직), CVE-2026-123890을 2026년 9월 초(early Sep) BONESAW로 악용, 초기 침투는 BeyondTrust Remote Support 제로데이 CVE-2026-102764(BT26-05 패치), SSO 관리자 계정 생성, SAML STS 서명 키 추출, ESXi 접속 후 게스트 VM에서 NTDS·SYSTEM·SECURITY·DNS 파일 추출, 포트 443·2012·22·5480 접근 제한 권고<span class="by">근거: GTIG 11/19</span></li><li>캐나다 사이버보안센터 AV26-1185(11월 19일, 20일 갱신): VMSA-2026-0009, CVE-2026-123890 실제 악용 보도 언급, 수정 버전 9.1.1.0200·9.0.2.0200·8.0 U3m, CVF 5.2.5, 20일 CISA KEV 등재 반영<span class="by">근거: 캐나다 사이버보안센터 11/19</span></li><li>Broadcom 11월 19일 패치, 우회책 없음(no workarounds), 최소 9월 초부터 악용, 패치까지 2개월 이상, 맨디언트가 발견<span class="by">근거: Help Net Security 11/20</span></li><li>공격 조직이 EDR 없는 내부 리눅스 장비를 거쳐 vCenter로 이동, Active Directory 데이터·레지스트리 파일 열람, 피해 업종·국가 미공개<span class="by">근거: Cyber Security News 11/20</span></li></ol></details></article><article id="fbi-ncic" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 20일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 22일</span></div><h3 class="hl">미국 FBI 범죄정보 데이터베이스 침해 정황…수사 착수</h3><div class="body"><p>미국 CNN은 연방수사국(FBI)이 전국 범죄정보센터(NCIC) 데이터베이스의 침해 정황을 조사하고 있다고 20일 보도했습니다. NCIC는 수배·체포영장·신원 조회 정보를 전국 수사기관이 함께 쓰는 시스템입니다. 어떤 정보에 접근했는지, 공격 주체가 누구인지는 공개되지 않았습니다. FBI는 9월에도 해킹 조직 샤이니헌터스(ShinyHunters)에 채용 사이트 직원 정보를 빼앗겼습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>수사기관 정보가 위조되거나 새면 신원 조회와 출입 심사에 쓰는 외부 정보의 신뢰도가 떨어집니다. 외부 기관 조회 결과에 기대는 인사·보안 절차는 교차 확인 단계를 두기를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>복수 언론 보도, 당국 공식 발표 없음</p><p class="why"><span class="lbl">다른 해석</span>FBI가 공식 확인하지 않아 실제 데이터 유출인지 시스템 이상인지는 아직 판단하기 어렵습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#kepco"><span class="chip">국내</span>한전 해킹으로 개인정보 152만 건 유출…카드번호까지</a></p><p class="src"><span class="lbl">출처</span><a href="https://wsvn.com/news/us-world/fbi-investigates-ncic-breach/" target="_blank" rel="noopener noreferrer" title="FBI, 범죄정보 데이터베이스 침해 조사">WSVN(CNN 전재) 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.kmib.co.kr/article/20261122500004" target="_blank" rel="noopener noreferrer" title="FBI까지 해킹 추정 공격…美 보안 사고 잇따라">국민일보 11/22<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>CNN 11월 20일: FBI가 NCIC(National Crime Information Center) 침해 정황 조사, 최근 며칠 사이 발견, 접근 정보 범위 미공개, 공격 주체 미확인, FBI는 논평 요청에 즉시 응답하지 않음, 9월 ShinyHunters가 FBI 채용 사이트 직원 정보 탈취<span class="by">근거: WSVN(CNN 전재) 11/20</span></li><li>CNN·AP 20일(현지시간) 보도, NCIC는 수배자·체포영장·범죄 이력·신원 조회 정보 관리, 피해 규모 미파악<span class="by">근거: 국민일보 11/22</span></li></ol></details></article></section><section role="tabpanel" id="panel-vulns" aria-labelledby="tab-vulns" class="panel"><header class="sec-head"><p class="sec-k">취약점</p><h2 class="sec-title">취약점·제로데이</h2><p class="sec-lead">이번 주 가장 급한 일은 vCenter 패치입니다. CISA는 KEV에 9건을 올렸고, Java 실행 환경 결함 Java4Shell에는 즉시 패치를 권고했습니다.</p><nav class="jump" aria-label="취약점 기사 목록"><a href="#kev"><span class="jn">1</span><span>KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</span></a><a href="#java4shell"><span class="jn">2</span><span>Java 기반 서버에 원격 코드 실행 위험…CISA 즉시 패치 경보</span></a></nav></header><article id="kev" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 17~20일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 21일</span></div><h3 class="hl">KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</h3><div class="body"><p>미국 사이버보안·인프라보안청(CISA)은 이번 주 실제 악용 취약점 목록(KEV)에 9건을 올렸습니다. 17일 1건, 18일 4건, 20일 4건입니다. 20일 등재한 vCenter·시스코 Expressway·Apache Roller·SAP NetWeaver 4건의 연방기관 조치 기한은 23일입니다. 18일 등재한 LiteLLM은 AI 모델 접근 키를 관리자 권한으로 높이는 데 악용됐다고 GTIG가 밝혔습니다.</p><figure class="tbl"><figcaption>실제 악용 중인 취약점</figcaption><div class="tblwrap"><table><thead><tr><th scope="col">제품</th><th scope="col">취약점</th><th scope="col">상황</th><th scope="col">조치</th></tr></thead><tbody><tr><th scope="row">VMware vCenter</th><td><span class="nw">CVE-2026-123890</span></td><td>20일 KEV 등재, 9월 초부터 제로데이 악용</td><td>9.1.1.0200·8.0 U3m 등</td></tr><tr><th scope="row">시스코 Expressway</th><td><span class="nw">CVE-2026-76466</span></td><td>20일 KEV 등재, 러시아 기관 침해에 악용</td><td>X15.5.20</td></tr><tr><th scope="row">Apache Roller</th><td><span class="nw">CVE-2026-129448</span></td><td>20일 KEV 등재, 무인증 원격 코드 실행</td><td>6.1.6</td></tr><tr><th scope="row">SAP NetWeaver 포털</th><td><span class="nw">CVE-2025-42884</span></td><td>20일 KEV 등재</td><td>SAP Note 3660969</td></tr><tr><th scope="row">Apache Axis 1.x</th><td><span class="nw">CVE-2026-90436</span></td><td>18일 KEV 등재, N-central·컨플루언스 공격</td><td>지원 종료, Axis 2 전환</td></tr><tr><th scope="row">시놀로지 DSM</th><td><span class="nw">CVE-2024-10441</span></td><td>18일 KEV 등재, C3RB3R 랜섬웨어 유포</td><td>벤더 패치</td></tr><tr><th scope="row">BerriAI LiteLLM</th><td><span class="nw">CVE-2026-40217</span></td><td>18일 KEV 등재, AI 계정 탈취(LLMjacking)</td><td>벤더 패치</td></tr><tr><th scope="row">REDCap</th><td><span class="nw">CVE-2026-90817</span></td><td>18일 KEV 등재, 암호화폐 채굴</td><td>벤더 패치</td></tr><tr><th scope="row">Puppet Enterprise</th><td><span class="nw">CVE-2026-115731</span></td><td>17일 KEV 등재</td><td>2026.0.1 등</td></tr><tr><th scope="row">BeyondTrust Remote Support</th><td><span class="nw">CVE-2026-102764</span></td><td>vCenter 공격의 첫 침투 경로</td><td>BT26-05</td></tr><tr><th scope="row">N-able N-central</th><td><span class="nw">CVE-2026-129271</span>~129287</td><td>4EverAble2Shell로 채굴 악성코드 유포</td><td>2026.4 HF4</td></tr></tbody></table></div></figure><p>N-able은 16일 N-central 2026.4 HF3로 17건을 고치고 Legacy API 설정을 없앴습니다. 20일 HF4에는 Java4Shell 수정도 넣었습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>인터넷에 노출된 vCenter·Expressway·Roller는 오늘 안에 패치 여부를 확인하기를 권장합니다. 패치가 늦었다면 관리자 계정과 웹셸 흔적을 점검할 필요가 있습니다.</li><li>Apache Axis 1은 지원이 끝나 패치가 나오지 않습니다. 사내 레거시 시스템과 장비 업체 제품에 Axis 1이 들어 있는지 확인하는 조치가 필요합니다.</li></ul><p class="why"><span class="lbl">근거</span>CISA KEV 등재를 전한 복수 매체·추적표 일치, 벤더 수정 버전 공지</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#armory"><span class="chip">사고</span>중국 연계 조직, 원격 지원 장비 거쳐 vCenter 장악</a><a href="#java4shell"><span class="chip">취약점</span>Java 기반 서버에 원격 코드 실행 위험…CISA 즉시 패치 경보</a><a href="#gtig-ai"><span class="chip">AI</span>구글 “AI 에이전트가 패치 비교해 공격 코드 자동 제작”</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.dailyciso.com/kev" target="_blank" rel="noopener noreferrer" title="CISA KEV 등재 추적표">Daily CISO 11/21<span class="rl" title="출처 신뢰도 C(꽤 믿을 만함)">C</span></a><a href="https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html" target="_blank" rel="noopener noreferrer" title="CISA, vCenter·시스코·아파치 취약점 악용 경고">The Hacker News 11/21<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://securityonline.info/cisa-kev-catalog-vcenter-cisco-expressway/" target="_blank" rel="noopener noreferrer" title="CISA KEV에 vCenter·SAP·Expressway·Roller 등재">SecurityOnline 11/21<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html" target="_blank" rel="noopener noreferrer" title="CISA, 랜섬웨어·채굴·LLMjacking 연계 4건 경고">The Hacker News 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://securityaffairs.com/203377/hacking/u-s-cisa-adds-perforce-puppet-enterprise-flaw-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer" title="CISA, Puppet Enterprise 취약점 KEV 등재">Security Affairs 11/18<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html" target="_blank" rel="noopener noreferrer" title="N-able, N-central 취약점 17건 수정">The Hacker News 11/17<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 7건</summary><ol><li>KEV 등재: 11월 17일 1건(CVE-2026-115731 Puppet Enterprise, 기한 12월 1일), 18일 4건(CVE-2026-90817 REDCap, CVE-2026-90436 Apache Axis, CVE-2026-40217 LiteLLM, CVE-2024-10441 시놀로지 DSM), 20일 4건(CVE-2026-76466 시스코 Expressway, CVE-2026-129448 Apache Roller, CVE-2026-123890 VMware vCenter, CVE-2025-42884 SAP NetWeaver, 기한 11월 23일), 14~16일·21~23일 등재 없음, 합계 9건<span class="by">근거: Daily CISO 11/21</span></li><li>20일 등재 4건 기한 11월 23일(BOD 26-04), CVE-2026-76466은 F6가 러시아 기관 침해에 악용 확인, CVE-2026-129448 무인증 원격 코드 실행, CVE-2026-123890은 BeyondTrust CVE-2026-102764와 함께 악용<span class="by">근거: The Hacker News 11/21</span></li><li>수정: vCenter 9.1.1.0200·9.0.2.0200·8.0 U3m, Apache Roller 6.1.6(같은 기사 표에는 6.1.5), 시스코 Expressway X15.5.20, SAP Note 3660969<span class="by">근거: SecurityOnline 11/21</span></li><li>18일 등재: CVE-2026-90436 Apache Axis 1.x는 지원 종료(end-of-life)로 패치 없음, Axis 2 전환 권고, N-central·컨플루언스 공격에 악용, CVE-2026-90817 REDCap 암호화폐 채굴(XMRig), CVE-2026-40217 LiteLLM은 GTIG가 LLMjacking에 악용 확인(추론 키를 관리자 권한으로 상승), CVE-2024-10441 시놀로지 DSM C3RB3R 랜섬웨어<span class="by">근거: The Hacker News 11/19</span></li><li>CVE-2026-115731 Puppet Enterprise, CISA 경고 11월 17일, 수정 버전 2026.0.1·2025.12.1·2023.8.13<span class="by">근거: Security Affairs 11/18</span></li><li>N-central 2026.4 HF3(릴리스 노트 11월 16일): 17건 CVE-2026-129271~CVE-2026-129287 수정, Legacy API 설정 제거, 4EverAble2Shell로 암호화폐 채굴 악성코드 유포, 11월 20일 HF4에 CVE-2026-114938(Java4Shell) 수정 포함<span class="by">근거: The Hacker News 11/17</span></li><li>BeyondTrust Remote Support CVE-2026-102764는 BT26-05로 패치, vCenter 공격의 초기 침투 경로(GTIG 분석 기사 참조), 이번 주 MS·오라클 정기 패치 해당 없음<span class="by">근거: The Hacker News 11/21, 웹 검색 11/23</span></li></ol></details></article><article id="java4shell" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 A1. 출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>A1</b></span><span>11월 17~20일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 20일</span></div><h3 class="hl">Java 기반 서버에 원격 코드 실행 위험…CISA 즉시 패치 경보</h3><div class="body"><p>CISA는 17일 Java 실행 환경(JDK)의 Base64 디코더 결함 <span class="nw">CVE-2026-114938</span>(Java4Shell)에 즉시 패치를 권고했습니다. 조작한 입력으로 JVM을 멈추게 하거나 인증 없이 원격 코드를 실행할 수 있습니다. AVX-512 기능이 있는 x86-64 서버의 HotSpot JVM이 대상이며 CVSS는 8.1입니다. 연구자들은 키클록·지라·컨플루언스·젠킨스 기본 설정에서 원격 코드 실행을 시연했습니다. CISA는 실제 악용 증거가 없다고 했지만 watchTowr 등은 공격 시도를 관측했습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>Java는 다른 제품 안에 묶여 있어 자산 목록에 따로 나오지 않습니다. 인터넷에 노출된 Java 애플리케이션부터 JDK 공급자와 빌드 번호를 확인하고 수정 빌드로 올리기를 권장합니다.</li><li>반도체 MES와 장비 연동 서버는 Java 기반이 많고 장비 업체가 런타임을 함께 배포합니다. 업체별 패치 일정을 받아 두고, 즉시 패치가 어려우면 JVM 옵션 -XX:UseAVX=2 같은 임시 완화책을 검토할 필요가 있습니다.</li></ul><p class="why"><span class="lbl">근거</span>정부 기관 경보 2건, 벤더 권고를 정리한 보안업체 분석 일치</p><p class="why"><span class="lbl">다른 해석</span>AVX-512 VBMI 기능이 없는 CPU나 패치된 배포판은 영향이 없어 실제 노출 범위는 서버마다 다릅니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#kev"><span class="chip">취약점</span>KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</a><a href="#nginx2root"><span class="chip">커뮤니티</span>nginx 원격 코드 실행 결함 ‘NGINX2Root’ 공개</a></p><p class="src"><span class="lbl">출처</span><a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4332a87" target="_blank" rel="noopener noreferrer" title="Java 치명적 취약점 즉시 패치 권고"><span class="tier">1차</span>CISA 11/17<span class="rl" title="출처 신뢰도 A(완전히 믿을 만함)">A</span></a><a href="https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-166/" target="_blank" rel="noopener noreferrer" title="Java 제품 고위험 취약점 경보 AL-2026-166"><span class="tier">1차</span>싱가포르 사이버보안청 11/18<span class="rl" title="출처 신뢰도 A(완전히 믿을 만함)">A</span></a><a href="https://asec.ahnlab.com/ko/96685" target="_blank" rel="noopener noreferrer" title="Java4Shell: JDK Base64 처리 취약점 분석"><span class="tier">1차</span>안랩 ASEC 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html" target="_blank" rel="noopener noreferrer" title="CISA, Java4Shell 즉시 패치 촉구">The Hacker News 11/18<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 4건</summary><ol><li>CISA 11월 17일: CVE-2026-114938 Java4Shell, Base64 디코더 메모리 손상, x86-64 HotSpot JVM, 조작한 Base64 입력으로 JVM 충돌·무인증 원격 코드 실행 가능, 제3자 제품·컨테이너에 묶인 JDK 목록화와 인터넷 노출 시스템 우선 패치 권고<span class="by">근거: CISA 11/17</span></li><li>싱가포르 CSA 11월 18일: CVSS 8.1, AVX-512 지원 x86-64 대상, 키클록·지라·컨플루언스·젠킨스·JFrog·PingFederate 기본 설정에서 원격 코드 실행 시연<span class="by">근거: 싱가포르 사이버보안청 11/18</span></li><li>ASEC 11월 20일: 영향·수정 빌드 표(예: Java SE 17.0.21.0.3 → 17.0.21.1), 임시 완화 -XX:-UseBASE64Intrinsics 또는 -XX:UseAVX=2<span class="by">근거: 안랩 ASEC 11/20</span></li><li>CISA는 실제 악용 증거 없다고 밝힘, watchTowr 허니팟에서 공격 시도, Previdian 센서에서 시도 9건 관측<span class="by">근거: The Hacker News 11/18</span></li></ol></details></article></section><section role="tabpanel" id="panel-darkweb" aria-labelledby="tab-darkweb" class="panel"><header class="sec-head"><p class="sec-k">다크웹</p><h2 class="sec-title">다크웹 동향</h2><p class="sec-lead">이번 주 유출 사이트 게시물은 약 356건으로 늘었습니다. 엔비디아와 미국 반도체 업체, 한국 전자 그룹도 목록에 올랐지만 실제 침해는 확인되지 않았습니다.</p></header><article id="leaksites" class="art"><div class="meta"><span class="pill claim" title="해커 조직의 일방적 주장(사실 미확인)">주장</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 16~22일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 23일</span></div><h3 class="hl">유출 사이트 게시 약 356건…엔비디아·AMD 등 반도체 업체 올라</h3><div class="body"><p>RansomLook 집계로 이번 주 랜섬웨어 조직 유출 사이트의 새 게시물은 약 356건입니다. 지난주(11월 9~15일) 재집계치 335건보다 21건 많습니다. n0n이 93건으로 3주째 가장 많았습니다. 지난주 50건을 올린 Inc Ransom은 12건으로 줄었습니다. 게시물은 해커 조직의 일방적 주장으로 실제 피해는 확인되지 않았습니다.</p><figure class="tbl"><figcaption>게시 상위 5개 조직</figcaption><div class="tblwrap"><table><thead><tr><th scope="col">순위</th><th scope="col">조직</th><th scope="col">게시(건)</th><th scope="col">특징</th></tr></thead><tbody><tr><th scope="row">1</th><td>n0n</td><td>93</td><td>지난주 87건</td></tr><tr><th scope="row">2</th><td>The Gentlemen</td><td>25</td><td>엔비디아 게시, 지난주 23건</td></tr><tr><th scope="row">3</th><td>Vortex</td><td>22</td><td>전자부품 업체 게시, 지난주 20건</td></tr><tr><th scope="row">4</th><td>Qilin</td><td>19</td><td>지난주 12건</td></tr><tr><th scope="row">5</th><td>PixelLeaks</td><td>15</td><td>지난주 20건</td></tr></tbody></table></div></figure><p>반도체·전자 업체 게시는 6건입니다. The Gentlemen은 18일 엔비디아를 올렸고, Inception은 미국 반도체 업체 1곳을 올렸습니다. HYFLOCK은 22일 한국 전자 그룹 1곳의 데이터 1TB를 가졌다고 주장했습니다. 언론이 거명하지 않은 곳은 이름을 싣지 않았습니다.</p><figure class="tbl"><figcaption>관점별 결과</figcaption><div class="tblwrap"><table><thead><tr><th scope="col">관점</th><th scope="col">이번 주</th><th scope="col">비고</th></tr></thead><tbody><tr><th scope="row">워치리스트(자사·고객사·협력사)</th><td>이번 주차 미적용</td><td>사내 수집기에서 별도 확인</td></tr><tr><th scope="row">한국 관련</th><td>2곳(전자 그룹 1곳, 바이오 기업 1곳)</td><td>.kr 도메인 게시 없음, 실제 침해 미확인</td></tr><tr><th scope="row">반도체·소부장·전자</th><td>6건·5곳(엔비디아, 미국 반도체 1곳, 한국 전자 그룹 1곳, 전자부품 2곳)</td><td>웨이퍼·소재·장비 업체 게시 없음</td></tr><tr><th scope="row">신규 조직</th><td>19곳·약 57건</td><td>지난주 게시 없던 조직</td></tr></tbody></table></div><p class="tnote">출처: RansomLook 공개 API(CC BY 4.0), 11월 23일 두 차례 조회. 전체 건수는 두 번 모두 356건이었지만 조직별 건수 1곳이 달라 ‘약’을 붙였습니다. 지난주 건수는 늦게 수집된 게시가 더해져 지난 호(약 329건)보다 늘었습니다. 시각은 UTC 기준입니다.</p></figure></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>반도체 설계·전자부품 업체가 잇따라 목록에 올랐습니다. 고객사나 협력사가 등재되면 설계 파일 공유 경로와 공유 계정을 먼저 점검하기를 권장합니다.</li><li>HYFLOCK은 암호화 결함이 알려진 신생 조직입니다. 대기업 이름을 내건 게시는 과장일 수 있어 공식 확인 전까지 내부 침해 조사와 대외 대응을 분리할 필요가 있습니다.</li></ul><p class="why"><span class="lbl">근거</span>공개 수집 데이터 2회 집계, 게시 내용 자체는 미확인</p><p class="why"><span class="lbl">다른 해석</span>게시 시각은 수집 시각이어서 실제 공격 시점과 다르고, 대기업 이름을 내건 게시가 다른 회사의 데이터일 수도 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#nvidia"><span class="chip">반도체·OT</span>랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.ransomlook.io/api/posts?days=16" target="_blank" rel="noopener noreferrer" title="공개 API 게시물 데이터(CC BY 4.0)"><span class="tier">1차</span>RansomLook 11/23<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims" target="_blank" rel="noopener noreferrer" title="엔비디아, Gentlemen 랜섬웨어 주장 조사">BleepingComputer 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 5건</summary><ol><li>11월 16~22일(UTC) 신규 게시: 1차·2차 조회 모두 356건(일별 128·49·67·40·42·19·11). 지난주 11월 9~15일 재집계 335건(두 조회 일치), 증가 21건. 지난 호 집계 약 329건<span class="by">근거: RansomLook 11/23</span></li><li>상위: n0n 93건(지난주 87건), The Gentlemen 25건(지난주 23건), Vortex 22건(지난주 20건), Qilin 19건(지난주 12건), PixelLeaks 15건(지난주 20건), Inc Ransom 12건(지난주 50건), 두 조회 일치. rhysida는 10건과 12건으로 조회마다 달라 &#x27;약&#x27; 표기<span class="by">근거: RansomLook 11/23</span></li><li>반도체·전자 게시 6건·5곳: the gentlemen의 NVIDIA(11월 18일), inception의 미국 반도체 업체 1곳(11월 17일), hyflock의 한국 전자 그룹 1곳 &#x27;Samsung Group: 1TB&#x27;(11월 22일), vortex의 전자 커넥터 업체 1곳 2건(11월 17·20일), majinahanashi의 전자 업체 1곳(11월 20일). 웨이퍼·포토레지스트·특수가스·세라믹 게시 없음. 한국 관련 2곳(hyflock 전자 그룹, everest의 바이오 기업 1곳), .kr 도메인 없음. 지난주 게시 없던 조직 19곳 합계 약 57건. 11월 23일 2회 조회, CC BY 4.0<span class="by">근거: RansomLook 11/23</span></li><li>엔비디아 게시는 증거 미공개, 엔비디아는 시스템 침해 징후 없다고 밝힘<span class="by">근거: BleepingComputer 11/19</span></li><li>HYFLOCK은 2026년 3월 처음 관측, 10월 빌드 암호화 결함(Check Point), 언론이 AMD·삼성·전자부품 업체 게시를 거명한 보도는 찾지 못함<span class="by">근거: 웹 검색 11/23</span></li></ol></details></article></section><section role="tabpanel" id="panel-korea" aria-labelledby="tab-korea" class="panel"><header class="sec-head"><p class="sec-k">국내</p><h2 class="sec-title">국내 동향 (KISA·개인정보위·국내 사고)</h2><p class="sec-lead">한국전력공사가 해킹으로 개인정보 152만 건을 유출했습니다. 그룹웨어 다우오피스의 메신저 업데이트 경로로 기업 PC에 악성 파일이 깔렸습니다.</p><nav class="jump" aria-label="국내 기사 목록"><a href="#kepco"><span class="jn">1</span><span>한전 해킹으로 개인정보 152만 건 유출…카드번호까지</span></a><a href="#daou"><span class="jn">2</span><span>다우오피스 PC메신저 업데이트로 악성 파일 유포</span></a><a href="#yellow-umbrella"><span class="jn">3</span><span>노란우산 가입자 36만 명 정보 유출…계좌번호 포함</span></a></nav></header><article id="kepco" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 20~22일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 22일</span></div><h3 class="hl">한전 해킹으로 개인정보 152만 건 유출…카드번호까지</h3><div class="body"><p>한국전력공사는 고객 서비스 플랫폼 ‘한전ON’과 전자조달시스템(SRM)이 외부 공격을 받아 개인정보 약 152만 건이 유출됐다고 22일 밝혔습니다. 한전ON에서는 65만487명의 주민등록번호, 계좌번호, 카드번호 등 12개 항목이 새어 나갔습니다. 조달시스템 이용자 86만9761명도 유출 대상에 넣었습니다. 한전은 20일 무단 접근을 파악해 접속을 막고 개인정보보호위원회에 신고했습니다. 국가정보원 등과 공동 조사 중이며 경찰에 수사를 의뢰했습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>한전 협력사 대표자와 직원 정보도 유출 대상입니다. 한전과 거래하는 제조업체는 한전·조달 사칭 메일과 계좌 변경 요청에 대한 임직원 경보가 필요합니다.</li><li>공공기관 공개 서비스의 일부 기능이 뚫렸습니다. 외부 공개 웹 기능의 인증·조회 권한 점검을 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>당사자 공식 발표를 전한 복수 언론 보도 일치</p><p class="why"><span class="lbl">다른 해석</span>조달시스템 이용자는 유출 범위를 특정하지 못해 전원을 대상에 넣은 것이어서 실제 유출 인원은 더 적을 수 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#yellow-umbrella"><span class="chip">국내</span>노란우산 가입자 36만 명 정보 유출…계좌번호 포함</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.boannews.com/news/articleView.html?idxno=147429" target="_blank" rel="noopener noreferrer" title="한전, 한전ON·조달망 뚫려 개인정보 152만여 건 유출">보안뉴스 11/22<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.fnnews.com/news/202611221824548243" target="_blank" rel="noopener noreferrer" title="한전서 개인정보 약 152만 건 유출…계좌·카드번호 포함">파이낸셜뉴스 11/22<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>총 152만248건(약 152만), 한전ON 65만487명(12개 항목: 고객번호·이름·주민·외국인등록번호·전화·주소·은행·계좌번호·카드사·카드번호 등), SRM 86만9761명(대표자 42만6827명 4개 항목, 직원 44만2934명 6개 항목), 20일 무단 접근 시도 탐지 후 차단, 국정원·기후에너지환경부·경찰에 신고, 외부 공격<span class="by">근거: 보안뉴스 11/22</span></li><li>한전 22일 발표, 20일 사고 파악, 개인정보보호위원회 신고, 국정원·기후에너지환경부 사이버안전센터·외부 전문가 공동 조사, 경찰 수사 의뢰, 2차 피해 미확인<span class="by">근거: 파이낸셜뉴스 11/22</span></li></ol></details></article><article id="daou" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 15~19일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 19일</span></div><h3 class="hl">다우오피스 PC메신저 업데이트로 악성 파일 유포</h3><div class="body"><p>그룹웨어 다우오피스의 윈도용 PC메신저 자동 업데이트로 일부 기업 PC에 악성 파일이 설치됐습니다. 다우기술은 15일 오후 4시 45분부터 16일 오전 9시 25분 사이 업데이트한 PC가 대상이라고 19일 밝혔습니다. 감염 PC에는 원격 접속용 관리자 계정 ‘DaouSupport’가 생기고 원격 데스크톱이 허용됐을 수 있습니다. 크롬·엣지에 저장된 비밀번호도 유출됐을 가능성이 있습니다. 회사는 정상 버전 4.5.12를 배포하고 감염 조회 페이지를 열었습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>다우오피스를 쓰는 기업은 해당 시간대에 업데이트된 PC를 찾아 DaouSupport 계정 삭제, 원격 데스크톱 차단, 브라우저 저장 비밀번호 변경을 진행하기를 권장합니다.</li><li>업무용 소프트웨어의 자동 업데이트도 공급망 공격 경로입니다. 팹 관리 PC와 설계 PC는 자동 업데이트를 사내 배포 서버로 모아 검증하는 체계가 필요합니다.</li></ul><p class="why"><span class="lbl">근거</span>벤더 공지를 전한 복수 매체 보도 일치</p><p class="why"><span class="lbl">다른 해석</span>감염 PC 수와 침입 경로가 공개되지 않아 피해 규모는 아직 판단하기 어렵습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#cursor"><span class="chip">AI</span>AI 업체 해킹이 커서 확장 마켓 오염으로 번져</a></p><p class="src"><span class="lbl">출처</span><a href="https://zdnet.co.kr/view/?no=20261119164513" target="_blank" rel="noopener noreferrer" title="다우오피스 윈도 메신저 보안 사고…자동 업데이트로 악성 파일 설치">ZDNet Korea 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.dailysecu.com/news/articleView.html?idxno=209628" target="_blank" rel="noopener noreferrer" title="다우오피스 PC메신저 업데이트 경로 해킹">데일리시큐 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.news1.kr/it-science/security-hacking/6359887" target="_blank" rel="noopener noreferrer" title="다우오피스 또 보안사고…PC메신저 업데이트에 악성 파일">뉴스1 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 3건</summary><ol><li>다우기술 11월 19일 공지: 11월 15일 오후 4시 45분~16일 오전 9시 25분 윈도용 PC메신저 자동 업데이트 PC 일부에 악성 파일 설치, 맥·모바일 제외, 관리자 계정 다우서포트(DaouSupport) 생성·RDP 허용 가능성, 크롬·엣지 저장 비밀번호·다우오피스HR 계정 유출 가능성, 정상 버전 4.5.12 배포, 침해 대상 조회 페이지<span class="by">근거: ZDNet Korea 11/19</span></li><li>11월 17일 홈페이지에 보안 사고 안내 게시, 조회 기능 제공, 감염 PC 수·고객사 수 미공개, 침입 경로 조사 필요<span class="by">근거: 데일리시큐 11/19</span></li><li>업데이트 시간대 15일 16시 45분~16일 9시 25분, 브라우저 저장 비밀번호 탈취·원격 접속 우려<span class="by">근거: 뉴스1 11/19</span></li></ol></details></article><article id="yellow-umbrella" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 18일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 18일</span></div><h3 class="hl">노란우산 가입자 36만 명 정보 유출…계좌번호 포함</h3><div class="body"><p>중소기업중앙회는 소상공인 공제 ‘노란우산’ 홈페이지에 외부인이 비정상적으로 접근해 가입자 36만2000명의 정보가 유출됐다고 18일 밝혔습니다. 재적 가입자 192만 명의 약 5분의 1입니다. 당초 신고한 약 20만5000명보다 늘었습니다. 이름, 주민등록번호 앞자리, 사업자등록번호, 부금액 등이 포함됐습니다. 중기중앙회는 14일 개인정보보호위원회에 신고했습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>사업자등록번호와 계좌 정보가 함께 새어 소상공인 협력사를 노린 대금 사기가 늘 수 있습니다. 협력사 계좌 변경 요청은 전화로 재확인하는 절차를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>기관 공식 발표를 전한 복수 언론 보도</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#kepco"><span class="chip">국내</span>한전 해킹으로 개인정보 152만 건 유출…카드번호까지</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1441324" target="_blank" rel="noopener noreferrer" title="노란우산 개인정보 36만여 명 유출 확인">연합뉴스(코리안센터 전재) 11/18<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://supple.kr/news/cmwltzkak1z4atevd19r55a9x" target="_blank" rel="noopener noreferrer" title="노란우산 개인정보 36만2000명 유출…계좌번호까지">이투데이(서플 전재) 11/18<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>중기중앙회 18일 발표: 36만2천명(36만2000명) 유출, 당초 약 20만5천명(20만5000명), 재적 가입자 192만명(약 5분의 1), 이름·주민등록번호 앞자리·휴대전화·주소·사업자등록번호·부금액, 14일 개인정보보호위원회 신고<span class="by">근거: 연합뉴스(코리안센터 전재) 11/18</span></li><li>외부 전문기관 정밀 점검 후 18일 확인, 약 18.8%, 이체 은행·계좌번호 포함, 매체별로 주민번호 앞 6자리(이투데이)·7자리(연합뉴스)로 다름, 증가 폭 15만7000명·약 16만명으로 다름<span class="by">근거: 이투데이(서플 전재) 11/18</span></li></ol></details></article></section><section role="tabpanel" id="panel-ot" aria-labelledby="tab-ot" class="panel"><header class="sec-head"><p class="sec-k">반도체·OT</p><h2 class="sec-title">반도체·소부장·제조·OT 보안</h2><p class="sec-lead">엔비디아가 랜섬웨어 조직 게시와 관련해 협력사 사고를 조사하고 있습니다. 중국 연계 조직이 일본·대만 반도체 공급망을 집중적으로 노린다는 분석도 나왔습니다.</p><nav class="jump" aria-label="반도체·OT 기사 목록"><a href="#nvidia"><span class="jn">1</span><span>랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</span></a><a href="#cyfirma"><span class="jn">2</span><span>중국 연계 조직, 일본·대만 반도체 공급망 집중 겨냥</span></a><a href="#techleak"><span class="jn">3</span><span>해외 기술유출 5년간 103건…반도체 18건·중국행 64%</span></a></nav></header><article id="nvidia" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 18~19일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 19일</span></div><h3 class="hl">랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</h3><div class="body"><p>랜섬웨어 조직 The Gentlemen은 18일 유출 사이트에 미국 반도체 설계업체 엔비디아(NVIDIA)를 올리고 28일까지 카운트다운을 걸었습니다. 훔쳤다는 데이터의 내용이나 증거는 공개하지 않았습니다. 엔비디아는 “협력사에 영향을 준 사고를 조사하고 있다”며 자사 시스템과 네트워크가 영향을 받은 징후는 없다고 밝혔습니다. 협력사 이름은 공개하지 않았습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>칩 설계 데이터는 설계 협력사·클라우드·패키징 업체로 퍼져 있습니다. 협력사별로 공유한 설계 파일과 계정 목록을 정리하고 접근 기록을 받는 계약 조항을 점검하기를 권장합니다.</li><li>28일 이후 실제 데이터가 공개되면 거래 업체 정보가 함께 나올 수 있어 공개 여부를 지켜볼 필요가 있습니다.</li></ul><p class="why"><span class="lbl">근거</span>당사자 성명을 전한 복수 매체 보도, 해커 주장 내용은 미확인</p><p class="why"><span class="lbl">다른 해석</span>엔비디아가 협력사 사고 가능성만 밝혀 실제 유출 데이터가 엔비디아 자료인지는 확인되지 않았습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#leaksites"><span class="chip">다크웹</span>유출 사이트 게시 약 356건…엔비디아·AMD 등 반도체 업체 올라</a><a href="#cyfirma"><span class="chip">반도체·OT</span>중국 연계 조직, 일본·대만 반도체 공급망 집중 겨냥</a></p><p class="src"><span class="lbl">출처</span><a href="https://bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims" target="_blank" rel="noopener noreferrer" title="엔비디아, Gentlemen 랜섬웨어 침해 주장 조사">BleepingComputer 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153" target="_blank" rel="noopener noreferrer" title="엔비디아, 해킹 가능성 조사">The Register 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>The Gentlemen이 유출 사이트에 NVIDIA 게시, 증거 미공개, 카운트다운 11월 28일, 엔비디아 성명 &#x27;investigating an incident that may have affected a third-party partner&#x27;, &#x27;no indication that NVIDIA systems or networks were affected&#x27;, 협력사 이름 미공개<span class="by">근거: BleepingComputer 11/19</span></li><li>게시일 수요일(11월 18일), &#x27;DATA INFO - SOON&#x27;, 탈취 데이터 내용 미공개, The Register 검증 불가<span class="by">근거: The Register 11/19</span></li></ol></details></article><article id="cyfirma" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 20일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 21일</span></div><h3 class="hl">중국 연계 조직, 일본·대만 반도체 공급망 집중 겨냥</h3><div class="body"><p>싱가포르 보안업체 사이퍼마(CYFIRMA)는 20일 동아시아 위협 보고서에서 대만 관련 APT 활동 109건 가운데 72건(66%)이 중국 연계 조직이었다고 밝혔습니다. 대만 제조업을 노린 활동이 40건이었습니다. 2024년 말 이후 대만 반도체 업계를 노린 중국 연계 조직은 최소 3곳입니다. 대만의 랜섬웨어 유출 사이트 피해 기관은 2024년 29곳에서 올해 117곳으로 늘었고 약 40%가 제조업입니다. 인터넷 노출 서비스 중 취약한 비율은 한국이 2.0%로 일본(6.84%)·대만(6.82%)보다 낮았습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>일본·대만 장비·소재 업체와 거래하는 국내 기업은 상대 업체의 원격 유지보수 접속과 협력사 VPN 계정을 함께 관리할 필요가 있습니다.</li><li>보고서는 인사 담당자를 노린 구직 피싱과 중간자 피싱 도구를 사례로 들었습니다. 채용 메일과 협력사 로그인 화면을 노린 피싱 훈련을 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>보안업체 원문 보고서, 공개 보고 취합 수치</p><p class="why"><span class="lbl">다른 해석</span>보고서도 활동 건수는 수집 범위에 따라 달라 추세로 읽지 말라고 밝혀, 증가폭은 과대평가됐을 수 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#nvidia"><span class="chip">반도체·OT</span>랜섬웨어 조직, 엔비디아 게시…“협력사 사고 조사 중”</a><a href="#armory"><span class="chip">사고</span>중국 연계 조직, 원격 지원 장비 거쳐 vCenter 장악</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.cyfirma.com/research/region-pulse-east-asia/" target="_blank" rel="noopener noreferrer" title="동아시아 지역 위협 보고서(Region Pulse East Asia)"><span class="tier">1차</span>CYFIRMA 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://m.sedaily.com/article/20117163" target="_blank" rel="noopener noreferrer" title="中 연계 해커, 일본·대만 반도체 공급망 노린다">서울경제 11/21<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>CYFIRMA 11월 20일 게시(보고서 1.0판 11월 17일): 대만 관련 109건 중 72건(66%) 중국 연계, 대만 제조업 40건, 일본 247건 중 98건(40%), 2024년 말 이후 대만 반도체 업계 표적 중국 연계 조직 최소 3곳(UNK_FistBump 구직 피싱, UNK_SparkyCarp 중간자 피싱), 대만 랜섬웨어 피해 2024년 29곳→2026년 117곳·약 40% 제조업, 취약 노출 비율 일본 6.84%·대만 6.82%·미국 4.4%·한국 2.0%<span class="by">근거: CYFIRMA 11/20</span></li><li>보고서 공개 11월 20일, 대만 제조·정부 각 40건, 원격접속 장비 우선 패치와 협력업체 데이터 점검 권고<span class="by">근거: 서울경제 11/21</span></li></ol></details></article><article id="techleak" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 19일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 19일</span></div><h3 class="hl">해외 기술유출 5년간 103건…반도체 18건·중국행 64%</h3><div class="body"><p>한국경제는 19일 경찰청 자료를 인용해 2021~2025년 검찰에 송치된 기술유출 644건 가운데 해외 유출이 103건이라고 보도했습니다. 해외 유출은 2021년 9건에서 2025년 33건으로 늘었습니다. 목적지는 중국이 66건(64.1%)으로 가장 많았습니다. 분야별로는 디스플레이 28건, 반도체 18건이었습니다. 2025년 5월에는 고대역폭메모리(HBM) 패키징 기술을 가지고 중국으로 가려던 반도체 협력업체 전 직원이 인천공항에서 체포됐습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>유출 사례는 본사보다 협력업체와 퇴직자에서 자주 나옵니다. 설계·공정 레시피 데이터의 반출 감시를 협력사 계정까지 넓히고, 퇴직 예정자의 접근 권한을 미리 줄이기를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>경찰청 통계를 인용한 단일 언론 보도</p><p class="why"><span class="lbl">다른 해석</span>송치 건수 기준 통계여서 적발되지 않은 유출과 국정원 적발 사건은 빠졌을 수 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#cyfirma"><span class="chip">반도체·OT</span>중국 연계 조직, 일본·대만 반도체 공급망 집중 겨냥</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.hankyung.com/article/202611184931H" target="_blank" rel="noopener noreferrer" title="韓반도체 빼돌리다 공항서 덜미…해외 유출 절반은 중국">한국경제 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 1건</summary><ol><li>경찰청 자료: 2021~2025년 검찰 송치 기술유출 644건(국내 541건·해외 103건), 해외 연도별 9·12·22·27·33건, 목적지 중국 66건(64.1%)·미국 8건, 분야 디스플레이 28건(27.2%)·반도체 18건(17.5%), 2025년 5월 HBM 패키징 기술 소지 협력업체 전 직원 인천공항 긴급체포, 기사 11월 19일<span class="by">근거: 한국경제 11/19</span></li></ol></details></article></section><section role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" class="panel"><header class="sec-head"><p class="sec-k">AI</p><h2 class="sec-title">AI 보안</h2><p class="sec-lead">구글은 공격자가 AI 에이전트로 패치를 비교해 공격 코드를 자동으로 만든다고 밝혔습니다. AI 업체 해킹은 코딩 도구 확장 마켓 오염으로 번졌습니다.</p><nav class="jump" aria-label="AI 기사 목록"><a href="#gtig-ai"><span class="jn">1</span><span>구글 “AI 에이전트가 패치 비교해 공격 코드 자동 제작”</span></a><a href="#cursor"><span class="jn">2</span><span>AI 업체 해킹이 커서 확장 마켓 오염으로 번져</span></a></nav></header><article id="gtig-ai" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 16일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 16일</span></div><h3 class="hl">구글 “AI 에이전트가 패치 비교해 공격 코드 자동 제작”</h3><div class="body"><p>구글 위협 인텔리전스 그룹(GTIG)은 16일 보고서에서 공격자가 AI 에이전트로 취약점 발견부터 악용까지 사람 개입 없이 자동화한 사례를 처음 확인했다고 밝혔습니다. 노출된 서버에서 찾은 다중 에이전트 도구는 웹 애플리케이션의 패치 전후 코드를 비교해 공격 코드를 만들고 실행했습니다. 실제 악용된 제로데이는 2025년 월평균 8건에서 올해 11건으로 늘었고 8월에는 22건이었습니다. AI 모델 계정을 훔쳐 쓰는 LLMjacking 피해는 하루 10만 달러를 넘긴 사례도 있었습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>패치 공개와 공격 사이의 시간이 더 짧아졌습니다. 인터넷 노출 시스템은 패치 공개 뒤 72시간 안에 적용하는 목표를 두기를 권장합니다.</li><li>사내 AI 게이트웨이와 모델 API 키는 사용량 경보와 키 회전 주기를 정해 관리할 필요가 있습니다.</li></ul><p class="why"><span class="lbl">근거</span>보안업체 원문 보고서 단독 분석, 다른 기관 수치와 일부 일치</p><p class="why"><span class="lbl">다른 해석</span>보고서는 이런 도구가 은밀성보다 속도를 택해 흔적을 많이 남긴다고 밝혀, 탐지 기회도 함께 늘어난 셈입니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#kev"><span class="chip">취약점</span>KEV 9건 등재…vCenter·시스코 등 4건 기한 23일</a><a href="#cursor"><span class="chip">AI</span>AI 업체 해킹이 커서 확장 마켓 오염으로 번져</a></p><p class="src"><span class="lbl">출처</span><a href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold" target="_blank" rel="noopener noreferrer" title="AI 위협 추적: 에이전트형 공격이 중대한 문턱을 넘다"><span class="tier">1차</span>GTIG 11/16<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>GTIG·맨디언트 11월 16일 게시: LLM 프레임워크로 취약점 발견·악용을 사람 개입 없이 처음 완전 자동화, exploit_agent가 패치 전후 코드 비교로 공격 코드 작성·실행, 제로데이 2025년 월평균 8건→2026년 월 11건, 8월 22건, LLMJacking 하루 10만 달러 초과 사례·최대 누적 100만 달러<span class="by">근거: GTIG 11/16</span></li><li>72시간 목표는 편집부 권고 기준(GTIG 원문 수치 아님), CISA BOD 26-04가 치명적 KEV 3일 조치 요구<span class="by">근거: 웹 검색 11/23</span></li></ol></details></article><article id="cursor" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 13~16일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 16일</span></div><h3 class="hl">AI 업체 해킹이 커서 확장 마켓 오염으로 번져</h3><div class="body"><p>AI 코딩 도구 커서(Cursor)는 AI 추론 업체 파이어웍스(Fireworks AI)에서 새어 나간 접근 키로 공격자가 자사 확장 마켓에 악성 Claude Code 확장을 올렸다고 밝혔습니다. 변조된 2.1.312·2.1.313 버전이 10월 29일 약 11시간 배포됐고 최대 5000명이 받았을 수 있습니다. 악성 확장은 시스템 정보를 모으고 공격자 SSH 키를 심어 원격 접속을 노렸습니다. 커서는 앤트로픽은 해킹되지 않았다고 밝혔습니다. 노션과 우버도 같은 파이어웍스 침해로 피해를 공개했습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>AI 도구 공급업체가 뚫리면 코드와 키가 함께 샙니다. 개발 PC의 AI 확장 설치 이력과 에이전트 대화에 남은 API 키를 점검하고 키를 바꾸기를 권장합니다.</li><li>설계·공정 데이터를 다루는 부서에는 외부 AI 서비스로 보내는 데이터 범위를 정하는 조치가 필요합니다.</li></ul><p class="why"><span class="lbl">근거</span>당사자 사고 보고를 전한 복수 매체 보도 일치</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#daou"><span class="chip">국내</span>다우오피스 PC메신저 업데이트로 악성 파일 유포</a><a href="#gtig-ai"><span class="chip">AI</span>구글 “AI 에이전트가 패치 비교해 공격 코드 자동 제작”</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/" target="_blank" rel="noopener noreferrer" title="커서, 침해로 악성 Claude Code 확장 유포 확인">BleepingComputer 11/14<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/" target="_blank" rel="noopener noreferrer" title="커서 공급망 공격, 파이어웍스에서 시작">SecurityWeek 11/16<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>커서 사고 보고(13일 금요일 공개): Fireworks AI에 저장된 접근 키로 공유 저장소 데이터 복사, 10월 29일 Claude Code 확장 2.1.312·2.1.313 악성 버전 게시, 약 11시간 뒤 제거, 최대 5000명(Up to 5,000), 시스템 정보 수집·공격자 SSH 키 설치·지속성 확보<span class="by">근거: BleepingComputer 11/14</span></li><li>앤트로픽은 해킹되지 않음, 10월 29일 발견, 11월 1일 마지막 공격 활동, 노션·우버도 Fireworks 침해로 피해 공개<span class="by">근거: SecurityWeek 11/16</span></li></ol></details></article></section><section role="tabpanel" id="panel-policy" aria-labelledby="tab-policy" class="panel"><header class="sec-head"><p class="sec-k">정책·기관</p><h2 class="sec-title">주요 기관·정책 동향</h2><p class="sec-lead">NIST가 TLS 지침을 고쳐 양자내성 알고리즘을 넣기로 했습니다. OT 보안 지침 개정안의 의견 수렴은 30일 끝납니다.</p><nav class="jump" aria-label="정책·기관 기사 목록"><a href="#nist-tls"><span class="jn">1</span><span>NIST, TLS 지침 개정…양자내성 알고리즘 추가</span></a><a href="#nist-ot"><span class="jn">2</span><span>NIST OT 보안 지침 개정안…30일 의견 마감</span></a></nav></header><article id="nist-tls" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 A1. 출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>A1</b></span><span>11월 18일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 19일</span></div><h3 class="hl">NIST, TLS 지침 개정…양자내성 알고리즘 추가</h3><div class="body"><p>미국 국립표준기술연구원(NIST)은 18일 TLS 구현 지침 SP 800-52 Rev. 2를 개정하기로 했다고 밝혔습니다. 개정판은 서버의 TLS 1.2 지원을 ‘권고’에서 ‘허용’으로 낮춥니다. TLS 1.0·1.1은 사실상 쓰지 못하게 하고, 양자내성 알고리즘 지원을 넣습니다. SHA-1·RSA 키 교환 등을 쓰는 TLS 1.2 암호군을 퇴출하고 최소 보안 수준을 128비트로 높입니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>장비 관리 화면과 OT 게이트웨이에는 TLS 1.0·1.1만 지원하는 구형 장비가 남아 있습니다. 팹 장비별 TLS 버전 목록을 만들어 교체 계획에 반영하기를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>표준기관 공식 발표</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#nist-ot"><span class="chip">정책·기관</span>NIST OT 보안 지침 개정안…30일 의견 마감</a></p><p class="src"><span class="lbl">출처</span><a href="https://csrc.nist.gov/News/2026/nist-will-revise-tls-guidelines" target="_blank" rel="noopener noreferrer" title="SP 800-52 Rev. 2 개정 결정"><span class="tier">1차</span>NIST 11/18<span class="rl" title="출처 신뢰도 A(완전히 믿을 만함)">A</span></a></p><details class="chk"><summary>검증 기록 1건</summary><ol><li>NIST 11월 18일 게시(19일 갱신): SP 800-52 Rev. 2 개정 결정, TLS 1.2 서버 지원 should→may, TLS 1.0·1.1 원칙적 불허(CMVP가 시한 지정), 양자내성(post-quantum) 알고리즘 추가, SHA-1·DSA·정적 키 교환·RSA 키 교환 TLS 1.2 암호군 퇴출, 최소 보안 수준 128비트, AEAD 요구<span class="by">근거: NIST 11/18</span></li></ol></details></article><article id="nist-ot" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 A1. 출처 신뢰도 A(완전히 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>A1</b></span><span>11월 30일 마감</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 23일</span></div><h3 class="hl">NIST OT 보안 지침 개정안…30일 의견 마감</h3><div class="body"><p>NIST의 OT 보안 지침 SP 800-82 Rev. 4 초안에 대한 의견 수렴이 30일 끝납니다. 개정안은 사이버보안 프레임워크(CSF) 2.0 체계로 바뀌고, 자산 관리와 네트워크 감시·탐지 지침을 늘렸습니다. 시스템 관리 기능 보호와 제로 트러스트 원칙 적용도 새로 담았습니다. 반도체 공정을 따로 다루지는 않습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="1차 출처나 서로 독립된 여러 출처가 일치하고 다르게 해석할 여지가 작음"><span class="meter m3" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 높음</span></h4><ul><li>국내 반도체 업계가 쓰는 SEMI E187 장비 보안 표준과 함께 보면 팹 OT 자산 목록과 감시 체계를 점검하는 기준으로 쓸 수 있습니다. 개정 방향을 검토해 내년 OT 보안 계획에 반영하기를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>표준기관 공식 발표, 의견 마감일 확인</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#nist-tls"><span class="chip">정책·기관</span>NIST, TLS 지침 개정…양자내성 알고리즘 추가</a></p><p class="src"><span class="lbl">출처</span><a href="https://www.nist.gov/news-events/news/2026/09/guide-operational-technology-ot-security-nist-requests-comments-draft-sp" target="_blank" rel="noopener noreferrer" title="OT 보안 지침 SP 800-82r4 초안 의견 요청"><span class="tier">1차</span>NIST 9/21<span class="rl" title="출처 신뢰도 A(완전히 믿을 만함)">A</span></a></p><details class="chk"><summary>검증 기록 2건</summary><ol><li>NIST 9월 21일 발표: SP 800-82r4(Rev. 4) 초안 의견 수렴 11월 30일까지, CSF 2.0 체계로 재구성, 자산 관리·네트워크 감시·탐지 지침 확대, 시스템 관리 기능 보호·제로 트러스트, 반도체(semiconductor) 언급 없음<span class="by">근거: NIST 9/21</span></li><li>SEMI E187은 팹 장비 사이버보안 표준(2026년 8월 대규모 개정 진행)<span class="by">근거: 웹 검색 11/23</span></li></ol></details></article></section><section role="tabpanel" id="panel-community" aria-labelledby="tab-community" class="panel"><header class="sec-head"><p class="sec-k">커뮤니티</p><h2 class="sec-title">보안 커뮤니티·오픈소스</h2><p class="sec-lead">nginx에서 인증 없는 원격 코드 실행 결함 NGINX2Root가 공개됐습니다. 잠긴 윈도 PC를 여는 FastUnlock도 패치 없이 공개됐습니다.</p><nav class="jump" aria-label="커뮤니티 기사 목록"><a href="#nginx2root"><span class="jn">1</span><span>nginx 원격 코드 실행 결함 ‘NGINX2Root’ 공개</span></a><a href="#fastunlock"><span class="jn">2</span><span>잠긴 윈도 PC에서 프로그램 실행 ‘FastUnlock’ 공개</span></a></nav></header><article id="nginx2root" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span><span>11월 18~19일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 19일</span></div><h3 class="hl">nginx 원격 코드 실행 결함 ‘NGINX2Root’ 공개</h3><div class="body"><p>F5는 18일 웹 서버 nginx의 메모리 손상 결함 5건을 고친 1.30.7·1.31.9 버전을 냈습니다. HTTP/2 처리 결함 <span class="nw">CVE-2026-123007</span>과 <span class="nw">CVE-2026-123633</span>이 핵심입니다. 위즈(Wiz)는 HTTP/2를 켠 정적 파일 서버에서 인증 없는 원격 코드 실행을 시연했습니다. 센시스(Censys)는 <span class="nw">CVE-2026-123007</span>에 노출될 수 있는 nginx 서비스를 약 880만 개로 봤습니다. 19일 기준 실제 악용을 전한 보도는 확인되지 않았습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>nginx를 1.30.7·1.31.9로 올리고 재시작까지 하기를 권장합니다. 즉시 올리기 어려우면 HTTP/2를 잠시 끄는 방법이 있지만 결함 2건만 막습니다.</li><li>장비와 어플라이언스에 들어간 nginx는 업체 패치를 기다려야 합니다. 인터넷 노출 장비부터 업체 확인이 필요합니다.</li></ul><p class="why"><span class="lbl">근거</span>보안업체 분석과 전문 매체 보도 일치, 벤더 권고 간접 확인</p><p class="why"><span class="lbl">다른 해석</span>결함 다수가 기본값이 아닌 설정에서만 동작해 실제 위험 서버는 노출 추정치보다 훨씬 적을 수 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#java4shell"><span class="chip">취약점</span>Java 기반 서버에 원격 코드 실행 위험…CISA 즉시 패치 경보</a></p><p class="src"><span class="lbl">출처</span><a href="https://blog.qualys.com/misc/2026/11/18/nginx2root-five-nginx-flaws-led-by-cve-2026-123007-how-to-find-mitigate-and-patch-now" target="_blank" rel="noopener noreferrer" title="NGINX2Root 결함 5건 탐지·완화·패치">Qualys 11/18<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a><a href="https://bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers" target="_blank" rel="noopener noreferrer" title="nginx 치명적 결함 NGINX2Root, 서버 탈취 가능">BleepingComputer 11/19<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 3건</summary><ol><li>NGINX2Root, 11월 18일 공개, F5 같은 날 수정 빌드, 5건 CVE-2026-123007·CVE-2026-123633·CVE-2026-123634·CVE-2026-121810·CVE-2026-113425, CVSS v4 9.2, 수정 1.30.7(안정)·1.31.9(메인라인), HTTP/2 비활성화는 123007·123633만 완화, 재시작 필요<span class="by">근거: Qualys 11/18</span></li><li>Wiz가 HTTP/2·TLS 정적 파일 서버에서 CVE-2026-123007 무인증 원격 코드 실행 시연, Censys 약 880만 개(8.8 million) 잠재 노출(버전·HTTP/2 기준 추정), 실제 악용 언급 없음<span class="by">근거: BleepingComputer 11/19</span></li><li>19일까지 nginx2root 실제 악용 보도 찾지 못함<span class="by">근거: 웹 검색 11/23</span></li></ol></details></article><article id="fastunlock" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span><span>11월 19~20일</span><span class="asof" title="이 날짜까지 나온 정보로 썼습니다">기준 11월 20일</span></div><h3 class="hl">잠긴 윈도 PC에서 프로그램 실행 ‘FastUnlock’ 공개</h3><div class="body"><p>연구자 Nightmare Eclipse가 잠긴 윈도 PC에서 로그인 없이 프로그램을 실행하는 FastUnlock을 깃허브에 공개했습니다. PC를 손에 쥔 사람이 잠금 화면의 내레이터와 Microsoft 계정 복구 기능을 이용하는 방식입니다. 보안업체 ThreatLocker는 동작을 확인했지만 관리자 권한은 얻지 못한다고 밝혔습니다. BitLocker 암호화는 풀리지 않으며 20일 기준 MS 패치는 없습니다.</p></div><section class="imp" aria-label="CISO 시사점"><h4><span>CISO 시사점</span><span class="conf" title="출처는 믿을 만하지만 확인이 일부에 그치거나 다른 해석이 가능함"><span class="meter m2" aria-hidden="true"><i></i><i></i><i></i></span>판단 확신도 중간</span></h4><ul><li>노트북 분실·도난 위험이 커졌습니다. 잠금 화면의 계정 복구 기능 정책을 점검하고, BitLocker와 부팅 전 PIN 설정을 확인하기를 권장합니다.</li></ul><p class="why"><span class="lbl">근거</span>전문 매체 보도와 보안업체 시험 결과, 벤더 공식 입장 없음</p><p class="why"><span class="lbl">다른 해석</span>물리 접근과 특정 계정 조건이 필요해 원격 공격에 비하면 기업 위험은 제한적일 수 있습니다.</p></section><p class="rel"><span class="lbl">관련 기사</span><a href="#nginx2root"><span class="chip">커뮤니티</span>nginx 원격 코드 실행 결함 ‘NGINX2Root’ 공개</a></p><p class="src"><span class="lbl">출처</span><a href="https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html" target="_blank" rel="noopener noreferrer" title="패치 없는 윈도 제로데이 FastUnlock">The Hacker News 11/20<span class="rl" title="출처 신뢰도 B(대체로 믿을 만함)">B</span></a></p><details class="chk"><summary>검증 기록 1건</summary><ol><li>MSNightmare·Nightmare Eclipse가 깃허브 공개, ThreatLocker 동작 확인, 물리 접근과 잠금 화면 복구 옵션의 Microsoft 계정 필요, 내레이터 이용, WSIAccount는 관리자 아님, BitLocker 미해제, MS 패치 없음, 실제 악용 증거 없음, 기사 11월 20일<span class="by">근거: The Hacker News 11/20</span></li></ol></details></article></section>
+<section role="tabpanel" id="panel-checklist" aria-labelledby="tab-checklist" class="panel"><header class="sec-head"><p class="sec-k">체크리스트</p><h2 class="sec-title">이번 주 CISO 액션 체크리스트</h2><div class="prog"><div class="bar"><span style="width:0%"></span></div><span class="prog-t">13개 중 0개 완료</span><button class="btn-s" type="button" hidden>모두 지우기</button></div><p class="muted small js-only">체크 표시는 이 파일을 연 브라우저에만 저장됩니다.</p></header><section class="grp urgent"><h3>즉시(48시간 안)</h3><ul><li><label><input type="checkbox" value="c1"><span>vCenter 9.1.1.0200·8.0 U3m 등 수정 버전 적용과 2012번 포트 접근 제한</span></label><a class="go" href="#armory">기사 보기</a></li><li><label><input type="checkbox" value="c2"><span>시스코 Expressway·Apache Roller·SAP NetWeaver 등 KEV 등재 제품 패치</span></label><a class="go" href="#kev">기사 보기</a></li><li><label><input type="checkbox" value="c3"><span>인터넷에 노출된 Java 애플리케이션의 JDK 빌드 확인과 수정 빌드 적용</span></label><a class="go" href="#java4shell">기사 보기</a></li><li><label><input type="checkbox" value="c4"><span>다우오피스 PC메신저 사용 PC의 DaouSupport 계정·원격 데스크톱 점검</span></label><a class="go" href="#daou">기사 보기</a></li></ul></section><section class="grp week"><h3>이번 주</h3><ul><li><label><input type="checkbox" value="c5"><span>팹 장비 유지보수 원격 접속 경로와 원격 지원 장비 계정 점검</span></label><a class="go" href="#armory">기사 보기</a></li><li><label><input type="checkbox" value="c6"><span>N-central 2026.4 HF4 적용과 Agent·Probe 업그레이드</span></label><a class="go" href="#kev">기사 보기</a></li><li><label><input type="checkbox" value="c7"><span>반도체 설계 협력사와 공유하는 계정·파일 목록과 접근 기록 점검</span></label><a class="go" href="#nvidia">기사 보기</a></li><li><label><input type="checkbox" value="c8"><span>한전·조달 사칭 메일과 계좌 변경 요청에 대한 임직원 경보</span></label><a class="go" href="#kepco">기사 보기</a></li><li><label><input type="checkbox" value="c9"><span>nginx 1.30.7·1.31.9 업데이트 또는 HTTP/2 임시 비활성화</span></label><a class="go" href="#nginx2root">기사 보기</a></li><li><label><input type="checkbox" value="c10"><span>개발 PC의 AI 코딩 도구 확장 설치 이력과 저장된 API 키 점검</span></label><a class="go" href="#cursor">기사 보기</a></li></ul></section><section class="grp month"><h3>이번 달</h3><ul><li><label><input type="checkbox" value="c11"><span>설계·공정 레시피 데이터 반출 감시와 퇴직 예정자 접근 권한 축소</span></label><a class="go" href="#techleak">기사 보기</a></li><li><label><input type="checkbox" value="c12"><span>MES·장비 연동 서버에 내장된 Java 런타임 목록 작성</span></label><a class="go" href="#java4shell">기사 보기</a></li><li><label><input type="checkbox" value="c13"><span>팹 장비 관리 화면의 TLS 버전 목록 작성과 교체 계획 수립</span></label><a class="go" href="#nist-tls">기사 보기</a></li></ul></section></section>
+</main>
+<footer class="wrap"><div class="foot">
+<p><strong>CISO 위클리 보안 브리핑</strong> 2026년 47주차 · 발행 contact@semsol.co.kr</p>
+<p class="ai">이 브리핑은 AI(Anthropic의 Claude)가 공개 자료를 모아 작성하고 출처와 대조하며, 현재는 발행 전에 사람이 미리 검토하지 않습니다. 등급 기준과 작성 방식은 <a href="#overview">‘검증 및 범례’</a>에 있습니다.</p>
+<p>기사 앞의 표시는 확인(당사자나 당국이 공식 확인한 사실), 보도(언론 보도로 전해진 내용), 분석(보안업체·연구기관의 분석), 주장(해커 조직의 일방적 주장(사실 미확인))를 뜻합니다.</p>
+<p>랜섬웨어 유출 사이트 집계 출처: <a href="https://www.ransomlook.io/" target="_blank" rel="noopener noreferrer">RansomLook</a>(CC BY 4.0)</p>
+</div></footer>
+</div>
+<section class="ss-detailfoot" aria-label="브리핑 안내">
+  <nav class="ss-pager" aria-label="이전·다음 호">
+    <a class="ss-pg prev" href="2026-w46.html"><span class="ss-pg-k">← 이전 호</span><span class="ss-pg-t">2026년 46주차</span></a>
+    <a class="ss-pg all" href="/briefings/"><span class="ss-pg-k">전체 목록</span><span class="ss-pg-t">브리핑 아카이브 →</span></a>
+    <a class="ss-pg next" href="2026-w48.html"><span class="ss-pg-k">다음 호 →</span><span class="ss-pg-t">2026년 48주차</span></a>
+  </nav>
+  <div class="ss-cta">
+    <div>
+      <p class="ss-cta-k">SEMSOL Security &amp; FlowBI</p>
+      <h2>보안 컨설팅 · FlowBI 도입 문의</h2>
+      <p class="ss-cta-t">IT/OT 보안 취약점 진단과 침해대응 전략 수립, AI 연계 제조 BI 플랫폼 FlowBI에 대해 셈솔 전문가와 상의하세요.</p>
+    </div>
+    <div class="ss-cta-btns">
+      <a class="ss-btn ss-btn-pri" href="/#contact">보안 컨설팅 문의 →</a>
+      <a class="ss-btn ss-btn-gh" href="/#flowbi">FlowBI 살펴보기</a>
+    </div>
+  </div>
+  <p class="ss-footnote">© 2026 SEMSOL Co., Ltd. · CISO 위클리 보안 브리핑은 셈솔이 공개 자료를 정리해 제공하는 보안 인사이트 콘텐츠입니다. · <a href="/">semsol.co.kr</a></p>
+</section>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement; root.classList.add('js');
+  var app=d.getElementById('app'), ISSUE=app.getAttribute('data-issue');
+  function lsGet(k){try{return window.localStorage.getItem(k);}catch(e){return null;}}
+  function lsSet(k,v){try{window.localStorage.setItem(k,v);}catch(e){}}
+  var panels=[].slice.call(d.querySelectorAll('[role=tabpanel]'));
+  var tabs=[].slice.call(d.querySelectorAll('[role=tab]'));
+  var owner={};
+  panels.forEach(function(p){[].forEach.call(p.querySelectorAll('article[id]'),function(a){owner[a.id]=p.id.slice(6);});});
+  function cur(){try{return decodeURIComponent(location.hash.slice(1));}catch(e){return '';}}
+  function show(token,scroll){
+    var tab=token,target=null;
+    if(!d.getElementById('panel-'+tab)){if(owner[token]){tab=owner[token];target=token;}else{tab='overview';}}
+    panels.forEach(function(p){p.hidden=(p.id!=='panel-'+tab);});
+    tabs.forEach(function(t){var on=(t.id==='tab-'+tab);t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
+    var bar=d.querySelector('.tabs'),btn=d.getElementById('tab-'+tab);
+    if(bar&&btn&&(btn.offsetLeft<bar.scrollLeft||btn.offsetLeft+btn.offsetWidth>bar.scrollLeft+bar.clientWidth)){bar.scrollLeft=Math.max(0,btn.offsetLeft-24);}
+    if(target){var el=d.getElementById(target);if(el){el.scrollIntoView();el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');}}
+    else if(scroll){var main=d.querySelector('main'),tb=d.querySelector('.tabbar');var top=main.getBoundingClientRect().top+window.scrollY-tb.offsetHeight;if(window.scrollY>top)window.scrollTo(0,top);}
+  }
+  window.addEventListener('hashchange',function(){show(cur(),true);});
+  d.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a)return;var t=a.getAttribute('href').slice(1);if(t===cur()){e.preventDefault();show(t,true);}});
+  tabs.forEach(function(t,i){t.addEventListener('keydown',function(e){
+    var k=e.key,n=tabs.length,j;
+    if(k==='ArrowRight')j=(i+1)%n;else if(k==='ArrowLeft')j=(i-1+n)%n;else if(k==='Home')j=0;else if(k==='End')j=n-1;else return;
+    e.preventDefault();location.hash=tabs[j].getAttribute('href').slice(1);tabs[j].focus();
+  });});
+  show(cur(),false);
+  var seg=d.querySelectorAll('.seg button');
+  function setSkim(on){app.classList.toggle('skim',on);if(seg.length===2){seg[0].setAttribute('aria-pressed',on?'false':'true');seg[1].setAttribute('aria-pressed',on?'true':'false');}lsSet('ciso-brief:skim',on?'true':'false');}
+  if(seg.length===2){seg[0].addEventListener('click',function(){setSkim(false);});seg[1].addEventListener('click',function(){setSkim(true);});}
+  setSkim(lsGet('ciso-brief:skim')==='true');
+  var KEY='ciso-brief:check:'+ISSUE,state={};
+  try{state=JSON.parse(lsGet(KEY)||'{}')||{};}catch(e){state={};}
+  var boxes=[].slice.call(d.querySelectorAll('#panel-checklist input[type=checkbox]'));
+  var total=boxes.length,progT=d.querySelector('.prog-t'),barS=d.querySelector('.bar span'),reset=d.querySelector('.prog .btn-s'),cnt=d.querySelector('#tab-checklist .cnt');
+  function refresh(){
+    var done=0;
+    boxes.forEach(function(b){var on=!!state[b.value];b.checked=on;var li=b.closest('li');if(li)li.classList.toggle('done',on);if(on)done++;});
+    if(progT)progT.textContent=total+'개 중 '+done+'개 완료';
+    if(barS)barS.style.width=(total?Math.round(done/total*100):0)+'%';
+    if(reset)reset.hidden=!done;
+    if(cnt)cnt.textContent=done+'/'+total;
+  }
+  boxes.forEach(function(b){b.addEventListener('change',function(){if(b.checked)state[b.value]=true;else delete state[b.value];lsSet(KEY,JSON.stringify(state));refresh();});});
+  if(reset)reset.addEventListener('click',function(){state={};lsSet(KEY,'{}');refresh();});
+  refresh();
+})();
+</script>
+</body>
+</html>

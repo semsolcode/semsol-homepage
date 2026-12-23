@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AWS re:Invent 2026 보안 분야 통합 정리 — AWS re:Invent 2026 보안 분야의 핵심은 AI 에이전트 통제와 자동화된 방어입니다. 리더십 세션 메시지와 CISO 권장 조치 5가지, 주요 용어를 한 문서로 정리했습니다.">
+<meta name="keywords" content="AWS re:Invent, AI 에이전트 보안, MCP, 자율 보안 운영, 취약점 우선순위, CISO, 보안 브리핑, SEMSOL, 셈솔">
+<meta name="author" content="SEMSOL">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#16263f">
+<link rel="canonical" href="https://semsol.co.kr/briefings/special-aws-reinvent-2026.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEMSOL">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="AWS re:Invent 2026 보안 분야 통합 정리 | CISO 브리핑 번외 | SEMSOL">
+<meta property="og:description" content="AWS re:Invent 2026 보안 분야 통합 정리 — AWS re:Invent 2026 보안 분야의 핵심은 AI 에이전트 통제와 자동화된 방어입니다. 리더십 세션 메시지와 CISO 권장 조치 5가지, 주요 용어를 한 문서로 정리했습니다.">
+<meta property="og:url" content="https://semsol.co.kr/briefings/special-aws-reinvent-2026.html">
+<meta property="og:image" content="https://semsol.co.kr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEMSOL — We bring your innovation.">
+<meta property="article:published_time" content="2026-12-14T09:00:00+09:00">
+<meta property="article:section" content="CISO 보안 브리핑">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AWS re:Invent 2026 보안 분야 통합 정리 | CISO 브리핑 번외 | SEMSOL">
+<meta name="twitter:description" content="AWS re:Invent 2026 보안 분야 통합 정리 — AWS re:Invent 2026 보안 분야의 핵심은 AI 에이전트 통제와 자동화된 방어입니다. 리더십 세션 메시지와 CISO 권장 조치 5가지, 주요 용어를 한 문서로 정리했습니다.">
+<meta name="twitter:image" content="https://semsol.co.kr/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "AWS re:Invent 2026 보안 분야 통합 정리",
+  "description": "AWS re:Invent 2026 보안 분야 통합 정리 — AWS re:Invent 2026 보안 분야의 핵심은 AI 에이전트 통제와 자동화된 방어입니다. 리더십 세션 메시지와 CISO 권장 조치 5가지, 주요 용어를 한 문서로 정리했습니다.",
+  "datePublished": "2026-12-14T09:00:00+09:00",
+  "inLanguage": "ko",
+  "articleSection": "CISO 보안 브리핑 번외",
+  "keywords": "AWS re:Invent, AI 에이전트 보안, MCP, 자율 보안 운영, 취약점 우선순위",
+  "isPartOf": {
+    "@type": "Blog",
+    "name": "CISO 위클리 보안 브리핑",
+    "url": "https://semsol.co.kr/briefings/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "주식회사 셈솔",
+    "alternateName": "SEMSOL",
+    "url": "https://semsol.co.kr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://semsol.co.kr/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://semsol.co.kr/briefings/special-aws-reinvent-2026.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&family=Barlow:wght@600;700;800&display=swap" rel="stylesheet">
+<style id="semsol-briefing-chrome">
+/* ===== SEMSOL briefing chrome (injected) ===== */
+.ss-topbar{background:#16263f;color:#fff;font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:20}
+.ss-topbar-in{max-width:1000px;margin:0 auto;padding:0 16px;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ss-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.ss-brand:hover{text-decoration:none;color:#fff}
+.ss-logo{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:800;letter-spacing:.06em;font-size:15px;color:#fff}
+.ss-logo b{color:#7cc4f5}
+.ss-bri{font-weight:500;color:rgba(255,255,255,.78);font-size:12.5px}
+.ss-topnav{display:flex;align-items:center;gap:7px;font-size:12.5px}
+.ss-topnav a{color:#dbe6f5;text-decoration:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 11px;white-space:nowrap;line-height:1.6}
+.ss-topnav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.ss-topnav a.ss-home{color:#16263f;background:#f5b301;border-color:#f5b301;font-weight:700}
+.ss-topnav a.ss-home:hover{background:#ffc933;color:#16263f}
+.ss-detailfoot{font-family:var(--sans,"Noto Sans KR",sans-serif);margin:8px auto 0;padding:0 16px 44px;max-width:1000px;box-sizing:border-box;color:var(--ink2,#33363b)}
+.ss-detailfoot *{box-sizing:border-box}
+.ss-pager{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;margin:26px 0}
+.ss-pg{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--rule,#d8d3c8);border-radius:10px;background:var(--paper,#fffdf9);text-decoration:none;color:var(--ink,#17191c);min-width:0}
+.ss-pg:hover{border-color:var(--accent,#2e75b6);text-decoration:none}
+.ss-pg.next{text-align:right;align-items:flex-end}
+.ss-pg.all{align-items:center;justify-content:center;text-align:center;border-style:dashed}
+.ss-pg.disabled{opacity:.55;pointer-events:none}
+.ss-pg-k{font-size:12px;color:var(--muted,#6a665e);letter-spacing:.02em}
+.ss-pg-t{font-size:14.5px;font-weight:700;word-break:keep-all}
+.ss-cta{margin-top:8px;border-radius:16px;padding:34px 32px;color:#fff;background:radial-gradient(700px 300px at 90% 0%,rgba(0,113,193,.5),transparent 65%),linear-gradient(135deg,#16263f 0%,#203864 60%,#0b4f86 100%);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.ss-cta .ss-cta-k{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f5b301;margin:0 0 6px}
+.ss-cta h2{font-family:"Noto Sans KR",sans-serif;font-size:24px;font-weight:900;line-height:1.35;margin:0 0 8px;color:#fff;word-break:keep-all}
+.ss-cta .ss-cta-t{margin:0;font-size:14px;line-height:1.7;color:rgba(255,255,255,.82);max-width:560px;word-break:keep-all}
+.ss-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.ss-btn{display:inline-block;padding:11px 20px;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ss-btn-pri{background:#cd3301;color:#fff}
+.ss-btn-pri:hover{background:#b02c00;text-decoration:none;color:#fff}
+.ss-btn-gh{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.ss-btn-gh:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.ss-footnote{margin:20px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted,#6a665e);text-align:center}
+.ss-footnote a{color:var(--link,#1d4f91)}
+@media(max-width:640px){
+  .ss-bri{display:none}
+  .ss-topbar-in{padding:0 12px;min-height:44px}
+  .ss-pager{grid-template-columns:1fr}
+  .ss-pg.next{text-align:left;align-items:flex-start}
+  .ss-cta{padding:26px 22px}
+  .ss-cta h2{font-size:20px}
+}
+</style>
+<style id="semsol-special">
+:root{--blue:#0071C1;--red:#CD3301;--navy:#203864;--navy-deep:#16263f;--gold:#F5B301;--ink:#1d2433;--gray:#5b6474;--line:#e4e8ef;--bg-soft:#f5f7fa;--maxw:1160px;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f4f2ec;color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;line-height:1.8;font-size:16.5px;word-break:keep-all;overflow-wrap:break-word}
+a{color:#1d4f91}
+.sp-main{max-width:1000px;margin:0 auto;padding:28px 16px 12px}
+.sp-article{background:#fffdf9;border:1px solid #e6e1d6;border-radius:16px;padding:40px 52px 30px;box-shadow:0 12px 34px rgba(22,38,63,.07)}
+.sp-eyebrow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:16px}
+.sp-badge{font-family:"Barlow",sans-serif;font-weight:800;font-size:11px;letter-spacing:.12em;background:#16263f;color:#f5b301;border-radius:4px;padding:3px 9px;white-space:nowrap}
+.sp-cat{font-size:12.5px;font-weight:700;color:var(--blue);letter-spacing:.04em}
+.sp-head h1{font-family:"Noto Serif KR","Nanum Myeongjo",serif;font-weight:900;font-size:42px;line-height:1.28;letter-spacing:-.025em;color:var(--navy-deep);margin:0 0 14px}
+.sp-meta{font-size:14.5px;color:var(--gray);border-top:3px solid var(--navy-deep);border-bottom:1px solid var(--navy-deep);padding:9px 0;margin:0 0 16px;line-height:1.6}
+.sp-tags{display:flex;gap:7px;flex-wrap:wrap}
+.sp-tags span{font-size:12px;font-weight:600;color:var(--blue);background:#eaf4fc;border-radius:999px;padding:3px 11px}
+.sp-toc{background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin:24px 0 8px}
+.sp-toc .sp-toc-k{font-family:"Barlow",sans-serif;font-weight:800;font-size:11.5px;letter-spacing:.16em;color:var(--blue);margin:0 0 6px;text-transform:uppercase}
+.sp-toc ol{margin:0;padding-left:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3px 26px;font-size:14px;line-height:1.65}
+.sp-toc a{color:var(--navy);text-decoration:none;font-weight:600}
+.sp-toc a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.sp-body{padding-top:4px}
+.sp-body h2{font-size:23px;font-weight:900;color:var(--navy-deep);line-height:1.4;margin:38px 0 14px;padding-top:15px;border-top:2px solid var(--navy-deep);letter-spacing:-.01em}
+.sp-body h3{font-size:18.5px;font-weight:800;color:var(--navy);line-height:1.45;margin:25px 0 10px}
+.sp-body p{margin:0 0 14px}
+.sp-body ul{margin:8px 0 18px;padding-left:22px}
+.sp-body li{margin-bottom:7px}
+.sp-body li::marker{color:var(--blue)}
+.sp-body a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.sp-note{font-size:14px;color:var(--gray);background:var(--bg-soft);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:10px 14px;margin-top:22px}
+.table-wrap{overflow-x:auto;margin:14px 0 22px;border:1px solid var(--line);border-radius:10px;background:#fff;-webkit-overflow-scrolling:touch}
+.sp-body table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px;line-height:1.65}
+.sp-body thead th{background:#16263f;color:#fff;font-weight:700;text-align:left;padding:10px 12px;vertical-align:top}
+.sp-body td{border-top:1px solid var(--line);padding:10px 12px;vertical-align:top}
+.sp-body tbody tr:nth-child(even){background:#f7f9fc}
+.sp-body td:first-child{font-weight:600;color:var(--navy)}
+.sp-figure{margin:26px 0;text-align:center}
+.sp-figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.sp-figure figcaption{font-size:13.5px;color:var(--gray);margin-top:9px}
+.sp-foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--gray)}
+@media(max-width:760px){
+  .sp-main{padding:14px 0 8px}
+  .sp-article{padding:26px 18px 22px;border-radius:0;border-left:0;border-right:0}
+  .sp-head h1{font-size:31px}
+  .sp-body{font-size:15.5px}
+  .sp-body h2{font-size:20px}
+  .sp-toc ol{grid-template-columns:1fr}
+  .sp-meta{font-size:13.5px}
+}
+</style>
+</head>
+<body>
+<div class="ss-topbar" role="navigation" aria-label="SEMSOL 브리핑 상단 바">
+  <div class="ss-topbar-in">
+    <a class="ss-brand" href="/" aria-label="SEMSOL 홈으로">
+      <span class="ss-logo">SEM<b>SOL</b></span>
+      <span class="ss-bri">CISO 위클리 보안 브리핑</span>
+    </a>
+    <nav class="ss-topnav" aria-label="상단 이동">
+      <a href="/briefings/">← 브리핑 목록</a>
+      <a class="ss-home" href="/">홈으로</a>
+    </nav>
+  </div>
+</div>
+
+<main class="sp-main">
+  <article class="sp-article">
+    <header class="sp-head">
+      <div class="sp-eyebrow"><span class="sp-badge">SPECIAL 01</span><span class="sp-cat">CISO 브리핑_번외</span></div>
+      <h1>AWS re:Invent 2026 보안 분야 통합 정리</h1>
+      <p class="sp-meta">작성일 2026.12.14 · 12.14 공개 자료 기준 · 행사 2026.11.30~12.4(라스베이거스)</p>
+      <div class="sp-tags"><span>#AWS re:Invent</span><span>#AI 에이전트 보안</span><span>#MCP</span><span>#자율 보안 운영</span><span>#취약점 우선순위</span></div>
+    </header>
+    <nav class="sp-toc" aria-label="목차"><p class="sp-toc-k">Contents</p><ol><li><a href="#sec-1">1. 핵심 요약 (Executive Summary)</a></li><li><a href="#sec-2">2. 리더십세션 핵심 메시지 (Key Messages)</a></li><li><a href="#sec-3">3. CISO 권장 조치 (Recommendations)</a></li><li><a href="#sec-4">4. 용어 정리 (Glossary)</a></li><li><a href="#sec-5">6. 참고 자료 (References)</a></li></ol></nav>
+<div class="sp-body">
+<h2 id="sec-1">1. 핵심 요약 (Executive Summary)</h2>
+<p>올해 re:Invent 보안 분야의 핵심은 두 가지입니다. AI 에이전트를 안심하고 쓰기 위한 통제 장치, 그리고 빨라진 공격 속도에 맞춘 자동화된 방어입니다.</p>
+<ul><li><strong>에이전트 통제: </strong>에이전트마다 고유 ID를 주고, 정해 둔 규칙을 벗어나지 않도록 에이전트 바깥에서 강제하는 기능이 출현하였습니다.</li><li><strong>보안 운영 자동화: </strong>자율 보안 개념이 대두되었습니다. 위협 대응, 소프트웨어 공급망, 에이전트 점검까지 Autonomously 실행하는 체계입니다. 대응은 초기에는 사람 승인에서 시작해 단계적으로 자동화합니다.</li><li><strong>빨라진 공격: </strong>새 취약점이 한 달에 약 1만 8,000건씩 나오고, 새로 연 서버는 보통 1분 안에 첫 공격을 받습니다.</li><li><strong>우선순위 기준 변화: </strong>심각도 점수보다 공격자가 실제로 닿을 수 있는지를 기준으로 조치 순서를 정하라는 메시지가 반복됐습니다.</li></ul>
+<h2 id="sec-2">2. 리더십세션 핵심 메시지 (Key Messages)</h2>
+<p>AWS 리더들의 공통 메시지는 “보안 기본기는 그대로, 실행 속도는 기계 수준으로”입니다. 자세한 내용은 youtube내 영상 확인을 권장합니다.</p>
+<div class="table-wrap"><table><thead><tr><th>메시지</th><th>근거</th></tr></thead><tbody><tr><td>공격이 훨씬 빨라졌습니다</td><td>새 취약점이 한 달 약 1만 8,000건으로 2020년 한 해 분량입니다(Matt Garman, AWS CEO). 새 서버는 보통 1분 안에 첫 공격을 받고, 공개부터 대량 공격까지 걸리는 시간(중앙값)은 298일에서 70일로 줄었습니다(Amy Herzog, AWS CISO).</td></tr><tr><td>심각도보다 도달 가능성이 중요합니다</td><td>닿을 수 없는 Critical 취약점보다 닿을 수 있는 High Risk 취약점을 먼저 고치라는 권고입니다.</td></tr><tr><td>AI가 이미 공격에 쓰이고 있습니다</td><td>미끼로 둔 MCP 서버를 공격자가 발견 0.35초 만에 공격해 13분 동안 94건을 실행했습니다(Amy Herzog). AWS의 미끼 센서망 MadPot은 PHP2Shell 공격 시도를 공개 4일 전에 포착했습니다(Steve Schmidt, Amazon CSO).</td></tr><tr><td>사람의 역할이 &#x27;승인&#x27;에서 &#x27;감독&#x27;으로 바뀝니다</td><td>신뢰는 &#x27;사람이 매번 승인&#x27; → &#x27;사람은 감독하고 예외만 개입&#x27; → &#x27;검증된 범위 안의 자율&#x27; 순으로 쌓아야 한다고 했습니다.</td></tr><tr><td>Agent기반 방어체계의 효과가 나오고 있습니다</td><td>Robinhood는 에이전트 기반 보안관제로 경보 분류 시간(상위 1% 기준)을 1시간에서 20분으로, 설계 보안 검토 기한을 5일에서 반나절로 줄였습니다(SEC384, 자사 수치).</td></tr></tbody></table></div>
+<p>국내 기업으로는 쿠팡이 소프트웨어, AI 공급망 보호 사례를 발표했습니다. 스타트업 패널(7AI·Oak·CloudSEK)은 에이전트에 대한 권한관리가 필요하며, 모든 권한을 상시적으로 주지 말고 책임자를 지정하라고 권했습니다.</p>
+<h2 id="sec-3">3. CISO 권장 조치 (Recommendations)</h2>
+<p>아래 다섯 가지에 대해 관심을 가질 필요가 있습니다.</p>
+<ul><li><strong>에이전트 목록과 책임자: </strong>사내 에이전트를 목록화하고, 에이전트마다 책임자와 권한 범위를 정해야 합니다.</li><li><strong>자격증명 정책 재점검: </strong>로그인 세션 90일 허용 여부 등등, 에이전트 권한은 필요할 때만 최소한으로 줄 수 있는 방안을 찾는 것이 좋습니다.</li><li><strong>대응 자동화의 단계적 확대: </strong>대응 조치를 &#x27;자동 / 승인 후 실행 / 금지&#x27;로 나누고, 충분히 분석 후 하나씩 조치 자동화하는 방식이 현실적입니다.</li><li><strong>취약점 우선순위 기준 전환: </strong>외부에서 닿을 수 있는지, 다른 약점과 이어져 공격 경로가 되는지를 먼저 봐야 합니다.</li><li><strong>AI 공급망</strong><strong>, </strong><strong>노출면</strong><strong> 점검과 감사 증거 자동화: </strong>MCP 서버와 에이전트 스킬까지 반입 통제 대상에 넣고, 외부에 열린 AI 접속 지점을 점검해야 합니다. .</li></ul>
+<h2 id="sec-4">4. 용어 정리 (Glossary)</h2>
+<p>본문에 나온 영어 용어와 약어를 쉬운 말로 풀었습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>용어</th><th>쉬운 설명</th></tr></thead><tbody><tr><td>AI 에이전트</td><td>목표를 주면 스스로 판단하고 도구를 써서 일을 처리하는 AI</td></tr><tr><td>에이전트 스킬</td><td>에이전트에 특정 작업 능력을 더해 주는 추가 기능 묶음</td></tr><tr><td>MCP</td><td>AI가 외부 도구·데이터에 연결할 때 쓰는 표준 규약(Model Context Protocol)</td></tr><tr><td>A2A</td><td>에이전트끼리 작업을 주고받을 때 쓰는 표준 규약(Agent-to-Agent)</td></tr><tr><td>악성 지시 주입(프롬프트 인젝션)</td><td>문서·웹페이지 등에 숨긴 지시로 AI를 조종하는 공격</td></tr><tr><td>소프트웨어 공급망 공격</td><td>오픈소스 패키지 같은 외부 구성요소에 악성 코드를 심어 퍼뜨리는 공격</td></tr><tr><td>모의해킹(침투 테스트)</td><td>공격자 관점에서 실제로 침입을 시도해 취약점을 확인하는 점검</td></tr><tr><td>위협 모델링</td><td>설계 단계에서 어디가 어떻게 공격받을 수 있는지 미리 분석하는 작업</td></tr><tr><td>미끼 서버(허니팟), MadPot</td><td>공격자를 끌어들여 수법을 관찰하는 가짜 서버. MadPot은 AWS가 전 세계에 운영하는 미끼 센서망</td></tr><tr><td>보안관제(SOC)</td><td>보안 경보를 상시 감시·분석·대응하는 조직과 체계</td></tr><tr><td>긴급(Critical)·높음(High)</td><td>취약점 심각도 등급. 보통 CVSS 점수로 정함</td></tr><tr><td>자격증명</td><td>시스템 접근에 쓰는 계정 정보·액세스 키·토큰</td></tr><tr><td>GuardDuty, Bedrock, VPC</td><td>AWS의 위협 탐지 서비스, 생성형 AI 모델 서비스, AWS 안의 사설 네트워크</td></tr><tr><td>감사 증거(증적)</td><td>보안 통제를 실제로 지키고 있음을 보여 주는 기록·자료</td></tr><tr><td>사전 검증(PoC)</td><td>본격 도입 전에 자사 환경에서 효과와 위험을 시험하는 단계</td></tr></tbody></table></div>
+<h2 id="sec-5">6. 참고 자료 (References)</h2>
+<ul><li><strong>AWS·Amazon</strong><strong> 공식: </strong><a href="https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/" target="_blank" rel="noopener noreferrer">보안 발표 총정리</a> · <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" rel="noopener noreferrer">에이전트 관련 발표</a> · <a href="https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/" target="_blank" rel="noopener noreferrer">re:Invent 2026 보안 세션 가이드</a></li><li><strong>언론·분석: </strong><a href="https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026" target="_blank" rel="noopener noreferrer">Wiz</a> · <a href="https://www.neoteo.com/en/aws-reinvent-2026-security-announcements-what-each-control-does-and-where-it-applies" target="_blank" rel="noopener noreferrer">Neoteo</a> · <a href="https://darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent" target="_blank" rel="noopener noreferrer">Dark Reading</a> · <a href="https://siliconangle.com/?p=856687" target="_blank" rel="noopener noreferrer">SiliconANGLE(Steve Schmidt 인터뷰)</a> · <a href="https://siliconangle.com/2026/07/14/aws-security-hub-expands-coverage-microsoft-azure-beefs-ai-protections/" target="_blank" rel="noopener noreferrer">SiliconANGLE(Security Hub Azure 지원)</a></li><li><strong>현장 리포트(Classmethod): </strong><a href="https://dev.classmethod.jp/articles/reinvent2026-report-sec001/" target="_blank" rel="noopener noreferrer">The Future of Security</a> · <a href="https://dev.classmethod.jp/articles/reinvent2026-report-sec003/" target="_blank" rel="noopener noreferrer">The Old Security Playbook Is Dead</a> · <a href="https://dev.classmethod.jp/articles/2026-12-05-reinvent-sec384-continuum-machine-speed/" target="_blank" rel="noopener noreferrer">SEC384</a> · <a href="https://dev.classmethod.jp/en/articles/reinvent2026-report-sec208/" target="_blank" rel="noopener noreferrer">SEC208</a></li><li><strong>세션 영상: </strong><a href="https://www.youtube.com/watch?v=GxzLgbH3CGs" target="_blank" rel="noopener noreferrer">AI security without borders(7AI·Oak·CloudSEK 패널)</a></li></ul>
+<p class="sp-note">※ 2026.12.14. AWS 공식 자료(youtube포함) 및 현장 참석자가 정리한 내용을 참고하였습니다.</p>
+    </div>
+    <p class="sp-foot">이 문서는 셈솔 CISO 브리핑 번외 특별호입니다. 게시 시점의 공개 자료를 기준으로 정리했으며, 원문 출처는 본문 링크를 참고하세요.</p>
+  </article>
+</main>
+<section class="ss-detailfoot" aria-label="브리핑 안내">
+  <nav class="ss-pager" aria-label="이전·다음 호">
+    <a class="ss-pg prev" href="2026-w50.html"><span class="ss-pg-k">← 이전 글</span><span class="ss-pg-t">2026년 50주차</span></a>
+    <a class="ss-pg all" href="/briefings/"><span class="ss-pg-k">전체 목록</span><span class="ss-pg-t">브리핑 아카이브 →</span></a>
+    <a class="ss-pg next" href="2026-w51.html"><span class="ss-pg-k">다음 글 →</span><span class="ss-pg-t">2026년 51주차</span></a>
+  </nav>
+  <div class="ss-cta">
+    <div>
+      <p class="ss-cta-k">SEMSOL Security &amp; FlowBI</p>
+      <h2>보안 컨설팅 · FlowBI 도입 문의</h2>
+      <p class="ss-cta-t">IT/OT 보안 취약점 진단과 침해대응 전략 수립, AI 연계 제조 BI 플랫폼 FlowBI에 대해 셈솔 전문가와 상의하세요.</p>
+    </div>
+    <div class="ss-cta-btns">
+      <a class="ss-btn ss-btn-pri" href="/#contact">보안 컨설팅 문의 →</a>
+      <a class="ss-btn ss-btn-gh" href="/#flowbi">FlowBI 살펴보기</a>
+    </div>
+  </div>
+  <p class="ss-footnote">© 2026 SEMSOL Co., Ltd. · CISO 위클리 보안 브리핑은 셈솔이 공개 자료를 정리해 제공하는 보안 인사이트 콘텐츠입니다. · <a href="/">semsol.co.kr</a></p>
+</section>
+
+</body>
+</html>
