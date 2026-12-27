@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="2026년 52주차 CISO 위클리 보안 브리핑 — Ivanti ITSM 클라우드 침해로 고객 MS 365 테넌트까지 뚫렸고 ServiceNow AI 플랫폼 제로데이가 악용됐으며, 국내에서는 은행연합회와 네이버클라우드 침해 공시가 이어졌습니다.">
+<meta name="keywords" content="Ivanti ITSM, ServiceNow 제로데이, ESMT 해킹, 은행연합회, 네이버클라우드, 반도체·OT, CISO, 보안 브리핑, SEMSOL, 셈솔">
+<meta name="author" content="SEMSOL">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#16263f">
+<link rel="canonical" href="https://semsol.co.kr/briefings/2026-w52.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEMSOL">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="CISO 위클리 보안 브리핑 2026년 52주차 | SEMSOL">
+<meta property="og:description" content="2026년 52주차 CISO 위클리 보안 브리핑 — Ivanti ITSM 클라우드 침해로 고객 MS 365 테넌트까지 뚫렸고 ServiceNow AI 플랫폼 제로데이가 악용됐으며, 국내에서는 은행연합회와 네이버클라우드 침해 공시가 이어졌습니다.">
+<meta property="og:url" content="https://semsol.co.kr/briefings/2026-w52.html">
+<meta property="og:image" content="https://semsol.co.kr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEMSOL — We bring your innovation.">
+<meta property="article:published_time" content="2026-12-28T09:00:00+09:00">
+<meta property="article:section" content="CISO 보안 브리핑">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CISO 위클리 보안 브리핑 2026년 52주차 | SEMSOL">
+<meta name="twitter:description" content="2026년 52주차 CISO 위클리 보안 브리핑 — Ivanti ITSM 클라우드 침해로 고객 MS 365 테넌트까지 뚫렸고 ServiceNow AI 플랫폼 제로데이가 악용됐으며, 국내에서는 은행연합회와 네이버클라우드 침해 공시가 이어졌습니다.">
+<meta name="twitter:image" content="https://semsol.co.kr/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "CISO 위클리 보안 브리핑 2026년 52주차",
+  "description": "2026년 52주차 CISO 위클리 보안 브리핑 — Ivanti ITSM 클라우드 침해로 고객 MS 365 테넌트까지 뚫렸고 ServiceNow AI 플랫폼 제로데이가 악용됐으며, 국내에서는 은행연합회와 네이버클라우드 침해 공시가 이어졌습니다.",
+  "datePublished": "2026-12-28T09:00:00+09:00",
+  "dateModified": "2026-12-28T09:00:00+09:00",
+  "inLanguage": "ko",
+  "articleSection": "CISO 보안 브리핑",
+  "keywords": "Ivanti ITSM, ServiceNow 제로데이, ESMT 해킹, 은행연합회, 네이버클라우드, 반도체·OT",
+  "isPartOf": {
+    "@type": "Blog",
+    "name": "CISO 위클리 보안 브리핑",
+    "url": "https://semsol.co.kr/briefings/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "주식회사 셈솔",
+    "alternateName": "SEMSOL",
+    "url": "https://semsol.co.kr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://semsol.co.kr/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://semsol.co.kr/briefings/2026-w52.html"
+  }
+}
+</script>
+<title>CISO 위클리 보안 브리핑 2026년 52주차 | SEMSOL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap">
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fffdf9; --ink:#17191c; --ink2:#33363b; --muted:#6a665e; --rule:#d8d3c8; --rule2:#e9e5dc;
+  --brand:#1f3864; --accent:#2e75b6; --link:#1d4f91; --hover:#eef2f8;
+  --ok:#1e6b43; --ok-bg:#e3f1e8; --news:#2b5797; --news-bg:#e5ecf7; --ana:#6a4c9c; --ana-bg:#eee8f7; --claim:#9a4300; --claim-bg:#fbecdc;
+  --t-low:#15803d; --t-mid:#a16207; --t-high:#c2410c; --t-crit:#b91c1c;
+  --imp-bg:#eef3fa; --flash:#fff3c4; --bar:#2e75b6;
+  --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",system-ui,sans-serif;
+  --tabbar-h:50px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#111316; --paper:#171a1e; --ink:#ece9e3; --ink2:#cfcbc3; --muted:#9a958c; --rule:#30343a; --rule2:#24282d;
+    --brand:#a9c1ea; --accent:#6fa8e0; --link:#8dbbef; --hover:#1f252d;
+    --ok:#86d3a5; --ok-bg:#15291d; --news:#9cbcf0; --news-bg:#18243a; --ana:#c3adec; --ana-bg:#251d36; --claim:#f2b27a; --claim-bg:#33210f;
+    --t-low:#6fcf8f; --t-mid:#e3b341; --t-high:#f59f6b; --t-crit:#f28b82;
+    --imp-bg:#18212d; --flash:#3a3216; --bar:#6fa8e0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111316; --paper:#171a1e; --ink:#ece9e3; --ink2:#cfcbc3; --muted:#9a958c; --rule:#30343a; --rule2:#24282d;
+  --brand:#a9c1ea; --accent:#6fa8e0; --link:#8dbbef; --hover:#1f252d;
+  --ok:#86d3a5; --ok-bg:#15291d; --news:#9cbcf0; --news-bg:#18243a; --ana:#c3adec; --ana-bg:#251d36; --claim:#f2b27a; --claim-bg:#33210f;
+  --t-low:#6fcf8f; --t-mid:#e3b341; --t-high:#f59f6b; --t-crit:#f28b82;
+  --imp-bg:#18212d; --flash:#3a3216; --bar:#6fa8e0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink2);font-family:var(--sans);font-size:16.5px;line-height:1.8;letter-spacing:-0.005em;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.muted{color:var(--muted)} .small{font-size:13.5px}
+.state{padding:80px 0;text-align:center;color:var(--muted)}
+.btn{font:inherit;font-size:15px;padding:8px 16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;cursor:pointer}
+
+/* 제호 */
+.mast{padding-top:max(22px,env(safe-area-inset-top));padding-bottom:14px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.brand{font-weight:700;color:var(--brand);letter-spacing:.14em;text-transform:uppercase}
+.mast-title{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:44px;line-height:1.2;letter-spacing:-0.035em;margin:14px 0 12px}
+.mast-meta{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;flex-wrap:wrap;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0;font-size:14.5px}
+.issue{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;color:var(--ink2)}
+.issue strong{color:var(--ink);font-size:16px}
+.issue select{font:inherit;font-weight:700;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:3px 8px}
+.mast-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.threat{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--tc);white-space:nowrap}
+.threat::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.t-low{--tc:var(--t-low)} .t-mid{--tc:var(--t-mid)} .t-high{--tc:var(--t-high)} .t-crit{--tc:var(--t-crit)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--paper)}
+.seg button{font:inherit;font-size:13.5px;border:0;background:transparent;color:var(--muted);padding:4px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn-dl{font:inherit;font-size:13.5px;font-weight:700;padding:4px 12px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:999px;cursor:pointer;white-space:nowrap}
+.btn-dl:hover{border-color:var(--accent)}
+.btn-dl[disabled]{opacity:.6;cursor:default}
+.dl-msg{font-size:12.5px;color:var(--muted)}
+
+/* 탭 */
+.tabbar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 1px 0 var(--rule2)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:flex;align-items:center;gap:5px;height:var(--tabbar-h);padding:0 12px;font-size:15.5px;font-weight:500;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab:hover{color:var(--ink);text-decoration:none;background:var(--hover)}
+.tab[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--brand)}
+.cnt{font-size:12px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* 패널 공통 */
+main{padding-top:6px;padding-bottom:40px}
+.panel{max-width:760px;margin:0 auto}
+#panel-overview{max-width:none}
+.sec-head{padding:26px 0 6px}
+.sec-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--brand)}
+.sec-title{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:31px;line-height:1.3;letter-spacing:-0.03em;margin:4px 0 12px}
+.sec-lead{margin:0 0 6px;font-size:18px;line-height:1.75;color:var(--ink);font-weight:500}
+.jump{display:flex;flex-direction:column;gap:2px;margin:16px 0 4px;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.jump a{display:flex;gap:10px;align-items:baseline;font-size:15px;line-height:1.55;color:var(--ink2);padding:4px 6px;border-radius:4px}
+.jump a:hover{background:var(--hover);text-decoration:none;color:var(--ink)}
+.jn{flex:0 0 auto;font-family:var(--serif);font-weight:700;color:var(--brand);min-width:1.2em}
+
+/* 기사 */
+.art{padding:26px 0 24px;border-bottom:1px solid var(--rule);scroll-margin-top:calc(var(--tabbar-h) + 10px)}
+.art:last-child{border-bottom:0}
+.art.flash{animation:flash 1.8s ease-out}
+@keyframes flash{0%{background:var(--flash);box-shadow:0 0 0 12px var(--flash)}100%{background:transparent;box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion: reduce){.art.flash{animation:none}}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.grade{display:inline-flex;align-items:baseline;gap:4px;font-size:12.5px;line-height:1;padding:4px 7px 3px;border:1px solid var(--rule);border-radius:4px;color:var(--muted);white-space:nowrap}
+.grade b{color:var(--ink);font-weight:700;letter-spacing:.03em}
+.asof{white-space:nowrap}
+.pill{display:inline-block;font-size:12.5px;font-weight:700;line-height:1;padding:5px 8px 4px;border-radius:4px;color:var(--pc);background:var(--pb);letter-spacing:.02em}
+.pill.ok{--pc:var(--ok);--pb:var(--ok-bg)} .pill.news{--pc:var(--news);--pb:var(--news-bg)} .pill.ana{--pc:var(--ana);--pb:var(--ana-bg)} .pill.claim{--pc:var(--claim);--pb:var(--claim-bg)}
+.pill.upd{--pc:var(--ink2);--pb:var(--rule2)}
+.upd-note{font-size:14px;line-height:1.65;color:var(--muted)}
+.upd-note .lbl{margin-right:6px}
+.hl{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:25px;line-height:1.42;letter-spacing:-0.03em;margin:0 0 12px}
+.body p{margin:0 0 12px}
+.tbl{margin:16px 0 18px}
+.tbl figcaption{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.tblwrap{overflow-x:auto;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule2)}
+thead th{font-size:13px;color:var(--muted);font-weight:700;background:transparent;white-space:nowrap}
+tbody th{font-weight:700;color:var(--ink)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.tnote{font-size:13.5px;line-height:1.65;color:var(--muted);margin:8px 0 0}
+.imp{background:var(--imp-bg);border-left:3px solid var(--accent);padding:14px 18px 6px;margin:16px 0 14px;border-radius:0 6px 6px 0}
+.imp h4{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:0 0 6px;font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.conf{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--ink2);letter-spacing:0}
+.meter{display:inline-flex;gap:2px}
+.meter i{display:block;width:5px;height:11px;border-radius:1px;background:var(--rule)}
+.m1 i:nth-child(1),.m2 i:nth-child(-n+2),.m3 i{background:var(--accent)}
+.why{margin:0 0 8px;font-size:14px;line-height:1.65;color:var(--ink2)}
+.why .lbl{margin-right:6px}
+.imp ul{margin:0;padding:0;list-style:none}
+.imp li{position:relative;padding-left:16px;margin:0 0 9px;color:var(--ink);line-height:1.75}
+.imp li::before{content:"";position:absolute;left:2px;top:.78em;width:6px;height:6px;background:var(--accent);border-radius:1px}
+.rel,.src{font-size:14px;line-height:1.7;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.lbl{font-weight:700;color:var(--muted);font-size:13px;margin-right:2px}
+.rel a{color:var(--ink2)} .rel a:hover{color:var(--link)}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);border:1px solid var(--rule);border-radius:4px;padding:0 6px;margin-right:6px;line-height:1.6}
+.src a{color:var(--muted)} .src a:hover{color:var(--link)}
+.tier{display:inline-block;font-size:11.5px;font-weight:700;color:var(--brand);border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-right:5px;line-height:1.45;vertical-align:1px}
+.rl{display:inline-block;margin-left:5px;font-size:11.5px;font-weight:700;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:0 4px;line-height:1.45;vertical-align:1px}
+.gtag{font-size:12.5px;font-weight:700;color:var(--ink2);border:1px solid var(--rule);border-radius:4px;padding:0 6px;line-height:1.6;white-space:nowrap}
+.chk{margin-top:10px;font-size:14px}
+.chk summary{cursor:pointer;color:var(--muted);font-weight:500;list-style:none;display:inline-flex;align-items:center;gap:6px}
+.chk summary::-webkit-details-marker{display:none}
+.chk summary::before{content:"";width:0;height:0;border-left:5px solid currentColor;border-top:4px solid transparent;border-bottom:4px solid transparent;transition:transform .15s}
+.chk[open] summary::before{transform:rotate(90deg)}
+.chk ol{margin:8px 0 0;padding:10px 14px 10px 30px;background:var(--paper);border:1px solid var(--rule2);border-radius:6px;line-height:1.65}
+.chk li{margin:0 0 6px}
+.chk .by{display:block;color:var(--muted);font-size:13px}
+
+/* 한눈에 */
+.lede{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:baseline;padding:26px 0 8px}
+.lede-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--brand);grid-column:1/-1}
+.lede-lv{font-family:var(--serif);font-weight:900;font-size:40px;line-height:1.1;color:var(--tc)}
+.lede-t{margin:0;font-size:19px;line-height:1.7;color:var(--ink);font-weight:500}
+.blk{font-family:var(--serif);font-size:19px;font-weight:900;color:var(--ink);margin:0 0 10px;padding-top:10px;border-top:2px solid var(--ink);letter-spacing:-0.02em}
+.ov-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;padding:24px 0 8px}
+.top5{list-style:none;margin:0;padding:0}
+.top5 li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule2)}
+.top5 li:last-child{border-bottom:0}
+.no{flex:0 0 auto;font-family:var(--serif);font-weight:900;font-size:24px;line-height:1.2;color:var(--brand);width:22px}
+.top-t{display:block;font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.45;color:var(--ink);letter-spacing:-0.02em}
+.top-m{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:14px;color:var(--muted);margin-top:3px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.num{display:flex;flex-direction:column;padding:14px 14px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;color:var(--ink2)}
+.num:hover{text-decoration:none;border-color:var(--accent)}
+.num-v{font-family:var(--serif);font-weight:900;font-size:30px;line-height:1.15;color:var(--ink);letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.num-l{font-size:14.5px;line-height:1.45;margin-top:6px;color:var(--ink)}
+.num-n{font-size:13px;color:var(--muted);margin-top:2px;line-height:1.45}
+.ov-cats{padding:22px 0 6px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.cat{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:12px 14px 10px}
+.cat-h{display:flex;align-items:baseline;gap:6px;font-weight:700;color:var(--ink);font-size:16px;margin-bottom:4px}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{font-size:14.5px;line-height:1.55;padding:5px 0;border-top:1px solid var(--rule2)}
+.cat li a{color:var(--ink2)} .cat li a:hover{color:var(--link)}
+.verify{padding:26px 0 6px}
+.verify .method,.verify .corr{max-width:760px}
+.legend{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 18px;font-size:14.5px}
+.legend li{display:flex;gap:8px;align-items:baseline}
+.method{margin:0 0 10px;padding-left:18px;font-size:15px;line-height:1.75}
+.corr{font-size:15px;margin-top:6px}
+.corr summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.corr ol{margin:10px 0 0;padding-left:22px;line-height:1.75}
+.corr li{margin-bottom:6px}
+.gnote{margin:4px 0 6px;font-size:14.5px;line-height:1.7;max-width:760px}
+.scales{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 28px;margin:12px 0 16px}
+.scale h3{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.scale ol{list-style:none;margin:0;padding:0}
+.scale li{display:flex;gap:8px;align-items:baseline;padding:2px 0;font-size:14px;line-height:1.55}
+.scale .meter{flex:0 0 auto;align-self:center}
+.code{flex:0 0 auto;min-width:1.4em;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.prin{font-size:15px;margin-top:10px;max-width:760px}
+.prin summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.prin h3{font-size:15px;font-weight:700;color:var(--ink);margin:16px 0 4px}
+.prin ul{margin:0;padding-left:20px;line-height:1.75}
+.prin li{margin-bottom:4px}
+.prin .scale{margin:8px 0 2px}
+.prin .scale h3{margin:10px 0 2px;font-size:14px}
+
+/* 체크리스트 */
+.prog{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0}
+.bar{flex:1 1 200px;height:8px;background:var(--rule2);border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--bar);border-radius:99px;transition:width .2s}
+.prog-t{font-size:14.5px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.btn-s{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--rule);background:var(--paper);color:var(--muted);border-radius:99px;cursor:pointer}
+.grp{margin:22px 0 0}
+.grp h3{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:20px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.grp h3::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--gc)}
+.grp.urgent{--gc:var(--t-crit)} .grp.week{--gc:var(--t-mid)} .grp.month{--gc:var(--accent)}
+.grp ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.grp li{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--rule2)}
+.grp label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;color:var(--ink);line-height:1.65}
+.grp input{flex:0 0 auto;width:18px;height:18px;margin:4px 0 0;accent-color:var(--accent)}
+.grp li.done label span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--rule)}
+.go{flex:0 0 auto;font-size:13.5px;white-space:nowrap;padding-top:2px}
+
+/* 바닥글 */
+footer.wrap{padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.foot{border-top:3px solid var(--ink);padding-top:12px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.foot p{margin:0 0 4px}
+.foot strong{color:var(--ink)}
+.foot .ai{color:var(--ink2)}
+.print-only{display:none}
+.nw{white-space:nowrap}
+
+/* 훑어보기 */
+@media screen{
+  .skim .body p:not(:first-child),.skim .tbl,.skim .rel,.skim .src,.skim .chk,.skim .why{display:none}
+  .skim .body p:first-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .skim .art{padding:20px 0 16px}
+  .skim .imp{margin-bottom:4px}
+}
+
+@media (max-width: 720px){
+  body{font-size:16px;line-height:1.78}
+  .mast-title{font-size:30px;margin:10px 0 10px}
+  .mast-meta{font-size:13.5px}
+  .sec-title{font-size:25px}
+  .sec-lead{font-size:16.5px}
+  .hl{font-size:21px}
+  .ov-grid{grid-template-columns:1fr;gap:22px}
+  .lede{grid-template-columns:1fr}
+  .lede-lv{font-size:34px}
+  .lede-t{font-size:17px}
+  .top-t{font-size:17px}
+  .num-v{font-size:26px}
+  .imp{padding:12px 14px 4px}
+  table{font-size:13.5px}
+  th,td{padding:7px 8px}
+  .tab{padding:0 10px;font-size:15px}
+}
+
+@media print{
+  @page{size:A4;margin:14mm 14mm 15mm}
+  :root:not(#_),:root[data-theme]{
+    --bg:#fff; --paper:#fff; --ink:#111; --ink2:#262626; --muted:#5f5f5f; --rule:#cfcfcf; --rule2:#e3e3e3;
+    --brand:#1f3864; --accent:#2e75b6; --link:#1f3864; --imp-bg:#f1f5fb;
+    --ok:#1e6b43; --ok-bg:#e3f1e8; --news:#2b5797; --news-bg:#e5ecf7; --ana:#6a4c9c; --ana-bg:#eee8f7; --claim:#9a4300; --claim-bg:#fbecdc;
+    color-scheme:light;
+  }
+  html,body{background:#fff}
+  body{font-size:9.8pt;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{max-width:none;padding:0}
+  .tabbar,.seg,.btn-dl,.dl-msg,.jump,.chk,.rel,.btn-s,.go,.issue select{display:none !important}
+  .panel[hidden]{display:block !important}
+  .panel{max-width:none}
+  .print-only{display:block}
+  .mast{padding:0 0 6pt}
+  .mast-title{font-size:24pt;margin:6pt 0}
+  .sec-head{padding:14pt 0 2pt;break-inside:avoid;break-after:avoid}
+  .sec-title{font-size:16pt;margin:2pt 0 6pt}
+  .sec-lead{font-size:10.5pt}
+  .art{padding:10pt 0 8pt;break-inside:auto}
+  .meta{font-size:8.5pt;margin-bottom:2pt;break-after:avoid}
+  .hl{font-size:13pt;margin-bottom:5pt;break-after:avoid}
+  .body p{margin:0 0 5pt}
+  .tbl{margin:6pt 0 8pt;break-inside:avoid}
+  table{font-size:8.6pt}
+  th,td{padding:3pt 5pt}
+  .imp{padding:6pt 9pt 2pt;margin:6pt 0;break-inside:auto}
+  .imp h4{break-after:avoid}
+  .imp li,.why{break-inside:avoid}
+  .imp li{margin-bottom:4pt;line-height:1.55}
+  .rel,.src{font-size:8.3pt;margin-top:3pt}
+  .grade,.gtag{font-size:7.8pt;padding:2pt 4pt 1.5pt}
+  .tier,.rl{font-size:7pt;padding:0 2pt}
+  .conf{font-size:7.8pt}
+  .meter i{width:3.5pt;height:7pt}
+  .why,.upd-note{font-size:8.4pt;line-height:1.5;margin-bottom:3pt}
+  .gnote{font-size:9pt}
+  .scales{gap:6pt 16pt;margin:6pt 0 8pt}
+  .scale li{font-size:8.6pt;padding:0}
+  .scale h3{font-size:9pt}
+  .prin{display:none}
+  .lede{padding:10pt 0}
+  .lede-lv{font-size:22pt}
+  .lede-t{font-size:11pt}
+  .ov-grid{gap:16pt;padding:10pt 0 4pt}
+  .top5 li{padding:4pt 0}
+  .top-t{font-size:10.5pt}
+  .num{padding:6pt 8pt}
+  .num-v{font-size:15pt}
+  .ov-cats{display:none}
+  .verify{padding:10pt 0 0}
+  .corr ol{display:none}
+  .grp{margin:10pt 0 0;break-inside:avoid}
+  .grp h3{font-size:12pt}
+  .grp li{padding:4pt 0}
+  #panel-checklist{break-before:page}
+  .foot{margin-top:12pt}
+  a{color:inherit}
+}
+
+/* 내려받은 파일 전용 */
+html:not(.js) .seg,html:not(.js) .prog,html:not(.js) .js-only{display:none !important}
+html:not(.js) .tab[aria-selected="true"]{border-bottom-color:transparent;font-weight:500;color:var(--muted)}
+</style>
+<style id="semsol-briefing-chrome">
+/* ===== SEMSOL briefing chrome (injected) ===== */
+.ss-topbar{background:#16263f;color:#fff;font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:20}
+.ss-topbar-in{max-width:1000px;margin:0 auto;padding:0 16px;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ss-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.ss-brand:hover{text-decoration:none;color:#fff}
+.ss-logo{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:800;letter-spacing:.06em;font-size:15px;color:#fff}
+.ss-logo b{color:#7cc4f5}
+.ss-bri{font-weight:500;color:rgba(255,255,255,.78);font-size:12.5px}
+.ss-topnav{display:flex;align-items:center;gap:7px;font-size:12.5px}
+.ss-topnav a{color:#dbe6f5;text-decoration:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 11px;white-space:nowrap;line-height:1.6}
+.ss-topnav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.ss-topnav a.ss-home{color:#16263f;background:#f5b301;border-color:#f5b301;font-weight:700}
+.ss-topnav a.ss-home:hover{background:#ffc933;color:#16263f}
+.ss-detailfoot{font-family:var(--sans,"Noto Sans KR",sans-serif);margin:8px auto 0;padding:0 16px 44px;max-width:1000px;box-sizing:border-box;color:var(--ink2,#33363b)}
+.ss-detailfoot *{box-sizing:border-box}
+.ss-pager{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;margin:26px 0}
+.ss-pg{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--rule,#d8d3c8);border-radius:10px;background:var(--paper,#fffdf9);text-decoration:none;color:var(--ink,#17191c);min-width:0}
+.ss-pg:hover{border-color:var(--accent,#2e75b6);text-decoration:none}
+.ss-pg.next{text-align:right;align-items:flex-end}
+.ss-pg.all{align-items:center;justify-content:center;text-align:center;border-style:dashed}
+.ss-pg.disabled{opacity:.55;pointer-events:none}
+.ss-pg-k{font-size:12px;color:var(--muted,#6a665e);letter-spacing:.02em}
+.ss-pg-t{font-size:14.5px;font-weight:700;word-break:keep-all}
+.ss-cta{margin-top:8px;border-radius:16px;padding:34px 32px;color:#fff;background:radial-gradient(700px 300px at 90% 0%,rgba(0,113,193,.5),transparent 65%),linear-gradient(135deg,#16263f 0%,#203864 60%,#0b4f86 100%);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.ss-cta .ss-cta-k{font-family:"Barlow","Noto Sans KR",sans-serif;font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f5b301;margin:0 0 6px}
+.ss-cta h2{font-family:"Noto Sans KR",sans-serif;font-size:24px;font-weight:900;line-height:1.35;margin:0 0 8px;color:#fff;word-break:keep-all}
+.ss-cta .ss-cta-t{margin:0;font-size:14px;line-height:1.7;color:rgba(255,255,255,.82);max-width:560px;word-break:keep-all}
+.ss-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.ss-btn{display:inline-block;padding:11px 20px;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ss-btn-pri{background:#cd3301;color:#fff}
+.ss-btn-pri:hover{background:#b02c00;text-decoration:none;color:#fff}
+.ss-btn-gh{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.ss-btn-gh:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.ss-footnote{margin:20px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted,#6a665e);text-align:center}
+.ss-footnote a{color:var(--link,#1d4f91)}
+@media(max-width:640px){
+  .ss-bri{display:none}
+  .ss-topbar-in{padding:0 12px;min-height:44px}
+  .ss-pager{grid-template-columns:1fr}
+  .ss-pg.next{text-align:left;align-items:flex-start}
+  .ss-cta{padding:26px 22px}
+  .ss-cta h2{font-size:20px}
+}
+</style>
+<style id="ciso-w52-extra">
+.ednote{margin:14px 0 0;padding:9px 13px;background:var(--paper);border:1px solid var(--rule2);border-radius:6px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.side-card{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:14px 16px 12px}
+.side-list{list-style:none;margin:0 0 10px;padding:0}
+.side-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--rule2);font-size:14.5px;color:var(--ink)}
+.side-list li:first-child{border-top:0}
+.side-list b{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.side-go{display:inline-block;font-size:14px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="ss-topbar" role="navigation" aria-label="SEMSOL 브리핑 상단 바">
+  <div class="ss-topbar-in">
+    <a class="ss-brand" href="/" aria-label="SEMSOL 홈으로">
+      <span class="ss-logo">SEM<b>SOL</b></span>
+      <span class="ss-bri">CISO 위클리 보안 브리핑</span>
+    </a>
+    <nav class="ss-topnav" aria-label="상단 이동">
+      <a href="/briefings/">← 브리핑 목록</a>
+      <a class="ss-home" href="/">홈으로</a>
+    </nav>
+  </div>
+</div>
+<div id="app" data-issue="2026-W52">
+<header class="mast wrap">
+<div class="mast-top"><span class="brand">Semsol</span><span>주간 보안 정보 · 매주 월요일 발행</span></div>
+<h1 class="mast-title">CISO 위클리 보안 브리핑</h1>
+<div class="mast-meta">
+<div class="issue"><strong>2026년 52주차</strong><span>2026년 12월 21일(월)~27일(일)</span><span>발행 12월 28일(월)</span><span class="gtag">주간 요약판</span></div>
+<div class="mast-right"><span class="threat t-high">위협 수준 높음</span></div>
+</div>
+</header>
+<nav class="tabbar" aria-label="분야"><div class="wrap tabs" role="tablist"><a role="tab" id="tab-overview" href="#overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" class="tab">한눈에</a><a role="tab" id="tab-articles" href="#articles" aria-controls="panel-articles" aria-selected="false" tabindex="-1" class="tab">분야별 기사<span class="cnt">18</span></a><a role="tab" id="tab-checklist" href="#checklist" aria-controls="panel-checklist" aria-selected="false" tabindex="-1" class="tab">체크리스트<span class="cnt">0/13</span></a><a role="tab" id="tab-verify" href="#verify" aria-controls="panel-verify" aria-selected="false" tabindex="-1" class="tab">범례</a></div></nav>
+<main class="wrap">
+<section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" class="panel"><div class="lede t-high"><p class="lede-k">이번 주 위협 수준</p><span class="lede-lv">높음</span><p class="lede-t">Ivanti ITSM 클라우드에서 빼낸 자격증명으로 고객 MS 365 테넌트가 뚫렸고 ServiceNow AI 플랫폼 제로데이가 악용됐으며, 국내에서는 은행연합회와 네이버클라우드, 대만에서는 반도체·전자 업체의 침해 공시가 이어졌습니다.</p></div><p class="ednote">이 호는 주간 요약판입니다. 사건별 상세 본문과 개별 출처 링크 없이 핵심만 정리했습니다.</p><div class="ov-grid"><section><h2 class="blk">이번 주 핵심 5건</h2><ol class="top5"><li><span class="no">1</span><div><a class="top-t" href="#inc-ivanti">Ivanti ITSM 클라우드 침해…고객 MS 365까지</a><div class="top-m"><span class="chip">사고</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>조치: Ivanti 연동 서비스 주체 차단·비밀값 교체</span></div></div></li><li><span class="no">2</span><div><a class="top-t" href="#vuln-servicenow">ServiceNow AI 플랫폼 제로데이 악용</a><div class="top-m"><span class="chip">취약점</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>조치: 자체 호스팅 인스턴스 수정판 적용</span></div></div></li><li><span class="no">3</span><div><a class="top-t" href="#ot-esmt">대만 메모리 설계사 ESMT 해킹·자료 유출</a><div class="top-m"><span class="chip">반도체·OT</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>조치: 대만 설계·파운드리 협력사 공유 계정 점검</span></div></div></li><li><span class="no">4</span><div><a class="top-t" href="#kr-bank">은행연합회 5만9000명 유출…금융위 은행 소집</a><div class="top-m"><span class="chip">국내</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>조치: 협력사용 조회 시스템 인증 점검</span></div></div></li><li><span class="no">5</span><div><a class="top-t" href="#kr-ncloud">네이버클라우드 공공 NKS 관리자 정보 유출</a><div class="top-m"><span class="chip">국내</span><span class="gtag" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">확인·B1</span><span>조치: NKS 관리자 인증 재발급·감사 로그 확인</span></div></div></li></ol></section><section><h2 class="blk">이번 주 CISO 체크리스트</h2><div class="side-card"><ul class="side-list"><li><span>즉시(48시간 안)</span><b>4개</b></li><li><span>이번 주</span><b>5개</b></li><li><span>이번 달</span><b>4개</b></li></ul><a class="side-go" href="#checklist">체크리스트 13개 항목 보기 →</a></div></section></div><section class="ov-cats"><h2 class="blk">분야별 바로 가기</h2><div class="cats"><div class="cat"><a class="cat-h" href="#articles">사고<span class="cnt">2건</span></a><ul><li><a href="#inc-ivanti">Ivanti ITSM 클라우드 침해…고객 MS 365 테넌트까지 번져</a></li><li><a href="#inc-signage">디지털 사이니지 업체 클라우드 뚫려…고객 화면에 코드 배포</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">취약점<span class="cnt">2건</span></a><ul><li><a href="#vuln-kev">KEV 6건 등재…ServiceNow·Apple·Movable Type·CatDV</a></li><li><a href="#vuln-servicenow">ServiceNow AI 플랫폼 제로데이…비인증 코드 실행 악용</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">다크웹<span class="cnt">2건</span></a><ul><li><a href="#dw-leaks">유출 사이트 게시 507건…반도체·전자 관련 5건</a></li><li><a href="#dw-career">랜섬웨어 건라, 커리어넷 자료 공개…국내 5곳 게시</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">국내<span class="cnt">4건</span></a><ul><li><a href="#kr-bank">은행연합회 대출모집인 5만9000명 정보 유출…금융위 은행 소집</a></li><li><a href="#kr-ncloud">네이버클라우드 공공 쿠버네티스 서비스 침해…관리자 정보 유출</a></li><li><a href="#kr-yonsei">연세대 두 달 만에 또 해킹…주민번호·계좌번호 유출</a></li><li><a href="#kr-toss">보안 솔루션 업체 해킹에 토스 임직원 4507명 정보 유출</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">반도체·OT<span class="cnt">3건</span></a><ul><li><a href="#ot-esmt">대만 메모리 설계사 ESMT 해킹…일부 자료 유출 공시</a></li><li><a href="#ot-taiwan">대만 Advantech·Innodisk 해킹 공시…산업용 PC·메모리 업체</a></li><li><a href="#ot-leak">반도체 패키징 장비·통신 칩 업체도 유출 사이트에</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">AI<span class="cnt">2건</span></a><ul><li><a href="#ai-agent">AI 에이전트로 방산 공급망 130곳 공격…저장소 138대 장악</a></li><li><a href="#ai-nk">북한 연계 조직, AI 챗봇 4종으로 악성코드 제작·표적 선정</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">정책·기관<span class="cnt">1건</span></a><ul><li><a href="#pol-au">호주 핵심기반시설 위협 수준 높음으로…정부기관 서비스 중단</a></li></ul></div><div class="cat"><a class="cat-h" href="#articles">커뮤니티<span class="cnt">2건</span></a><ul><li><a href="#com-scan">AI 오픈소스 스캐너 보고 2만1000건 처리…curl은 비판</a></li><li><a href="#com-pypi">PyPI 패키지·Hugging Face 모델에 악성코드…AI 에이전트 노려</a></li></ul></div></div></section></section>
+<section role="tabpanel" id="panel-articles" aria-labelledby="tab-articles" class="panel"><header class="sec-head"><p class="sec-k">분야별 기사</p><h2 class="sec-title">사고</h2></header><article id="inc-ivanti" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">Ivanti ITSM 클라우드 침해…고객 MS 365 테넌트까지 번져</h3></article><article id="inc-signage" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">디지털 사이니지 업체 클라우드 뚫려…고객 화면에 코드 배포</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">취약점</h2></header><article id="vuln-kev" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">KEV 6건 등재…ServiceNow·Apple·Movable Type·CatDV</h3></article><article id="vuln-servicenow" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">ServiceNow AI 플랫폼 제로데이…비인증 코드 실행 악용</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">다크웹</h2></header><article id="dw-leaks" class="art"><div class="meta"><span class="pill claim" title="해커 조직의 일방적 주장(사실 미확인)">주장</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">유출 사이트 게시 507건…반도체·전자 관련 5건</h3></article><article id="dw-career" class="art"><div class="meta"><span class="pill claim" title="해커 조직의 일방적 주장(사실 미확인)">주장</span><span class="grade" title="출처 신뢰도 C(꽤 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 C2. 출처 신뢰도 C(꽤 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>C2</b></span></div><h3 class="hl">랜섬웨어 건라, 커리어넷 자료 공개…국내 5곳 게시</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">국내</h2></header><article id="kr-bank" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">은행연합회 대출모집인 5만9000명 정보 유출…금융위 은행 소집</h3></article><article id="kr-ncloud" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">네이버클라우드 공공 쿠버네티스 서비스 침해…관리자 정보 유출</h3></article><article id="kr-yonsei" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">연세대 두 달 만에 또 해킹…주민번호·계좌번호 유출</h3></article><article id="kr-toss" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">보안 솔루션 업체 해킹에 토스 임직원 4507명 정보 유출</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">반도체·OT</h2></header><article id="ot-esmt" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">대만 메모리 설계사 ESMT 해킹…일부 자료 유출 공시</h3></article><article id="ot-taiwan" class="art"><div class="meta"><span class="pill ok" title="당사자나 당국이 공식 확인한 사실">확인</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">대만 Advantech·Innodisk 해킹 공시…산업용 PC·메모리 업체</h3></article><article id="ot-leak" class="art"><div class="meta"><span class="pill claim" title="해커 조직의 일방적 주장(사실 미확인)">주장</span><span class="grade" title="출처 신뢰도 C(꽤 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 C2. 출처 신뢰도 C(꽤 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>C2</b></span></div><h3 class="hl">반도체 패키징 장비·통신 칩 업체도 유출 사이트에</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">AI</h2></header><article id="ai-agent" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">AI 에이전트로 방산 공급망 130곳 공격…저장소 138대 장악</h3></article><article id="ai-nk" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">북한 연계 조직, AI 챗봇 4종으로 악성코드 제작·표적 선정</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">정책·기관</h2></header><article id="pol-au" class="art"><div class="meta"><span class="pill news" title="언론 보도로 전해진 내용">보도</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)" aria-label="등급 B1. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 1(확인됨)">등급 <b>B1</b></span></div><h3 class="hl">호주 핵심기반시설 위협 수준 높음으로…정부기관 서비스 중단</h3></article><header class="sec-head" style="margin-top:18px"><p class="sec-k">분야별 기사</p><h2 class="sec-title">커뮤니티</h2></header><article id="com-scan" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">AI 오픈소스 스캐너 보고 2만1000건 처리…curl은 비판</h3></article><article id="com-pypi" class="art"><div class="meta"><span class="pill ana" title="보안업체·연구기관의 분석">분석</span><span class="grade" title="출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)" aria-label="등급 B2. 출처 신뢰도 B(대체로 믿을 만함) · 정보 신빙성 2(사실일 가능성 큼)">등급 <b>B2</b></span></div><h3 class="hl">PyPI 패키지·Hugging Face 모델에 악성코드…AI 에이전트 노려</h3></article></section>
+<section role="tabpanel" id="panel-checklist" aria-labelledby="tab-checklist" class="panel"><header class="sec-head"><p class="sec-k">체크리스트</p><h2 class="sec-title">이번 주 CISO 액션 체크리스트</h2><div class="prog"><div class="bar"><span style="width:0%"></span></div><span class="prog-t">13개 중 0개 완료</span><button class="btn-s" type="button" hidden>모두 지우기</button></div><p class="muted small js-only">체크 표시는 이 파일을 연 브라우저에만 저장됩니다.</p></header><section class="grp urgent"><h3>즉시(48시간 안)</h3><ul><li><label><input type="checkbox" value="c1"><span>Ivanti ITSM 연동 Entra ID 서비스 주체 로그인 차단과 비밀값·인증서 교체</span></label></li><li><label><input type="checkbox" value="c2"><span>자체 호스팅 ServiceNow 수정판 적용과 이상 스크립트 실행 기록 점검</span></label></li><li><label><input type="checkbox" value="c3"><span>Movable Type·CatDV 수정판 적용과 관리자 계정·웹 디렉터리 파일 점검</span></label></li><li><label><input type="checkbox" value="c4"><span>임원·해외 출장자 iPhone·iPad의 27.3.1 업데이트 확인</span></label></li></ul></section><section class="grp week"><h3>이번 주</h3><ul><li><label><input type="checkbox" value="c5"><span>대만 설계·파운드리 협력사와 공유하는 파일 전송 계정과 설계 데이터 접근 기록 점검</span></label></li><li><label><input type="checkbox" value="c6"><span>설비망 산업용 PC 관리·업데이트 소프트웨어의 서명 인증서와 업데이트 경로 확인</span></label></li><li><label><input type="checkbox" value="c7"><span>유출 사이트에 오른 장비 협력사의 원격 유지보수 접속 제한과 사양서·레시피 포함 여부 확인</span></label></li><li><label><input type="checkbox" value="c8"><span>ITSM·헬프데스크 티켓에 남은 VPN·설비 계정 비밀번호 검색과 교체</span></label></li><li><label><input type="checkbox" value="c9"><span>연휴 중 설비망 차단 결정권자와 외부 대응 업체 연락 경로 재확인</span></label></li></ul></section><section class="grp month"><h3>이번 달</h3><ul><li><label><input type="checkbox" value="c10"><span>SaaS 보안·협업 도구에 발급한 API 키와 권한 범위 목록화</span></label></li><li><label><input type="checkbox" value="c11"><span>클라우드 사업자 계약의 사고 통지 조항과 로그 제공 범위 확인</span></label></li><li><label><input type="checkbox" value="c12"><span>Artifactory 등 소프트웨어 저장소의 외부 노출과 관리자 계정 점검</span></label></li><li><label><input type="checkbox" value="c13"><span>산학협력 대학과 공유하는 계정과 연구 자료 저장소 접근 권한 점검</span></label></li></ul></section></section>
+<section role="tabpanel" id="panel-verify" aria-labelledby="tab-verify" class="panel"><header class="sec-head"><p class="sec-k">범례</p><h2 class="sec-title">등급·검증 및 AI 작성 방식</h2></header><section class="verify"><ul class="legend"><li><span class="pill ok">확인</span><span>당사자나 당국이 공식 확인한 사실</span></li><li><span class="pill news">보도</span><span>언론 보도로 전해진 내용</span></li><li><span class="pill ana">분석</span><span>보안업체·연구기관의 분석</span></li><li><span class="pill claim">주장</span><span>해커 조직의 일방적 주장(사실 미확인)</span></li></ul><p class="gnote">괄호 안은 기사 성격과 등급입니다. 등급의 영문자는 출처 신뢰도(A 완전히 믿을 만함~F 판단 불가), 숫자는 정보 신빙성(1 확인됨~6 판단 불가)입니다.</p><div class="scales"><div class="scale"><h3>출처 신뢰도</h3><ol><li title="사안에 권한을 가진 기관·당사자의 공식 발표(정부·규제기관, 표준기구, 제품 벤더 보안 권고, 피해 기업 공식 발표)"><span class="code">A</span><span>완전히 믿을 만함</span></li><li title="검증 이력이 있는 전문 매체·주요 언론, 연구기관·보안업체 원문 보고서, 공개 수집 데이터"><span class="code">B</span><span>대체로 믿을 만함</span></li><li title="출처 표시가 부족하거나 이력이 짧은 매체·집계 사이트, 활동 이력이 긴 랜섬웨어 조직의 게시"><span class="code">C</span><span>꽤 믿을 만함</span></li><li title="틀린 정보를 낸 이력이 있는 출처"><span class="code">D</span><span>대체로 믿기 어려움</span></li><li title="허위 정보를 낸 것으로 확인된 출처"><span class="code">E</span><span>믿을 수 없음</span></li><li title="활동 이력이 없는 신생 조직, 익명 게시물처럼 신뢰도를 판단할 근거가 없는 출처"><span class="code">F</span><span>판단 불가</span></li></ol></div><div class="scale"><h3>정보 신빙성</h3><ol><li title="1차 자료나 서로 독립된 다른 출처로 확인됨"><span class="code">1</span><span>확인됨</span></li><li title="다른 정보와 맞지만 독립된 확인은 일부에 그침"><span class="code">2</span><span>사실일 가능성 큼</span></li><li title="그럴듯하지만 확인되지 않음"><span class="code">3</span><span>사실일 수도 있음</span></li><li title="가능은 하지만 다른 정보와 맞지 않는 부분이 있음"><span class="code">4</span><span>의심스러움</span></li><li title="다른 정보와 어긋남"><span class="code">5</span><span>사실일 가능성 작음</span></li><li title="진위를 판단할 근거가 없음"><span class="code">6</span><span>판단 불가</span></li></ol></div></div><ul class="method"><li>이 호는 주간 요약판입니다. 사건별 상세 본문과 개별 원문 출처 링크 없이 핵심만 정리했습니다.</li><li>수치·날짜·기관명은 공개 출처 자료를 대조해 정리한 주간 브리핑의 내용을 그대로 옮겼습니다.</li><li>해커 조직의 게시물은 ‘주장’으로 표시했고, 사실로 단정하지 않았습니다.</li></ul><details class="prin"><summary>편집·검증 원칙 전문</summary><section><h3>작성 방식과 AI 활용</h3><ul><li>이 브리핑은 공개 출처 자료를 바탕으로 AI(Anthropic의 Claude)를 활용해 초안을 정리하고, 셈솔 보안 편집 기준에 따라 교차 검증·편집해 매주 월요일 발행합니다.</li><li>개별 판단이 필요한 경우 원문 출처를 함께 확인해 주세요. 발행 책임은 발행인(contact@semsol.co.kr)에게 있습니다.</li><li>AI는 출처를 잘못 읽거나 맥락을 놓칠 수 있으므로, 중요한 의사결정 전에는 1차 출처를 직접 확인하기를 권장합니다.</li></ul></section><section><h3>등급 표기</h3><ul><li>기사마다 ‘B1’처럼 영문자와 숫자로 된 등급을 붙입니다. 영문자는 기사 핵심 내용을 처음 내놓은 출처의 신뢰도이고, 숫자는 그 내용이 다른 출처로 얼마나 확인됐는지를 나타내는 정보 신빙성입니다.</li><li>NATO와 여러 나라 정보기관이 쓰는 애드미럴티 체계(Admiralty System)를 따랐습니다.</li></ul></section><section><h3>수정 원칙</h3><ul><li>발행 뒤 사실관계를 고치면 해당 기사에 ‘수정’ 표시와 날짜를 붙이고, 무엇을 고쳤는지 기사 안에 밝힙니다.</li><li>맞춤법이나 표현만 다듬은 경우는 따로 표시하지 않습니다.</li></ul></section><section><h3>의견과 정정 요청</h3><ul><li>기사에 대한 다른 견해나 정정 요청은 발행인(contact@semsol.co.kr)에게 보내 주면 확인해 반영합니다.</li></ul></section><section><h3>데이터 출처</h3><ul><li>랜섬웨어 유출 사이트 집계는 RansomLook 공개 데이터(CC BY 4.0)를 두 번 조회해 결과가 같을 때만 씁니다. 집계는 협정 세계시(UTC) 기준입니다.</li><li>유출 사이트 게시물은 해커 조직의 주장일 뿐이며, 실제 피해를 뜻하지 않습니다.</li></ul></section></details></section></section>
+</main>
+<footer class="wrap"><div class="foot">
+<p><strong>CISO 위클리 보안 브리핑</strong> 2026년 52주차 · 발행 contact@semsol.co.kr</p>
+<p class="ai">이 브리핑은 공개 출처 자료를 바탕으로 AI(Anthropic의 Claude)를 활용해 초안을 정리하고, 셈솔 보안 편집 기준에 따라 교차 검증·편집해 매주 월요일 발행합니다. 등급 기준과 작성 방식은 <a href="#verify">‘등급·검증 및 AI 작성 방식’</a>에 있습니다.</p>
+<p>기사 앞의 표시는 확인(당사자나 당국이 공식 확인한 사실), 보도(언론 보도로 전해진 내용), 분석(보안업체·연구기관의 분석), 주장(해커 조직의 일방적 주장(사실 미확인))를 뜻합니다.</p>
+<p>랜섬웨어 유출 사이트 집계 출처: <a href="https://www.ransomlook.io/" target="_blank" rel="noopener noreferrer">RansomLook</a>(CC BY 4.0)</p>
+</div></footer>
+</div>
+<section class="ss-detailfoot" aria-label="브리핑 안내">
+  <nav class="ss-pager" aria-label="이전·다음 호">
+    <a class="ss-pg prev" href="2026-w51.html"><span class="ss-pg-k">← 이전 호</span><span class="ss-pg-t">2026년 51주차</span></a>
+    <a class="ss-pg all" href="/briefings/"><span class="ss-pg-k">전체 목록</span><span class="ss-pg-t">브리핑 아카이브 →</span></a>
+    <span class="ss-pg next disabled"><span class="ss-pg-k">다음 호 →</span><span class="ss-pg-t">최신 호입니다</span></span>
+  </nav>
+  <div class="ss-cta">
+    <div>
+      <p class="ss-cta-k">SEMSOL Security &amp; FlowBI</p>
+      <h2>보안 컨설팅 · FlowBI 도입 문의</h2>
+      <p class="ss-cta-t">IT/OT 보안 취약점 진단과 침해대응 전략 수립, AI 연계 제조 BI 플랫폼 FlowBI에 대해 셈솔 전문가와 상의하세요.</p>
+    </div>
+    <div class="ss-cta-btns">
+      <a class="ss-btn ss-btn-pri" href="/#contact">보안 컨설팅 문의 →</a>
+      <a class="ss-btn ss-btn-gh" href="/#flowbi">FlowBI 살펴보기</a>
+    </div>
+  </div>
+  <p class="ss-footnote">© 2026 SEMSOL Co., Ltd. · CISO 위클리 보안 브리핑은 셈솔이 공개 자료를 정리해 제공하는 보안 인사이트 콘텐츠입니다. · <a href="/">semsol.co.kr</a></p>
+</section>
+<script>
+(function(){
+  var d=document, root=d.documentElement; root.classList.add('js');
+  var app=d.getElementById('app'), ISSUE=app.getAttribute('data-issue');
+  function lsGet(k){try{return window.localStorage.getItem(k);}catch(e){return null;}}
+  function lsSet(k,v){try{window.localStorage.setItem(k,v);}catch(e){}}
+  var panels=[].slice.call(d.querySelectorAll('[role=tabpanel]'));
+  var tabs=[].slice.call(d.querySelectorAll('[role=tab]'));
+  var owner={};
+  panels.forEach(function(p){[].forEach.call(p.querySelectorAll('[id]'),function(a){owner[a.id]=p.id.slice(6);});});
+  function cur(){try{return decodeURIComponent(location.hash.slice(1));}catch(e){return '';}}
+  function show(token,scroll){
+    var tab=token,target=null;
+    if(!d.getElementById('panel-'+tab)){if(owner[token]){tab=owner[token];target=token;}else{tab='overview';}}
+    panels.forEach(function(p){p.hidden=(p.id!=='panel-'+tab);});
+    tabs.forEach(function(t){var on=(t.id==='tab-'+tab);t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
+    var bar=d.querySelector('.tabs'),btn=d.getElementById('tab-'+tab);
+    if(bar&&btn&&(btn.offsetLeft<bar.scrollLeft||btn.offsetLeft+btn.offsetWidth>bar.scrollLeft+bar.clientWidth)){bar.scrollLeft=Math.max(0,btn.offsetLeft-24);}
+    if(target){var el=d.getElementById(target);if(el){el.scrollIntoView();el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');}}
+    else if(scroll){var main=d.querySelector('main'),tb=d.querySelector('.tabbar');var top=main.getBoundingClientRect().top+window.scrollY-tb.offsetHeight;if(window.scrollY>top)window.scrollTo(0,top);}
+  }
+  window.addEventListener('hashchange',function(){show(cur(),true);});
+  d.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a)return;var t=a.getAttribute('href').slice(1);if(t===cur()){e.preventDefault();show(t,true);}});
+  tabs.forEach(function(t,i){t.addEventListener('keydown',function(e){
+    var k=e.key,n=tabs.length,j;
+    if(k==='ArrowRight')j=(i+1)%n;else if(k==='ArrowLeft')j=(i-1+n)%n;else if(k==='Home')j=0;else if(k==='End')j=n-1;else return;
+    e.preventDefault();location.hash=tabs[j].getAttribute('href').slice(1);tabs[j].focus();
+  });});
+  show(cur(),false);
+  var KEY='ciso-brief:check:'+ISSUE,state={};
+  try{state=JSON.parse(lsGet(KEY)||'{}')||{};}catch(e){state={};}
+  var boxes=[].slice.call(d.querySelectorAll('#panel-checklist input[type=checkbox]'));
+  var total=boxes.length,progT=d.querySelector('.prog-t'),barS=d.querySelector('.bar span'),reset=d.querySelector('.prog .btn-s'),cnt=d.querySelector('#tab-checklist .cnt');
+  function refresh(){
+    var done=0;
+    boxes.forEach(function(b){var on=!!state[b.value];b.checked=on;var li=b.closest('li');if(li)li.classList.toggle('done',on);if(on)done++;});
+    if(progT)progT.textContent=total+'개 중 '+done+'개 완료';
+    if(barS)barS.style.width=(total?Math.round(done/total*100):0)+'%';
+    if(reset)reset.hidden=!done;
+    if(cnt)cnt.textContent=done+'/'+total;
+  }
+  boxes.forEach(function(b){b.addEventListener('change',function(){if(b.checked)state[b.value]=true;else delete state[b.value];lsSet(KEY,JSON.stringify(state));refresh();});});
+  if(reset)reset.addEventListener('click',function(){state={};lsSet(KEY,'{}');refresh();});
+  refresh();
+})();
+</script>
+</body>
+</html>
